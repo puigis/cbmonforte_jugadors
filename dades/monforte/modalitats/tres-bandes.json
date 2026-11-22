@@ -1,6 +1,6 @@
 {
  "modalitat": "Tres bandes",
- "updated": "2026-11-22T13:00+00:00",
+ "updated": "2026-11-22T17:10+00:00",
  "jugadors": [
   {
    "id": "garcia-alarcon-ricardo",
@@ -85,17 +85,17 @@
   {
    "id": "lozano-herrero-manuel",
    "name": "Lozano Herrero, Manuel",
-   "partides": 7,
-   "G": 4,
+   "partides": 8,
+   "G": 5,
    "E": 0,
    "P": 3,
-   "caramboles": 212,
-   "entrades": 292,
+   "caramboles": 242,
+   "entrades": 316,
    "serie_major": 6,
    "temporades": [
     "2026-27"
    ],
-   "mitjana": 0.726,
+   "mitjana": 0.766,
    "ranking": {
     "posicio": 47,
     "mitjana": 0.74219,
@@ -125,17 +125,17 @@
   {
    "id": "munoz-lopez-javier",
    "name": "Muñoz López, Javier",
-   "partides": 6,
-   "G": 4,
+   "partides": 7,
+   "G": 5,
    "E": 0,
    "P": 2,
-   "caramboles": 161,
-   "entrades": 246,
+   "caramboles": 186,
+   "entrades": 296,
    "serie_major": 8,
    "temporades": [
     "2026-27"
    ],
-   "mitjana": 0.654,
+   "mitjana": 0.628,
    "ranking": {
     "posicio": 97,
     "mitjana": 0.62146,
@@ -640,6 +640,44 @@
   }
  ],
  "partides": [
+  {
+   "data": "2026-11-22",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN TRES BANDES SANT ADRIA",
+   "divisio": "ÚNICA",
+   "fase": "PRE-PRE-PRÈVIA · Grup AK",
+   "jornada": "",
+   "pid": "munoz-lopez-javier",
+   "equip": "",
+   "rival": "Martínez Martínez, Miguel",
+   "equip_rival": "",
+   "car": 25,
+   "sm": 3,
+   "ent": 50,
+   "car_rival": 15,
+   "sm_rival": 3,
+   "res": "G"
+  },
+  {
+   "data": "2026-11-22",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN TRES BANDES SANT ADRIA",
+   "divisio": "ÚNICA",
+   "fase": "PRE-PRE-PRÈVIA · Grup AL",
+   "jornada": "",
+   "pid": "lozano-herrero-manuel",
+   "equip": "",
+   "rival": "Magdaleno Carreño, Antoni",
+   "equip_rival": "",
+   "car": 30,
+   "sm": 6,
+   "ent": 24,
+   "car_rival": 11,
+   "sm_rival": 3,
+   "res": "G"
+  },
   {
    "data": "2026-11-21",
    "temporada": "2026-27",
