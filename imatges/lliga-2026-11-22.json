@@ -1,0 +1,51 @@
+{
+  "jornada": "Jornada 5",
+  "data": "21 de novembre de 2026",
+  "partits": [
+    {
+      "equip": "A",
+      "divisio": "Divisió d'Honor · Grup A",
+      "jornada": "5",
+      "casa": true,
+      "rival": "CB SANT BOI \"A\"",
+      "monforte": 8,
+      "contrari": 0
+    },
+    {
+      "equip": "B",
+      "divisio": "Divisió d'Honor · Grup B",
+      "jornada": "5",
+      "casa": false,
+      "rival": "CB SANT ADRIÀ \"B\"",
+      "monforte": 4,
+      "contrari": 4
+    },
+    {
+      "equip": "C",
+      "divisio": "Primera Divisió · Grup A",
+      "jornada": "5",
+      "casa": true,
+      "rival": "CB PRAT \"A\"",
+      "monforte": 7,
+      "contrari": 1
+    },
+    {
+      "equip": "D",
+      "divisio": "Tercera Divisió · Grup A",
+      "jornada": "5",
+      "casa": false,
+      "rival": "CB LLINARS \"C\"",
+      "monforte": 6,
+      "contrari": 2
+    },
+    {
+      "equip": "E",
+      "divisio": "Quarta Divisió · Grup B",
+      "jornada": "5",
+      "casa": false,
+      "rival": "CB SANT FELIU \"B\"",
+      "monforte": 4,
+      "contrari": 4
+    }
+  ]
+}

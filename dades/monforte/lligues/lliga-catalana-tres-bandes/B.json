@@ -6,7 +6,7 @@
  "competicio": "Lliga Catalana Tres Bandes · Honor · Grup B",
  "modalitat": "Tres bandes",
  "temporada": "2026-27",
- "updated": "2026-11-16T19:21+00:00",
+ "updated": "2026-11-22T11:43+00:00",
  "players": [
   {
    "id": "cardona-gallego-julian-alberto",
@@ -293,6 +293,59 @@
      "car_rival": 29
     }
    ]
+  },
+  {
+   "id": "j05",
+   "jornada": "5",
+   "date": "2026-11-21",
+   "rival": "C.B. SANT ADRIÀ \"B\"",
+   "venue": "F",
+   "punts_match": [
+    1,
+    1
+   ],
+   "results": [
+    {
+     "pid": "lopez-gallego-cristian",
+     "car": 33,
+     "ent": 38,
+     "sm": 5,
+     "res": "P",
+     "mod": "Tres bandes",
+     "rival": "Hernández López, Jonatan",
+     "car_rival": 40
+    },
+    {
+     "pid": "cardona-gallego-julian-alberto",
+     "car": 40,
+     "ent": 50,
+     "sm": 6,
+     "res": "G",
+     "mod": "Tres bandes",
+     "rival": "Gil Pérez, Albert",
+     "car_rival": 31
+    },
+    {
+     "pid": "farina-villanueva-francisco",
+     "car": 40,
+     "ent": 45,
+     "sm": 5,
+     "res": "G",
+     "mod": "Tres bandes",
+     "rival": "Bosqued Tore, David",
+     "car_rival": 23
+    },
+    {
+     "pid": "oliver-sinca-jordi",
+     "car": 27,
+     "ent": 50,
+     "sm": 4,
+     "res": "P",
+     "mod": "Tres bandes",
+     "rival": "Sotomayor Plata, Manuel",
+     "car_rival": 36
+    }
+   ]
   }
  ],
  "calendar": [
@@ -329,7 +382,7 @@
    "date": "2026-11-21",
    "rival": "C.B. SANT ADRIÀ \"B\"",
    "venue": "F",
-   "played": false
+   "played": true
   },
   {
    "jornada": "6",

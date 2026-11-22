@@ -8856,53 +8856,53 @@ encontre_id,lliga_id,competicio,temporada,divisio,grup,grup_id,jornada,data,equi
 12392,39,Lliga Catalana 4 Modalitats,2026-27,1a Divisió,Únic,342,3,2026-11-15,C.B PUNT D'ATAC,"C.B. MONT-ROIG ""A""",2,6,0,3,Finalitzada
 12393,39,Lliga Catalana 4 Modalitats,2026-27,1a Divisió,Únic,342,3,2026-11-15,"S.B. FOMENT MOLINS ""B""",C.B PRAT,2,6,0,3,Finalitzada
 12394,39,Lliga Catalana 4 Modalitats,2026-27,1a Divisió,Únic,342,3,2026-11-15,S.B.P.E. CENTELLES,"C.B. 2000 CERDANYOLA ""A""",4,4,1,1,Finalitzada
-11671,38,Lliga Catalana Tres Bandes,2026-27,HONOR,GRUP A,343,5,2026-11-21,"B.C. GRANOLLERS ""B""",B. C. OLESA,0,0,0,0,Oberta
-11672,38,Lliga Catalana Tres Bandes,2026-27,HONOR,GRUP A,343,5,2026-11-21,"C.B. LLEIDA ""A""","C.B. MONT-ROIG ""A""",0,0,0,0,Oberta
+11671,38,Lliga Catalana Tres Bandes,2026-27,HONOR,GRUP A,343,5,2026-11-21,"B.C. GRANOLLERS ""B""",B. C. OLESA,7,1,3,0,Finalitzada
+11672,38,Lliga Catalana Tres Bandes,2026-27,HONOR,GRUP A,343,5,2026-11-21,"C.B. LLEIDA ""A""","C.B. MONT-ROIG ""A""",4,4,1,1,Finalitzada
 11673,38,Lliga Catalana Tres Bandes,2026-27,HONOR,GRUP A,343,5,2026-11-21,"C.B. MONFORTE ""A""","C.B. SANT BOI ""A""",8,0,3,0,Finalitzada
-11674,38,Lliga Catalana Tres Bandes,2026-27,HONOR,GRUP A,343,5,2026-11-21,"C.B. SANT ADRIÀ ""A""","C.B. MATARÓ ""A""",0,0,0,0,Oberta
-11783,38,Lliga Catalana Tres Bandes,2026-27,1a DIVISIÓ,GRUP A,345,5,2026-11-21,"S.B. LA UNIÓ CORAL ""A""",C.B. ALBA,0,0,0,0,Oberta
-11784,38,Lliga Catalana Tres Bandes,2026-27,1a DIVISIÓ,GRUP A,345,5,2026-11-21,"C.B. MONFORTE ""C""","C.B. PRAT ""A""",0,0,0,0,Oberta
-11785,38,Lliga Catalana Tres Bandes,2026-27,1a DIVISIÓ,GRUP A,345,5,2026-11-21,"C.B. SANTS ""B""","C.B. MONT-ROIG ""B""",0,0,0,0,Oberta
-11786,38,Lliga Catalana Tres Bandes,2026-27,1a DIVISIÓ,GRUP A,345,5,2026-11-21,C.B. 2000 CERDANYOLA “A”,"SBPE. CENTELLES ""A""",0,0,0,0,Oberta
-11895,38,Lliga Catalana Tres Bandes,2026-27,2a DIVISIÓ,GRUP A,347,5,2026-11-21,"C.B. BANYOLES ""B""","C.B. LLIÇÀ ""A""",0,0,0,0,Oberta
-11896,38,Lliga Catalana Tres Bandes,2026-27,2a DIVISIÓ,GRUP A,347,5,2026-11-21,"C.B. BLANES ""A""","C.B. SANTS ""C""",0,0,0,0,Oberta
-11897,38,Lliga Catalana Tres Bandes,2026-27,2a DIVISIÓ,GRUP A,347,5,2026-11-21,"S. C. CORAL COLÓN ""A""",C.B. 2000 CERDANYOLA “B”,0,0,0,0,Oberta
-11898,38,Lliga Catalana Tres Bandes,2026-27,2a DIVISIÓ,GRUP A,347,5,2026-11-21,"SB FOMENT MOLINS ""B""","C.B. LLEIDA ""B""",0,0,0,0,Oberta
-12007,38,Lliga Catalana Tres Bandes,2026-27,3a DIVISIÓ,GRUP A,349,5,2026-11-21,"C.B. PRAT ""B""","C.B. SANT BOI ""C""",0,0,0,0,Oberta
-12008,38,Lliga Catalana Tres Bandes,2026-27,3a DIVISIÓ,GRUP A,349,5,2026-11-21,"C.B. LLIÇÀ ""B""","C.B. SANTS ""D""",0,0,0,0,Oberta
-12009,38,Lliga Catalana Tres Bandes,2026-27,3a DIVISIÓ,GRUP A,349,5,2026-11-21,"C.B. LLINARS ""C""","C.B. MONFORTE ""D""",0,0,0,0,Oberta
-12010,38,Lliga Catalana Tres Bandes,2026-27,3a DIVISIÓ,GRUP A,349,5,2026-11-21,S.B.GEiEG,"B.C. GRANOLLERS ""C""",0,0,0,0,Oberta
-12119,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP A,351,5,2026-11-21,C.B PUNT D'ATAC,"C.B. SANTS ""E""",0,0,0,0,Oberta
-12120,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP A,351,5,2026-11-21,"C.B. SANT ADRIÀ ""E""","C.B. SANT FELIU ""A""",0,0,0,0,Oberta
-12121,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP A,351,5,2026-11-21,"S.B. LA UNIÓ CORAL ""B""",C.B. VILANOVA,0,0,0,0,Oberta
+11674,38,Lliga Catalana Tres Bandes,2026-27,HONOR,GRUP A,343,5,2026-11-21,"C.B. SANT ADRIÀ ""A""","C.B. MATARÓ ""A""",4,4,1,1,Finalitzada
+11783,38,Lliga Catalana Tres Bandes,2026-27,1a DIVISIÓ,GRUP A,345,5,2026-11-21,"S.B. LA UNIÓ CORAL ""A""",C.B. ALBA,4,4,1,1,Finalitzada
+11784,38,Lliga Catalana Tres Bandes,2026-27,1a DIVISIÓ,GRUP A,345,5,2026-11-21,"C.B. MONFORTE ""C""","C.B. PRAT ""A""",7,1,3,0,Finalitzada
+11785,38,Lliga Catalana Tres Bandes,2026-27,1a DIVISIÓ,GRUP A,345,5,2026-11-21,"C.B. SANTS ""B""","C.B. MONT-ROIG ""B""",2,6,0,3,Finalitzada
+11786,38,Lliga Catalana Tres Bandes,2026-27,1a DIVISIÓ,GRUP A,345,5,2026-11-21,C.B. 2000 CERDANYOLA “A”,"SBPE. CENTELLES ""A""",6,2,3,0,Finalitzada
+11895,38,Lliga Catalana Tres Bandes,2026-27,2a DIVISIÓ,GRUP A,347,5,2026-11-21,"C.B. BANYOLES ""B""","C.B. LLIÇÀ ""A""",8,0,3,0,Finalitzada
+11896,38,Lliga Catalana Tres Bandes,2026-27,2a DIVISIÓ,GRUP A,347,5,2026-11-21,"C.B. BLANES ""A""","C.B. SANTS ""C""",8,0,3,0,Finalitzada
+11897,38,Lliga Catalana Tres Bandes,2026-27,2a DIVISIÓ,GRUP A,347,5,2026-11-21,"S. C. CORAL COLÓN ""A""",C.B. 2000 CERDANYOLA “B”,6,2,3,0,Finalitzada
+11898,38,Lliga Catalana Tres Bandes,2026-27,2a DIVISIÓ,GRUP A,347,5,2026-11-21,"SB FOMENT MOLINS ""B""","C.B. LLEIDA ""B""",0,8,0,2,Finalitzada
+12007,38,Lliga Catalana Tres Bandes,2026-27,3a DIVISIÓ,GRUP A,349,5,2026-11-21,"C.B. PRAT ""B""","C.B. SANT BOI ""C""",4,4,1,1,Finalitzada
+12008,38,Lliga Catalana Tres Bandes,2026-27,3a DIVISIÓ,GRUP A,349,5,2026-11-21,"C.B. LLIÇÀ ""B""","C.B. SANTS ""D""",0,8,0,3,Finalitzada
+12009,38,Lliga Catalana Tres Bandes,2026-27,3a DIVISIÓ,GRUP A,349,5,2026-11-21,"C.B. LLINARS ""C""","C.B. MONFORTE ""D""",2,6,0,3,Finalitzada
+12010,38,Lliga Catalana Tres Bandes,2026-27,3a DIVISIÓ,GRUP A,349,5,2026-11-21,S.B.GEiEG,"B.C. GRANOLLERS ""C""",4,4,1,1,Finalitzada
+12119,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP A,351,5,2026-11-21,C.B PUNT D'ATAC,"C.B. SANTS ""E""",7,1,3,0,Finalitzada
+12120,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP A,351,5,2026-11-21,"C.B. SANT ADRIÀ ""E""","C.B. SANT FELIU ""A""",6,2,3,0,Finalitzada
+12121,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP A,351,5,2026-11-21,"S.B. LA UNIÓ CORAL ""B""",C.B. VILANOVA,2,6,0,3,Finalitzada
 ,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP A,351,5,2026-11-21,"B.C. GRANOLLERS ""E""",Descans,0,0,0,0,Finalitzada
-11727,38,Lliga Catalana Tres Bandes,2026-27,HONOR,GRUP B,344,5,2026-11-21,"C.B. SANT ADRIÀ ""B""","C.B. MONFORTE ""B""",0,0,0,0,Oberta
-11728,38,Lliga Catalana Tres Bandes,2026-27,HONOR,GRUP B,344,5,2026-11-21,"C.B. BARCELONA ""A""","SB FOMENT MOLINS ""A""",0,0,0,0,Oberta
-11729,38,Lliga Catalana Tres Bandes,2026-27,HONOR,GRUP B,344,5,2026-11-21,S.B. CASAL CERVERA,"C.B. LLINARS ""A""",0,0,0,0,Oberta
+11727,38,Lliga Catalana Tres Bandes,2026-27,HONOR,GRUP B,344,5,2026-11-21,"C.B. SANT ADRIÀ ""B""","C.B. MONFORTE ""B""",4,4,1,1,Finalitzada
+11728,38,Lliga Catalana Tres Bandes,2026-27,HONOR,GRUP B,344,5,2026-11-21,"C.B. BARCELONA ""A""","SB FOMENT MOLINS ""A""",6,2,3,0,Finalitzada
+11729,38,Lliga Catalana Tres Bandes,2026-27,HONOR,GRUP B,344,5,2026-11-21,S.B. CASAL CERVERA,"C.B. LLINARS ""A""",2,6,0,3,Finalitzada
 11730,38,Lliga Catalana Tres Bandes,2026-27,HONOR,GRUP B,344,5,2026-11-21,C. B. MOLLET “A”,"B.C. GRANOLLERS ""A""",0,0,0,0,Oberta
-11839,38,Lliga Catalana Tres Bandes,2026-27,1a DIVISIÓ,GRUP B,346,5,2026-11-21,C. B. MOLLET “B”,"C.B. MATARÓ ""B""",0,0,0,0,Oberta
-11840,38,Lliga Catalana Tres Bandes,2026-27,1a DIVISIÓ,GRUP B,346,5,2026-11-21,"C.B. MANRESA ""A""","C.B. CANET ""A""",0,0,0,0,Oberta
-11841,38,Lliga Catalana Tres Bandes,2026-27,1a DIVISIÓ,GRUP B,346,5,2026-11-21,"S.B. LA GRAN PENYA ""A""","C.B. SANT ADRIÀ ""C""",0,0,0,0,Oberta
-11842,38,Lliga Catalana Tres Bandes,2026-27,1a DIVISIÓ,GRUP B,346,5,2026-11-21,"C.B. SANTS ""A""","C.B. BANYOLES ""A""",0,0,0,0,Oberta
-11951,38,Lliga Catalana Tres Bandes,2026-27,2a DIVISIÓ,GRUP B,348,5,2026-11-21,"C.B. BARCELONA ""B""","SB FOMENT MOLINS ""C""",0,0,0,0,Oberta
-11952,38,Lliga Catalana Tres Bandes,2026-27,2a DIVISIÓ,GRUP B,348,5,2026-11-21,C.B. PREMIÀ,"C.B. VIC ""A""",0,0,0,0,Oberta
+11839,38,Lliga Catalana Tres Bandes,2026-27,1a DIVISIÓ,GRUP B,346,5,2026-11-21,C. B. MOLLET “B”,"C.B. MATARÓ ""B""",0,8,0,3,Finalitzada
+11840,38,Lliga Catalana Tres Bandes,2026-27,1a DIVISIÓ,GRUP B,346,5,2026-11-21,"C.B. MANRESA ""A""","C.B. CANET ""A""",4,4,1,1,Finalitzada
+11841,38,Lliga Catalana Tres Bandes,2026-27,1a DIVISIÓ,GRUP B,346,5,2026-11-21,"S.B. LA GRAN PENYA ""A""","C.B. SANT ADRIÀ ""C""",4,4,1,1,Finalitzada
+11842,38,Lliga Catalana Tres Bandes,2026-27,1a DIVISIÓ,GRUP B,346,5,2026-11-21,"C.B. SANTS ""A""","C.B. BANYOLES ""A""",4,4,1,1,Finalitzada
+11951,38,Lliga Catalana Tres Bandes,2026-27,2a DIVISIÓ,GRUP B,348,5,2026-11-21,"C.B. BARCELONA ""B""","SB FOMENT MOLINS ""C""",6,2,3,0,Finalitzada
+11952,38,Lliga Catalana Tres Bandes,2026-27,2a DIVISIÓ,GRUP B,348,5,2026-11-21,C.B. PREMIÀ,"C.B. VIC ""A""",4,4,1,1,Finalitzada
 11953,38,Lliga Catalana Tres Bandes,2026-27,2a DIVISIÓ,GRUP B,348,5,2026-11-21,"C.B. SANT BOI ""B""","C.B. CARDONA ""A""",6,2,3,0,Finalitzada
-11954,38,Lliga Catalana Tres Bandes,2026-27,2a DIVISIÓ,GRUP B,348,5,2026-11-21,C.B. TARRAGONA,"C.B. LLINARS ""B""",0,0,0,0,Oberta
-12063,38,Lliga Catalana Tres Bandes,2026-27,3a DIVISIÓ,GRUP B,350,5,2026-11-21,"S.B. LA GRAN PENYA ""B""","S.B.ESPLUGUES L'AVENÇ ""A""",0,0,0,0,Oberta
-12064,38,Lliga Catalana Tres Bandes,2026-27,3a DIVISIÓ,GRUP B,350,5,2026-11-21,"SBPE. CENTELLES ""B""",B. EL MASNOU,0,0,0,0,Oberta
-12065,38,Lliga Catalana Tres Bandes,2026-27,3a DIVISIÓ,GRUP B,350,5,2026-11-21,"B.C. GRANOLLERS ""D""","C.B. MATARÓ ""C""",0,0,0,0,Oberta
-12066,38,Lliga Catalana Tres Bandes,2026-27,3a DIVISIÓ,GRUP B,350,5,2026-11-21,"C.B. CANET ""B""","C.B. SANT ADRIÀ ""D""",0,0,0,0,Oberta
-12175,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP B,352,5,2026-11-21,"C.B. MONT-ROIG ""D""","C.B. MATARÓ ""D""",0,0,0,0,Oberta
-12176,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP B,352,5,2026-11-21,"C.B. SANT FELIU ""B""","C.B. MONFORTE ""E""",0,0,0,0,Oberta
-12177,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP B,352,5,2026-11-21,"C.B. LLINARS ""D""",C.B.BORGES,0,0,0,0,Oberta
-12178,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP B,352,5,2026-11-21,"C.B. BANYOLES ""D""","S.B. LA UNIÓ CORAL ""C""",0,0,0,0,Oberta
-12231,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP C,353,5,2026-11-21,"C.B. MATARÓ ""E""","C.B. MANRESA ""B""",0,0,0,0,Oberta
-12232,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP C,353,5,2026-11-21,"S.B.ESPLUGUES L'AVENÇ ""B""","C.B. VIC ""B""",0,0,0,0,Oberta
-12233,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP C,353,5,2026-11-21,"S. C. CORAL COLÓN ""B""","C.B. CANET ""C""",0,0,0,0,Oberta
+11954,38,Lliga Catalana Tres Bandes,2026-27,2a DIVISIÓ,GRUP B,348,5,2026-11-21,C.B. TARRAGONA,"C.B. LLINARS ""B""",4,4,1,1,Finalitzada
+12063,38,Lliga Catalana Tres Bandes,2026-27,3a DIVISIÓ,GRUP B,350,5,2026-11-21,"S.B. LA GRAN PENYA ""B""","S.B.ESPLUGUES L'AVENÇ ""A""",6,2,3,0,Finalitzada
+12064,38,Lliga Catalana Tres Bandes,2026-27,3a DIVISIÓ,GRUP B,350,5,2026-11-21,"SBPE. CENTELLES ""B""",B. EL MASNOU,0,8,0,3,Finalitzada
+12065,38,Lliga Catalana Tres Bandes,2026-27,3a DIVISIÓ,GRUP B,350,5,2026-11-21,"B.C. GRANOLLERS ""D""","C.B. MATARÓ ""C""",4,4,1,1,Finalitzada
+12066,38,Lliga Catalana Tres Bandes,2026-27,3a DIVISIÓ,GRUP B,350,5,2026-11-21,"C.B. CANET ""B""","C.B. SANT ADRIÀ ""D""",6,2,3,0,Finalitzada
+12175,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP B,352,5,2026-11-21,"C.B. MONT-ROIG ""D""","C.B. MATARÓ ""D""",4,4,1,1,Finalitzada
+12176,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP B,352,5,2026-11-21,"C.B. SANT FELIU ""B""","C.B. MONFORTE ""E""",4,4,1,1,Finalitzada
+12177,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP B,352,5,2026-11-21,"C.B. LLINARS ""D""",C.B.BORGES,2,6,0,3,Finalitzada
+12178,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP B,352,5,2026-11-21,"C.B. BANYOLES ""D""","S.B. LA UNIÓ CORAL ""C""",0,8,0,3,Finalitzada
+12231,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP C,353,5,2026-11-21,"C.B. MATARÓ ""E""","C.B. MANRESA ""B""",2,6,0,3,Finalitzada
+12232,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP C,353,5,2026-11-21,"S.B.ESPLUGUES L'AVENÇ ""B""","C.B. VIC ""B""",4,4,1,1,Finalitzada
+12233,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP C,353,5,2026-11-21,"S. C. CORAL COLÓN ""B""","C.B. CANET ""C""",6,2,3,0,Finalitzada
 ,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP C,353,5,2026-11-21,"C.B. CARDONA ""B""",Descans,0,0,0,0,Finalitzada
-12287,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP D,354,5,2026-11-21,C.B. MATADEPERA,"C.B. BANYOLES ""C""",0,0,0,0,Oberta
-12288,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP D,354,5,2026-11-21,C.B. 2000 CERDANYOLA “C”,"S.B. LA GRAN PENYA ""C""",0,0,0,0,Oberta
-12289,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP D,354,5,2026-11-21,"C.B. MONT-ROIG ""C""","C.B. BLANES ""B""",0,0,0,0,Oberta
+12287,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP D,354,5,2026-11-21,C.B. MATADEPERA,"C.B. BANYOLES ""C""",4,4,1,1,Finalitzada
+12288,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP D,354,5,2026-11-21,C.B. 2000 CERDANYOLA “C”,"S.B. LA GRAN PENYA ""C""",4,4,1,1,Finalitzada
+12289,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP D,354,5,2026-11-21,"C.B. MONT-ROIG ""C""","C.B. BLANES ""B""",4,4,1,1,Finalitzada
 ,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP D,354,5,2026-11-21,"C.B. LLEIDA ""C""",Descans,0,0,0,0,Finalitzada
 12448,39,Lliga Catalana 4 Modalitats,2026-27,2a Divisió,GRUP A,356,4,2026-11-29,S. C. CORAL COLÓN,C.B. SANT FELIU,0,0,0,0,Oberta
 12449,39,Lliga Catalana 4 Modalitats,2026-27,2a Divisió,GRUP A,356,4,2026-11-29,C.B. 2000 CERDANYOLA “B”,B.C. GRANOLLERS,0,0,0,0,Oberta
@@ -8946,7 +8946,7 @@ encontre_id,lliga_id,competicio,temporada,divisio,grup,grup_id,jornada,data,equi
 11844,38,Lliga Catalana Tres Bandes,2026-27,1a DIVISIÓ,GRUP B,346,6,2026-12-19,"C.B. SANT ADRIÀ ""C""","C.B. SANTS ""A""",0,0,0,0,Oberta
 11845,38,Lliga Catalana Tres Bandes,2026-27,1a DIVISIÓ,GRUP B,346,6,2026-12-19,"C.B. MANRESA ""A""","S.B. LA GRAN PENYA ""A""",0,0,0,0,Oberta
 11846,38,Lliga Catalana Tres Bandes,2026-27,1a DIVISIÓ,GRUP B,346,6,2026-12-19,C. B. MOLLET “B”,"C.B. CANET ""A""",0,0,0,0,Oberta
-11955,38,Lliga Catalana Tres Bandes,2026-27,2a DIVISIÓ,GRUP B,348,6,2026-12-19,"C.B. LLINARS ""B""","C.B. BARCELONA ""B""",0,0,0,0,Oberta
+11955,38,Lliga Catalana Tres Bandes,2026-27,2a DIVISIÓ,GRUP B,348,6,2026-12-19,"C.B. LLINARS ""B""","C.B. BARCELONA ""B""",2,6,0,3,Finalitzada
 11956,38,Lliga Catalana Tres Bandes,2026-27,2a DIVISIÓ,GRUP B,348,6,2026-12-19,C.B. TARRAGONA,"C.B. CARDONA ""A""",0,0,0,0,Oberta
 11957,38,Lliga Catalana Tres Bandes,2026-27,2a DIVISIÓ,GRUP B,348,6,2026-12-19,"C.B. VIC ""A""","C.B. SANT BOI ""B""",0,0,0,0,Oberta
 11958,38,Lliga Catalana Tres Bandes,2026-27,2a DIVISIÓ,GRUP B,348,6,2026-12-19,"SB FOMENT MOLINS ""C""",C.B. PREMIÀ,0,0,0,0,Oberta

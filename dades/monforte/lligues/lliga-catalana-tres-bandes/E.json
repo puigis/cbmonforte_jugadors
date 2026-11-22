@@ -6,7 +6,7 @@
  "competicio": "Lliga Catalana Tres Bandes · 4a Divisió · Grup B",
  "modalitat": "Tres bandes",
  "temporada": "2026-27",
- "updated": "2026-11-16T19:21+00:00",
+ "updated": "2026-11-22T11:43+00:00",
  "players": [
   {
    "id": "cervera-sans-gabriel",
@@ -31,6 +31,14 @@
     "Tres bandes": "0.321"
    },
    "initial": "0.321"
+  },
+  {
+   "id": "obando-quintero-carlos-ariel",
+   "name": "Obando Quintero, Carlos Ariel",
+   "initials": {
+    "Tres bandes": "0.397"
+   },
+   "initial": "0.397"
   },
   {
    "id": "rodriguez-sanchez-cesar",
@@ -277,6 +285,59 @@
      "car_rival": 19
     }
    ]
+  },
+  {
+   "id": "j05",
+   "jornada": "5",
+   "date": "2026-11-21",
+   "rival": "C.B. SANT FELIU \"B\"",
+   "venue": "F",
+   "punts_match": [
+    1,
+    1
+   ],
+   "results": [
+    {
+     "pid": "obando-quintero-carlos-ariel",
+     "car": 20,
+     "ent": 37,
+     "sm": 2,
+     "res": "G",
+     "mod": "Tres bandes",
+     "rival": "Rodríguez Juárez, Carlos",
+     "car_rival": 17
+    },
+    {
+     "pid": "cervera-sans-gabriel",
+     "car": 20,
+     "ent": 50,
+     "sm": 4,
+     "res": "G",
+     "mod": "Tres bandes",
+     "rival": "Estévez Pintor, José",
+     "car_rival": 12
+    },
+    {
+     "pid": "fernandez-nunez-manuel",
+     "car": 15,
+     "ent": 50,
+     "sm": 2,
+     "res": "P",
+     "mod": "Tres bandes",
+     "rival": "López Heredia, Cristóbal",
+     "car_rival": 17
+    },
+    {
+     "pid": "tirado-gutierrez-francisco",
+     "car": 5,
+     "ent": 50,
+     "sm": 1,
+     "res": "P",
+     "mod": "Tres bandes",
+     "rival": "Grau Picó, Francesc Xavier",
+     "car_rival": 16
+    }
+   ]
   }
  ],
  "calendar": [
@@ -313,7 +374,7 @@
    "date": "2026-11-21",
    "rival": "C.B. SANT FELIU \"B\"",
    "venue": "F",
-   "played": false
+   "played": true
   },
   {
    "jornada": "6",

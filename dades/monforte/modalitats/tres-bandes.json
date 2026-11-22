@@ -1,6 +1,6 @@
 {
  "modalitat": "Tres bandes",
- "updated": "2026-11-16T19:21+00:00",
+ "updated": "2026-11-22T11:43+00:00",
  "jugadors": [
   {
    "id": "garcia-alarcon-ricardo",
@@ -25,17 +25,17 @@
   {
    "id": "lopez-gallego-cristian",
    "name": "López Gallego, Cristian",
-   "partides": 11,
+   "partides": 12,
    "G": 4,
    "E": 0,
-   "P": 7,
-   "caramboles": 304,
-   "entrades": 390,
+   "P": 8,
+   "caramboles": 337,
+   "entrades": 428,
    "serie_major": 6,
    "temporades": [
     "2026-27"
    ],
-   "mitjana": 0.779,
+   "mitjana": 0.787,
    "ranking": {
     "posicio": 44,
     "mitjana": 0.75652,
@@ -65,17 +65,17 @@
   {
    "id": "cardona-gallego-julian-alberto",
    "name": "Cardona Gallego, Julián Alberto",
-   "partides": 7,
-   "G": 4,
+   "partides": 8,
+   "G": 5,
    "E": 0,
    "P": 3,
-   "caramboles": 177,
-   "entrades": 254,
-   "serie_major": 5,
+   "caramboles": 217,
+   "entrades": 304,
+   "serie_major": 6,
    "temporades": [
     "2026-27"
    ],
-   "mitjana": 0.697,
+   "mitjana": 0.714,
    "ranking": {
     "posicio": 61,
     "mitjana": 0.7026,
@@ -105,17 +105,17 @@
   {
    "id": "lozano-villegas-mauricio",
    "name": "Lozano Villegas, Mauricio",
-   "partides": 6,
-   "G": 2,
+   "partides": 7,
+   "G": 3,
    "E": 2,
    "P": 2,
-   "caramboles": 177,
-   "entrades": 257,
+   "caramboles": 212,
+   "entrades": 301,
    "serie_major": 7,
    "temporades": [
     "2026-27"
    ],
-   "mitjana": 0.689,
+   "mitjana": 0.704,
    "ranking": {
     "posicio": 107,
     "mitjana": 0.60945,
@@ -143,6 +143,46 @@
    }
   },
   {
+   "id": "farina-villanueva-francisco",
+   "name": "Fariña Villanueva, Francisco",
+   "partides": 5,
+   "G": 1,
+   "E": 0,
+   "P": 4,
+   "caramboles": 120,
+   "entrades": 202,
+   "serie_major": 5,
+   "temporades": [
+    "2026-27"
+   ],
+   "mitjana": 0.594,
+   "ranking": {
+    "posicio": 70,
+    "mitjana": 0.69182,
+    "data": "2026-11-02"
+   }
+  },
+  {
+   "id": "oliver-sinca-jordi",
+   "name": "Oliver Sinca, Jordi",
+   "partides": 5,
+   "G": 1,
+   "E": 0,
+   "P": 4,
+   "caramboles": 152,
+   "entrades": 236,
+   "serie_major": 6,
+   "temporades": [
+    "2026-27"
+   ],
+   "mitjana": 0.644,
+   "ranking": {
+    "posicio": 82,
+    "mitjana": 0.66124,
+    "data": "2026-11-02"
+   }
+  },
+  {
    "id": "castro-tellez-henry",
    "name": "Castro Téllez, Henry",
    "partides": 4,
@@ -163,59 +203,19 @@
    }
   },
   {
-   "id": "farina-villanueva-francisco",
-   "name": "Fariña Villanueva, Francisco",
+   "id": "cervera-sans-gabriel",
+   "name": "Cervera Sans, Gabriel",
    "partides": 4,
-   "G": 0,
-   "E": 0,
-   "P": 4,
-   "caramboles": 80,
-   "entrades": 157,
+   "G": 1,
+   "E": 1,
+   "P": 2,
+   "caramboles": 62,
+   "entrades": 200,
    "serie_major": 4,
    "temporades": [
     "2026-27"
    ],
-   "mitjana": 0.51,
-   "ranking": {
-    "posicio": 70,
-    "mitjana": 0.69182,
-    "data": "2026-11-02"
-   }
-  },
-  {
-   "id": "oliver-sinca-jordi",
-   "name": "Oliver Sinca, Jordi",
-   "partides": 4,
-   "G": 1,
-   "E": 0,
-   "P": 3,
-   "caramboles": 125,
-   "entrades": 186,
-   "serie_major": 6,
-   "temporades": [
-    "2026-27"
-   ],
-   "mitjana": 0.672,
-   "ranking": {
-    "posicio": 82,
-    "mitjana": 0.66124,
-    "data": "2026-11-02"
-   }
-  },
-  {
-   "id": "cervera-sans-gabriel",
-   "name": "Cervera Sans, Gabriel",
-   "partides": 3,
-   "G": 0,
-   "E": 1,
-   "P": 2,
-   "caramboles": 42,
-   "entrades": 150,
-   "serie_major": 3,
-   "temporades": [
-    "2026-27"
-   ],
-   "mitjana": 0.28,
+   "mitjana": 0.31,
    "ranking": {
     "posicio": 340,
     "mitjana": 0.35526,
@@ -225,17 +225,17 @@
   {
    "id": "chuecos-enriquez-luis",
    "name": "Chuecos Enriquez, Luis",
-   "partides": 3,
+   "partides": 4,
    "G": 0,
-   "E": 1,
+   "E": 2,
    "P": 2,
-   "caramboles": 84,
-   "entrades": 146,
+   "caramboles": 114,
+   "entrades": 196,
    "serie_major": 7,
    "temporades": [
     "2026-27"
    ],
-   "mitjana": 0.575,
+   "mitjana": 0.582,
    "ranking": {
     "posicio": 174,
     "mitjana": 0.53001,
@@ -245,20 +245,100 @@
   {
    "id": "hernandez-giraldo-fabian-alberto",
    "name": "Hernandez Giraldo, Fabian Alberto",
-   "partides": 3,
-   "G": 2,
+   "partides": 4,
+   "G": 3,
    "E": 0,
    "P": 1,
-   "caramboles": 90,
-   "entrades": 148,
+   "caramboles": 124,
+   "entrades": 198,
+   "serie_major": 6,
+   "temporades": [
+    "2026-27"
+   ],
+   "mitjana": 0.626,
+   "ranking": {
+    "posicio": 406,
+    "mitjana": 0.71429,
+    "data": "2026-11-02"
+   }
+  },
+  {
+   "id": "rocha-vera-jeferson",
+   "name": "Rocha Vera, Jeferson",
+   "partides": 4,
+   "G": 2,
+   "E": 0,
+   "P": 2,
+   "caramboles": 88,
+   "entrades": 171,
    "serie_major": 5,
    "temporades": [
     "2026-27"
    ],
-   "mitjana": 0.608,
+   "mitjana": 0.515,
    "ranking": {
-    "posicio": 406,
-    "mitjana": 0.71429,
+    "posicio": 452,
+    "mitjana": 0.47619,
+    "data": "2026-11-02"
+   }
+  },
+  {
+   "id": "adell-casarramona-pere",
+   "name": "Adell Casarramona, Pere",
+   "partides": 3,
+   "G": 2,
+   "E": 0,
+   "P": 1,
+   "caramboles": 65,
+   "entrades": 145,
+   "serie_major": 6,
+   "temporades": [
+    "2026-27"
+   ],
+   "mitjana": 0.448,
+   "ranking": {
+    "posicio": 220,
+    "mitjana": 0.47738,
+    "data": "2026-11-02"
+   }
+  },
+  {
+   "id": "barragan-de-la-cruz-luis",
+   "name": "Barragán De La Cruz, Luis",
+   "partides": 3,
+   "G": 2,
+   "E": 0,
+   "P": 1,
+   "caramboles": 61,
+   "entrades": 139,
+   "serie_major": 5,
+   "temporades": [
+    "2026-27"
+   ],
+   "mitjana": 0.439,
+   "ranking": {
+    "posicio": 265,
+    "mitjana": 0.43609,
+    "data": "2026-11-02"
+   }
+  },
+  {
+   "id": "fernandez-nunez-manuel",
+   "name": "Fernández Núñez, Manuel",
+   "partides": 3,
+   "G": 2,
+   "E": 0,
+   "P": 1,
+   "caramboles": 53,
+   "entrades": 150,
+   "serie_major": 4,
+   "temporades": [
+    "2026-27"
+   ],
+   "mitjana": 0.353,
+   "ranking": {
+    "posicio": 331,
+    "mitjana": 0.36709,
     "data": "2026-11-02"
    }
   },
@@ -283,22 +363,22 @@
    }
   },
   {
-   "id": "rocha-vera-jeferson",
-   "name": "Rocha Vera, Jeferson",
+   "id": "puig-latre-isaac",
+   "name": "Puig Latre, Isaac",
    "partides": 3,
-   "G": 1,
+   "G": 2,
    "E": 0,
-   "P": 2,
-   "caramboles": 63,
-   "entrades": 122,
-   "serie_major": 4,
+   "P": 1,
+   "caramboles": 69,
+   "entrades": 140,
+   "serie_major": 3,
    "temporades": [
     "2026-27"
    ],
-   "mitjana": 0.516,
+   "mitjana": 0.493,
    "ranking": {
-    "posicio": 452,
-    "mitjana": 0.47619,
+    "posicio": 214,
+    "mitjana": 0.48357,
     "data": "2026-11-02"
    }
   },
@@ -383,62 +463,22 @@
    }
   },
   {
-   "id": "adell-casarramona-pere",
-   "name": "Adell Casarramona, Pere",
+   "id": "campos-gonzalez-joma",
+   "name": "Campos González, Jºmª",
    "partides": 2,
    "G": 2,
    "E": 0,
    "P": 0,
-   "caramboles": 47,
-   "entrades": 95,
-   "serie_major": 6,
-   "temporades": [
-    "2026-27"
-   ],
-   "mitjana": 0.495,
-   "ranking": {
-    "posicio": 220,
-    "mitjana": 0.47738,
-    "data": "2026-11-02"
-   }
-  },
-  {
-   "id": "barragan-de-la-cruz-luis",
-   "name": "Barragán De La Cruz, Luis",
-   "partides": 2,
-   "G": 1,
-   "E": 0,
-   "P": 1,
-   "caramboles": 36,
-   "entrades": 100,
-   "serie_major": 2,
-   "temporades": [
-    "2026-27"
-   ],
-   "mitjana": 0.36,
-   "ranking": {
-    "posicio": 265,
-    "mitjana": 0.43609,
-    "data": "2026-11-02"
-   }
-  },
-  {
-   "id": "fernandez-nunez-manuel",
-   "name": "Fernández Núñez, Manuel",
-   "partides": 2,
-   "G": 2,
-   "E": 0,
-   "P": 0,
-   "caramboles": 38,
-   "entrades": 100,
+   "caramboles": 48,
+   "entrades": 93,
    "serie_major": 4,
    "temporades": [
     "2026-27"
    ],
-   "mitjana": 0.38,
+   "mitjana": 0.516,
    "ranking": {
-    "posicio": 331,
-    "mitjana": 0.36709,
+    "posicio": 271,
+    "mitjana": 0.43146,
     "data": "2026-11-02"
    }
   },
@@ -483,22 +523,22 @@
    }
   },
   {
-   "id": "puig-latre-isaac",
-   "name": "Puig Latre, Isaac",
+   "id": "obando-quintero-carlos-ariel",
+   "name": "Obando Quintero, Carlos Ariel",
    "partides": 2,
-   "G": 1,
+   "G": 2,
    "E": 0,
-   "P": 1,
-   "caramboles": 45,
-   "entrades": 90,
+   "P": 0,
+   "caramboles": 42,
+   "entrades": 87,
    "serie_major": 3,
    "temporades": [
     "2026-27"
    ],
-   "mitjana": 0.5,
+   "mitjana": 0.483,
    "ranking": {
-    "posicio": 214,
-    "mitjana": 0.48357,
+    "posicio": 498,
+    "mitjana": 0.40114,
     "data": "2026-11-02"
    }
   },
@@ -523,22 +563,22 @@
    }
   },
   {
-   "id": "campos-gonzalez-joma",
-   "name": "Campos González, Jºmª",
-   "partides": 1,
+   "id": "tirado-gutierrez-francisco",
+   "name": "Tirado Gutierrez, Francisco",
+   "partides": 2,
    "G": 1,
    "E": 0,
-   "P": 0,
-   "caramboles": 25,
-   "entrades": 43,
-   "serie_major": 4,
+   "P": 1,
+   "caramboles": 22,
+   "entrades": 100,
+   "serie_major": 3,
    "temporades": [
     "2026-27"
    ],
-   "mitjana": 0.581,
+   "mitjana": 0.22,
    "ranking": {
-    "posicio": 271,
-    "mitjana": 0.43146,
+    "posicio": 384,
+    "mitjana": 0.28667,
     "data": "2026-11-02"
    }
   },
@@ -583,26 +623,6 @@
    }
   },
   {
-   "id": "obando-quintero-carlos-ariel",
-   "name": "Obando Quintero, Carlos Ariel",
-   "partides": 1,
-   "G": 1,
-   "E": 0,
-   "P": 0,
-   "caramboles": 22,
-   "entrades": 50,
-   "serie_major": 3,
-   "temporades": [
-    "2026-27"
-   ],
-   "mitjana": 0.44,
-   "ranking": {
-    "posicio": 498,
-    "mitjana": 0.40114,
-    "data": "2026-11-02"
-   }
-  },
-  {
    "id": "panadero-espin-andres",
    "name": "Panadero Espín, Andrés",
    "partides": 1,
@@ -617,26 +637,6 @@
    ],
    "mitjana": 0.532,
    "ranking": null
-  },
-  {
-   "id": "tirado-gutierrez-francisco",
-   "name": "Tirado Gutierrez, Francisco",
-   "partides": 1,
-   "G": 1,
-   "E": 0,
-   "P": 0,
-   "caramboles": 17,
-   "entrades": 50,
-   "serie_major": 3,
-   "temporades": [
-    "2026-27"
-   ],
-   "mitjana": 0.34,
-   "ranking": {
-    "posicio": 384,
-    "mitjana": 0.28667,
-    "data": "2026-11-02"
-   }
   }
  ],
  "partides": [
@@ -715,6 +715,310 @@
    "car_rival": 24,
    "sm_rival": 4,
    "res": "G"
+  },
+  {
+   "data": "2026-11-21",
+   "temporada": "2026-27",
+   "tipus": "lliga",
+   "competicio": "Lliga Catalana Tres Bandes",
+   "divisio": "HONOR",
+   "fase": "GRUP B",
+   "jornada": "5",
+   "pid": "lopez-gallego-cristian",
+   "equip": "C.B. MONFORTE \"B\"",
+   "rival": "Hernández López, Jonatan",
+   "equip_rival": "C.B. SANT ADRIÀ \"B\"",
+   "car": 33,
+   "sm": 5,
+   "ent": 38,
+   "car_rival": 40,
+   "sm_rival": 9,
+   "res": "P"
+  },
+  {
+   "data": "2026-11-21",
+   "temporada": "2026-27",
+   "tipus": "lliga",
+   "competicio": "Lliga Catalana Tres Bandes",
+   "divisio": "HONOR",
+   "fase": "GRUP B",
+   "jornada": "5",
+   "pid": "cardona-gallego-julian-alberto",
+   "equip": "C.B. MONFORTE \"B\"",
+   "rival": "Gil Pérez, Albert",
+   "equip_rival": "C.B. SANT ADRIÀ \"B\"",
+   "car": 40,
+   "sm": 6,
+   "ent": 50,
+   "car_rival": 31,
+   "sm_rival": 4,
+   "res": "G"
+  },
+  {
+   "data": "2026-11-21",
+   "temporada": "2026-27",
+   "tipus": "lliga",
+   "competicio": "Lliga Catalana Tres Bandes",
+   "divisio": "HONOR",
+   "fase": "GRUP B",
+   "jornada": "5",
+   "pid": "farina-villanueva-francisco",
+   "equip": "C.B. MONFORTE \"B\"",
+   "rival": "Bosqued Tore, David",
+   "equip_rival": "C.B. SANT ADRIÀ \"B\"",
+   "car": 40,
+   "sm": 5,
+   "ent": 45,
+   "car_rival": 23,
+   "sm_rival": 2,
+   "res": "G"
+  },
+  {
+   "data": "2026-11-21",
+   "temporada": "2026-27",
+   "tipus": "lliga",
+   "competicio": "Lliga Catalana Tres Bandes",
+   "divisio": "HONOR",
+   "fase": "GRUP B",
+   "jornada": "5",
+   "pid": "oliver-sinca-jordi",
+   "equip": "C.B. MONFORTE \"B\"",
+   "rival": "Sotomayor Plata, Manuel",
+   "equip_rival": "C.B. SANT ADRIÀ \"B\"",
+   "car": 27,
+   "sm": 4,
+   "ent": 50,
+   "car_rival": 36,
+   "sm_rival": 4,
+   "res": "P"
+  },
+  {
+   "data": "2026-11-21",
+   "temporada": "2026-27",
+   "tipus": "lliga",
+   "competicio": "Lliga Catalana Tres Bandes",
+   "divisio": "1a DIVISIÓ",
+   "fase": "GRUP A",
+   "jornada": "5",
+   "pid": "lozano-villegas-mauricio",
+   "equip": "C.B. MONFORTE \"C\"",
+   "rival": "Sánchez Barrera, Jorge A.",
+   "equip_rival": "C.B. PRAT \"A\"",
+   "car": 35,
+   "sm": 4,
+   "ent": 44,
+   "car_rival": 29,
+   "sm_rival": 3,
+   "res": "G"
+  },
+  {
+   "data": "2026-11-21",
+   "temporada": "2026-27",
+   "tipus": "lliga",
+   "competicio": "Lliga Catalana Tres Bandes",
+   "divisio": "1a DIVISIÓ",
+   "fase": "GRUP A",
+   "jornada": "5",
+   "pid": "hernandez-giraldo-fabian-alberto",
+   "equip": "C.B. MONFORTE \"C\"",
+   "rival": "Iñigo Grisaleña, Alejandro",
+   "equip_rival": "C.B. PRAT \"A\"",
+   "car": 34,
+   "sm": 6,
+   "ent": 50,
+   "car_rival": 19,
+   "sm_rival": 3,
+   "res": "G"
+  },
+  {
+   "data": "2026-11-21",
+   "temporada": "2026-27",
+   "tipus": "lliga",
+   "competicio": "Lliga Catalana Tres Bandes",
+   "divisio": "1a DIVISIÓ",
+   "fase": "GRUP A",
+   "jornada": "5",
+   "pid": "chuecos-enriquez-luis",
+   "equip": "C.B. MONFORTE \"C\"",
+   "rival": "Peña Martínez, Francisco",
+   "equip_rival": "C.B. PRAT \"A\"",
+   "car": 30,
+   "sm": 4,
+   "ent": 50,
+   "car_rival": 30,
+   "sm_rival": 4,
+   "res": "E"
+  },
+  {
+   "data": "2026-11-21",
+   "temporada": "2026-27",
+   "tipus": "lliga",
+   "competicio": "Lliga Catalana Tres Bandes",
+   "divisio": "1a DIVISIÓ",
+   "fase": "GRUP A",
+   "jornada": "5",
+   "pid": "puig-latre-isaac",
+   "equip": "C.B. MONFORTE \"C\"",
+   "rival": "García García, Pompilio",
+   "equip_rival": "C.B. PRAT \"A\"",
+   "car": 24,
+   "sm": 3,
+   "ent": 50,
+   "car_rival": 16,
+   "sm_rival": 3,
+   "res": "G"
+  },
+  {
+   "data": "2026-11-21",
+   "temporada": "2026-27",
+   "tipus": "lliga",
+   "competicio": "Lliga Catalana Tres Bandes",
+   "divisio": "3a DIVISIÓ",
+   "fase": "GRUP A",
+   "jornada": "5",
+   "pid": "rocha-vera-jeferson",
+   "equip": "C.B. MONFORTE \"D\"",
+   "rival": "Coronado Soto, Josep",
+   "equip_rival": "C.B. LLINARS \"C\"",
+   "car": 25,
+   "sm": 5,
+   "ent": 49,
+   "car_rival": 15,
+   "sm_rival": 3,
+   "res": "G"
+  },
+  {
+   "data": "2026-11-21",
+   "temporada": "2026-27",
+   "tipus": "lliga",
+   "competicio": "Lliga Catalana Tres Bandes",
+   "divisio": "3a DIVISIÓ",
+   "fase": "GRUP A",
+   "jornada": "5",
+   "pid": "adell-casarramona-pere",
+   "equip": "C.B. MONFORTE \"D\"",
+   "rival": "Jove Badia, Eduard",
+   "equip_rival": "C.B. LLINARS \"C\"",
+   "car": 18,
+   "sm": 2,
+   "ent": 50,
+   "car_rival": 25,
+   "sm_rival": 3,
+   "res": "P"
+  },
+  {
+   "data": "2026-11-21",
+   "temporada": "2026-27",
+   "tipus": "lliga",
+   "competicio": "Lliga Catalana Tres Bandes",
+   "divisio": "3a DIVISIÓ",
+   "fase": "GRUP A",
+   "jornada": "5",
+   "pid": "barragan-de-la-cruz-luis",
+   "equip": "C.B. MONFORTE \"D\"",
+   "rival": "Gálvez Jurado, Francisco",
+   "equip_rival": "C.B. LLINARS \"C\"",
+   "car": 25,
+   "sm": 5,
+   "ent": 39,
+   "car_rival": 12,
+   "sm_rival": 3,
+   "res": "G"
+  },
+  {
+   "data": "2026-11-21",
+   "temporada": "2026-27",
+   "tipus": "lliga",
+   "competicio": "Lliga Catalana Tres Bandes",
+   "divisio": "3a DIVISIÓ",
+   "fase": "GRUP A",
+   "jornada": "5",
+   "pid": "campos-gonzalez-joma",
+   "equip": "C.B. MONFORTE \"D\"",
+   "rival": "Masferrer Baye, Pere",
+   "equip_rival": "C.B. LLINARS \"C\"",
+   "car": 23,
+   "sm": 3,
+   "ent": 50,
+   "car_rival": 12,
+   "sm_rival": 2,
+   "res": "G"
+  },
+  {
+   "data": "2026-11-21",
+   "temporada": "2026-27",
+   "tipus": "lliga",
+   "competicio": "Lliga Catalana Tres Bandes",
+   "divisio": "4a DIVISIÓ",
+   "fase": "GRUP B",
+   "jornada": "5",
+   "pid": "obando-quintero-carlos-ariel",
+   "equip": "C.B. MONFORTE \"E\"",
+   "rival": "Rodríguez Juárez, Carlos",
+   "equip_rival": "C.B. SANT FELIU \"B\"",
+   "car": 20,
+   "sm": 2,
+   "ent": 37,
+   "car_rival": 17,
+   "sm_rival": 4,
+   "res": "G"
+  },
+  {
+   "data": "2026-11-21",
+   "temporada": "2026-27",
+   "tipus": "lliga",
+   "competicio": "Lliga Catalana Tres Bandes",
+   "divisio": "4a DIVISIÓ",
+   "fase": "GRUP B",
+   "jornada": "5",
+   "pid": "cervera-sans-gabriel",
+   "equip": "C.B. MONFORTE \"E\"",
+   "rival": "Estévez Pintor, José",
+   "equip_rival": "C.B. SANT FELIU \"B\"",
+   "car": 20,
+   "sm": 4,
+   "ent": 50,
+   "car_rival": 12,
+   "sm_rival": 2,
+   "res": "G"
+  },
+  {
+   "data": "2026-11-21",
+   "temporada": "2026-27",
+   "tipus": "lliga",
+   "competicio": "Lliga Catalana Tres Bandes",
+   "divisio": "4a DIVISIÓ",
+   "fase": "GRUP B",
+   "jornada": "5",
+   "pid": "fernandez-nunez-manuel",
+   "equip": "C.B. MONFORTE \"E\"",
+   "rival": "López Heredia, Cristóbal",
+   "equip_rival": "C.B. SANT FELIU \"B\"",
+   "car": 15,
+   "sm": 2,
+   "ent": 50,
+   "car_rival": 17,
+   "sm_rival": 2,
+   "res": "P"
+  },
+  {
+   "data": "2026-11-21",
+   "temporada": "2026-27",
+   "tipus": "lliga",
+   "competicio": "Lliga Catalana Tres Bandes",
+   "divisio": "4a DIVISIÓ",
+   "fase": "GRUP B",
+   "jornada": "5",
+   "pid": "tirado-gutierrez-francisco",
+   "equip": "C.B. MONFORTE \"E\"",
+   "rival": "Grau Picó, Francesc Xavier",
+   "equip_rival": "C.B. SANT FELIU \"B\"",
+   "car": 5,
+   "sm": 1,
+   "ent": 50,
+   "car_rival": 16,
+   "sm_rival": 3,
+   "res": "P"
   },
   {
    "data": "2026-11-07",

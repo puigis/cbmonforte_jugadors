@@ -6,7 +6,7 @@
  "competicio": "Lliga Catalana Tres Bandes · 3a Divisió · Grup A",
  "modalitat": "Tres bandes",
  "temporada": "2026-27",
- "updated": "2026-11-16T19:21+00:00",
+ "updated": "2026-11-22T11:43+00:00",
  "players": [
   {
    "id": "adell-casarramona-pere",
@@ -301,6 +301,59 @@
      "car_rival": 12
     }
    ]
+  },
+  {
+   "id": "j05",
+   "jornada": "5",
+   "date": "2026-11-21",
+   "rival": "C.B. LLINARS \"C\"",
+   "venue": "F",
+   "punts_match": [
+    3,
+    0
+   ],
+   "results": [
+    {
+     "pid": "rocha-vera-jeferson",
+     "car": 25,
+     "ent": 49,
+     "sm": 5,
+     "res": "G",
+     "mod": "Tres bandes",
+     "rival": "Coronado Soto, Josep",
+     "car_rival": 15
+    },
+    {
+     "pid": "adell-casarramona-pere",
+     "car": 18,
+     "ent": 50,
+     "sm": 2,
+     "res": "P",
+     "mod": "Tres bandes",
+     "rival": "Jove Badia, Eduard",
+     "car_rival": 25
+    },
+    {
+     "pid": "barragan-de-la-cruz-luis",
+     "car": 25,
+     "ent": 39,
+     "sm": 5,
+     "res": "G",
+     "mod": "Tres bandes",
+     "rival": "Gálvez Jurado, Francisco",
+     "car_rival": 12
+    },
+    {
+     "pid": "campos-gonzalez-joma",
+     "car": 23,
+     "ent": 50,
+     "sm": 3,
+     "res": "G",
+     "mod": "Tres bandes",
+     "rival": "Masferrer Baye, Pere",
+     "car_rival": 12
+    }
+   ]
   }
  ],
  "calendar": [
@@ -337,7 +390,7 @@
    "date": "2026-11-21",
    "rival": "C.B. LLINARS \"C\"",
    "venue": "F",
-   "played": false
+   "played": true
   },
   {
    "jornada": "6",
