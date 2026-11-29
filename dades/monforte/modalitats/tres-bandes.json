@@ -1,6 +1,6 @@
 {
  "modalitat": "Tres bandes",
- "updated": "2026-11-23T20:56+00:00",
+ "updated": "2026-11-29T13:40+00:00",
  "jugadors": [
   {
    "id": "garcia-alarcon-ricardo",
@@ -45,12 +45,12 @@
   {
    "id": "lozano-herrero-manuel",
    "name": "Lozano Herrero, Manuel",
-   "partides": 9,
+   "partides": 11,
    "G": 5,
    "E": 0,
-   "P": 4,
-   "caramboles": 271,
-   "entrades": 360,
+   "P": 6,
+   "caramboles": 317,
+   "entrades": 421,
    "serie_major": 6,
    "temporades": [
     "2026-27"
@@ -63,22 +63,62 @@
    }
   },
   {
+   "id": "munoz-lopez-javier",
+   "name": "Muñoz López, Javier",
+   "partides": 10,
+   "G": 8,
+   "E": 0,
+   "P": 2,
+   "caramboles": 276,
+   "entrades": 405,
+   "serie_major": 8,
+   "temporades": [
+    "2026-27"
+   ],
+   "mitjana": 0.681,
+   "ranking": {
+    "posicio": 97,
+    "mitjana": 0.62146,
+    "data": "2026-11-02"
+   }
+  },
+  {
    "id": "zuleta-giraldo-john-jairo",
    "name": "Zuleta Giraldo, John Jairo",
-   "partides": 9,
-   "G": 3,
+   "partides": 10,
+   "G": 4,
    "E": 0,
    "P": 6,
-   "caramboles": 290,
-   "entrades": 375,
+   "caramboles": 320,
+   "entrades": 413,
    "serie_major": 9,
    "temporades": [
     "2026-27"
    ],
-   "mitjana": 0.773,
+   "mitjana": 0.775,
    "ranking": {
     "posicio": 46,
     "mitjana": 0.74335,
+    "data": "2026-11-02"
+   }
+  },
+  {
+   "id": "lozano-villegas-mauricio",
+   "name": "Lozano Villegas, Mauricio",
+   "partides": 9,
+   "G": 4,
+   "E": 2,
+   "P": 3,
+   "caramboles": 264,
+   "entrades": 401,
+   "serie_major": 7,
+   "temporades": [
+    "2026-27"
+   ],
+   "mitjana": 0.658,
+   "ranking": {
+    "posicio": 107,
+    "mitjana": 0.60945,
     "data": "2026-11-02"
    }
   },
@@ -103,42 +143,22 @@
    }
   },
   {
-   "id": "munoz-lopez-javier",
-   "name": "Muñoz López, Javier",
-   "partides": 8,
-   "G": 6,
-   "E": 0,
-   "P": 2,
-   "caramboles": 216,
-   "entrades": 327,
-   "serie_major": 8,
-   "temporades": [
-    "2026-27"
-   ],
-   "mitjana": 0.661,
-   "ranking": {
-    "posicio": 97,
-    "mitjana": 0.62146,
-    "data": "2026-11-02"
-   }
-  },
-  {
-   "id": "lozano-villegas-mauricio",
-   "name": "Lozano Villegas, Mauricio",
-   "partides": 7,
-   "G": 3,
+   "id": "chuecos-enriquez-luis",
+   "name": "Chuecos Enriquez, Luis",
+   "partides": 6,
+   "G": 2,
    "E": 2,
    "P": 2,
-   "caramboles": 212,
-   "entrades": 301,
+   "caramboles": 172,
+   "entrades": 296,
    "serie_major": 7,
    "temporades": [
     "2026-27"
    ],
-   "mitjana": 0.704,
+   "mitjana": 0.581,
    "ranking": {
-    "posicio": 107,
-    "mitjana": 0.60945,
+    "posicio": 174,
+    "mitjana": 0.53001,
     "data": "2026-11-02"
    }
   },
@@ -219,26 +239,6 @@
    "ranking": {
     "posicio": 340,
     "mitjana": 0.35526,
-    "data": "2026-11-02"
-   }
-  },
-  {
-   "id": "chuecos-enriquez-luis",
-   "name": "Chuecos Enriquez, Luis",
-   "partides": 4,
-   "G": 0,
-   "E": 2,
-   "P": 2,
-   "caramboles": 114,
-   "entrades": 196,
-   "serie_major": 7,
-   "temporades": [
-    "2026-27"
-   ],
-   "mitjana": 0.582,
-   "ranking": {
-    "posicio": 174,
-    "mitjana": 0.53001,
     "data": "2026-11-02"
    }
   },
@@ -640,6 +640,177 @@
   }
  ],
  "partides": [
+  {
+   "data": "2026-11-28",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN TRES BANDES SANT ADRIA",
+   "divisio": "ÚNICA",
+   "fase": "PRE-PRÈVIA · Grup AC",
+   "jornada": "",
+   "pid": "chuecos-enriquez-luis",
+   "equip": "",
+   "rival": "Bargallo Jaume, Josep",
+   "equip_rival": "",
+   "car": 28,
+   "sm": 3,
+   "ent": 50,
+   "car_rival": 27,
+   "sm_rival": 6,
+   "res": "G"
+  },
+  {
+   "data": "2026-11-28",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN TRES BANDES SANT ADRIA",
+   "divisio": "ÚNICA",
+   "fase": "PRE-PRÈVIA · Grup AD",
+   "jornada": "",
+   "pid": "lozano-villegas-mauricio",
+   "equip": "",
+   "rival": "Montes Gallardo, Antonio",
+   "equip_rival": "",
+   "car": 26,
+   "sm": 5,
+   "ent": 50,
+   "car_rival": 29,
+   "sm_rival": 3,
+   "res": "P"
+  },
+  {
+   "data": "2026-11-28",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN TRES BANDES SANT ADRIA",
+   "divisio": "ÚNICA",
+   "fase": "PRE-PRÈVIA · Grup R",
+   "jornada": "",
+   "pid": "lozano-herrero-manuel",
+   "equip": "",
+   "rival": "Corominas Franch, Esteve",
+   "equip_rival": "",
+   "car": 17,
+   "sm": 4,
+   "ent": 24,
+   "car_rival": 30,
+   "sm_rival": 6,
+   "res": "P"
+  },
+  {
+   "data": "2026-11-28",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN TRES BANDES SANT ADRIA",
+   "divisio": "ÚNICA",
+   "fase": "PRE-PRÈVIA · Grup V",
+   "jornada": "",
+   "pid": "munoz-lopez-javier",
+   "equip": "",
+   "rival": "Calle Ortega, Eusebi",
+   "equip_rival": "",
+   "car": 30,
+   "sm": 3,
+   "ent": 47,
+   "car_rival": 20,
+   "sm_rival": 3,
+   "res": "G"
+  },
+  {
+   "data": "2026-11-28",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN TRES BANDES SANT ADRIA",
+   "divisio": "ÚNICA",
+   "fase": "PRE-PRÈVIA · Grup AD",
+   "jornada": "",
+   "pid": "lozano-villegas-mauricio",
+   "equip": "",
+   "rival": "Rodriguez Diaz, Joan Manel",
+   "equip_rival": "",
+   "car": 26,
+   "sm": 4,
+   "ent": 50,
+   "car_rival": 20,
+   "sm_rival": 2,
+   "res": "G"
+  },
+  {
+   "data": "2026-11-28",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN TRES BANDES SANT ADRIA",
+   "divisio": "ÚNICA",
+   "fase": "PRE-PRÈVIA · Grup AF",
+   "jornada": "",
+   "pid": "zuleta-giraldo-john-jairo",
+   "equip": "",
+   "rival": "Martínez Cortés, Jhony Hans",
+   "equip_rival": "",
+   "car": 30,
+   "sm": 3,
+   "ent": 38,
+   "car_rival": 23,
+   "sm_rival": 4,
+   "res": "G"
+  },
+  {
+   "data": "2026-11-28",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN TRES BANDES SANT ADRIA",
+   "divisio": "ÚNICA",
+   "fase": "PRE-PRÈVIA · Grup R",
+   "jornada": "",
+   "pid": "lozano-herrero-manuel",
+   "equip": "",
+   "rival": "Limones Villalba, Antonio",
+   "equip_rival": "",
+   "car": 29,
+   "sm": 3,
+   "ent": 37,
+   "car_rival": 30,
+   "sm_rival": 5,
+   "res": "P"
+  },
+  {
+   "data": "2026-11-28",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN TRES BANDES SANT ADRIA",
+   "divisio": "ÚNICA",
+   "fase": "PRE-PRÈVIA · Grup V",
+   "jornada": "",
+   "pid": "munoz-lopez-javier",
+   "equip": "",
+   "rival": "Gálvez Parejo, José María",
+   "equip_rival": "",
+   "car": 30,
+   "sm": 6,
+   "ent": 31,
+   "car_rival": 15,
+   "sm_rival": 3,
+   "res": "G"
+  },
+  {
+   "data": "2026-11-28",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN TRES BANDES SANT ADRIA",
+   "divisio": "ÚNICA",
+   "fase": "PRE-PRÈVIA · Grup AC",
+   "jornada": "",
+   "pid": "chuecos-enriquez-luis",
+   "equip": "",
+   "rival": "Gil Pérez, Albert",
+   "equip_rival": "",
+   "car": 30,
+   "sm": 3,
+   "ent": 50,
+   "car_rival": 29,
+   "sm_rival": 4,
+   "res": "G"
+  },
   {
    "data": "2026-11-22",
    "temporada": "2026-27",
