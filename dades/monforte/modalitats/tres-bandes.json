@@ -1,6 +1,6 @@
 {
  "modalitat": "Tres bandes",
- "updated": "2026-11-29T17:43+00:00",
+ "updated": "2026-11-30T22:02+00:00",
  "jugadors": [
   {
    "id": "garcia-alarcon-ricardo",
@@ -203,6 +203,26 @@
    }
   },
   {
+   "id": "campos-gonzalez-joma",
+   "name": "Campos González, Jºmª",
+   "partides": 4,
+   "G": 3,
+   "E": 0,
+   "P": 1,
+   "caramboles": 86,
+   "entrades": 193,
+   "serie_major": 4,
+   "temporades": [
+    "2026-27"
+   ],
+   "mitjana": 0.446,
+   "ranking": {
+    "posicio": 271,
+    "mitjana": 0.43146,
+    "data": "2026-11-02"
+   }
+  },
+  {
    "id": "castro-tellez-henry",
    "name": "Castro Téllez, Henry",
    "partides": 4,
@@ -319,26 +339,6 @@
    "ranking": {
     "posicio": 265,
     "mitjana": 0.43609,
-    "data": "2026-11-02"
-   }
-  },
-  {
-   "id": "campos-gonzalez-joma",
-   "name": "Campos González, Jºmª",
-   "partides": 3,
-   "G": 3,
-   "E": 0,
-   "P": 0,
-   "caramboles": 68,
-   "entrades": 143,
-   "serie_major": 4,
-   "temporades": [
-    "2026-27"
-   ],
-   "mitjana": 0.476,
-   "ranking": {
-    "posicio": 271,
-    "mitjana": 0.43146,
     "data": "2026-11-02"
    }
   },
@@ -646,6 +646,25 @@
    "tipus": "individual",
    "competicio": "OPEN TRES BANDES SANT ADRIA",
    "divisio": "ÚNICA",
+   "fase": "PRE-PRÈVIA · Grup X",
+   "jornada": "",
+   "pid": "campos-gonzalez-joma",
+   "equip": "",
+   "rival": "Pelegrín Martínez, Jorge",
+   "equip_rival": "",
+   "car": 20,
+   "sm": 2,
+   "ent": 50,
+   "car_rival": 17,
+   "sm_rival": 3,
+   "res": "G"
+  },
+  {
+   "data": "2026-11-28",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN TRES BANDES SANT ADRIA",
+   "divisio": "ÚNICA",
    "fase": "PRE-PRÈVIA · Grup AC",
    "jornada": "",
    "pid": "chuecos-enriquez-luis",
@@ -722,6 +741,25 @@
    "tipus": "individual",
    "competicio": "OPEN TRES BANDES SANT ADRIA",
    "divisio": "ÚNICA",
+   "fase": "PRE-PRÈVIA · Grup X",
+   "jornada": "",
+   "pid": "campos-gonzalez-joma",
+   "equip": "",
+   "rival": "Román Lozano, Bibiano",
+   "equip_rival": "",
+   "car": 18,
+   "sm": 3,
+   "ent": 50,
+   "car_rival": 21,
+   "sm_rival": 3,
+   "res": "P"
+  },
+  {
+   "data": "2026-11-28",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN TRES BANDES SANT ADRIA",
+   "divisio": "ÚNICA",
    "fase": "PRE-PRÈVIA · Grup AD",
    "jornada": "",
    "pid": "lozano-villegas-mauricio",
@@ -789,25 +827,6 @@
    "sm": 6,
    "ent": 31,
    "car_rival": 15,
-   "sm_rival": 3,
-   "res": "G"
-  },
-  {
-   "data": "2026-11-28",
-   "temporada": "2026-27",
-   "tipus": "individual",
-   "competicio": "OPEN TRES BANDES SANT ADRIA",
-   "divisio": "ÚNICA",
-   "fase": "PRE-PRÈVIA · Grup X",
-   "jornada": "",
-   "pid": "campos-gonzalez-joma",
-   "equip": "",
-   "rival": "Pelegrín Martínez, Jorge",
-   "equip_rival": "",
-   "car": 20,
-   "sm": 2,
-   "ent": 50,
-   "car_rival": 17,
    "sm_rival": 3,
    "res": "G"
   },
