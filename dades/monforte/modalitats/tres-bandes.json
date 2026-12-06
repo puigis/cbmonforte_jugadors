@@ -1,6 +1,6 @@
 {
  "modalitat": "Tres bandes",
- "updated": "2026-11-30T22:02+00:00",
+ "updated": "2026-12-06T13:35+00:00",
  "jugadors": [
   {
    "id": "garcia-alarcon-ricardo",
@@ -17,9 +17,9 @@
    ],
    "mitjana": 1.195,
    "ranking": {
-    "posicio": 7,
-    "mitjana": 1.18958,
-    "data": "2026-11-02"
+    "posicio": 6,
+    "mitjana": 1.23871,
+    "data": "2026-12-01"
    }
   },
   {
@@ -37,9 +37,49 @@
    ],
    "mitjana": 0.787,
    "ranking": {
-    "posicio": 44,
-    "mitjana": 0.75652,
-    "data": "2026-11-02"
+    "posicio": 40,
+    "mitjana": 0.78205,
+    "data": "2026-12-01"
+   }
+  },
+  {
+   "id": "munoz-lopez-javier",
+   "name": "Muñoz López, Javier",
+   "partides": 12,
+   "G": 10,
+   "E": 0,
+   "P": 2,
+   "caramboles": 336,
+   "entrades": 480,
+   "serie_major": 11,
+   "temporades": [
+    "2026-27"
+   ],
+   "mitjana": 0.7,
+   "ranking": {
+    "posicio": 67,
+    "mitjana": 0.69628,
+    "data": "2026-12-01"
+   }
+  },
+  {
+   "id": "zuleta-giraldo-john-jairo",
+   "name": "Zuleta Giraldo, John Jairo",
+   "partides": 12,
+   "G": 5,
+   "E": 1,
+   "P": 6,
+   "caramboles": 380,
+   "entrades": 466,
+   "serie_major": 9,
+   "temporades": [
+    "2026-27"
+   ],
+   "mitjana": 0.815,
+   "ranking": {
+    "posicio": 35,
+    "mitjana": 0.80583,
+    "data": "2026-12-01"
    }
   },
   {
@@ -57,49 +97,9 @@
    ],
    "mitjana": 0.753,
    "ranking": {
-    "posicio": 47,
-    "mitjana": 0.74219,
-    "data": "2026-11-02"
-   }
-  },
-  {
-   "id": "munoz-lopez-javier",
-   "name": "Muñoz López, Javier",
-   "partides": 10,
-   "G": 8,
-   "E": 0,
-   "P": 2,
-   "caramboles": 276,
-   "entrades": 405,
-   "serie_major": 8,
-   "temporades": [
-    "2026-27"
-   ],
-   "mitjana": 0.681,
-   "ranking": {
-    "posicio": 97,
-    "mitjana": 0.62146,
-    "data": "2026-11-02"
-   }
-  },
-  {
-   "id": "zuleta-giraldo-john-jairo",
-   "name": "Zuleta Giraldo, John Jairo",
-   "partides": 10,
-   "G": 4,
-   "E": 0,
-   "P": 6,
-   "caramboles": 320,
-   "entrades": 413,
-   "serie_major": 9,
-   "temporades": [
-    "2026-27"
-   ],
-   "mitjana": 0.775,
-   "ranking": {
-    "posicio": 46,
-    "mitjana": 0.74335,
-    "data": "2026-11-02"
+    "posicio": 48,
+    "mitjana": 0.7534,
+    "data": "2026-12-01"
    }
   },
   {
@@ -117,9 +117,9 @@
    ],
    "mitjana": 0.658,
    "ranking": {
-    "posicio": 107,
-    "mitjana": 0.60945,
-    "data": "2026-11-02"
+    "posicio": 109,
+    "mitjana": 0.60837,
+    "data": "2026-12-01"
    }
   },
   {
@@ -137,29 +137,29 @@
    ],
    "mitjana": 0.714,
    "ranking": {
-    "posicio": 61,
-    "mitjana": 0.7026,
-    "data": "2026-11-02"
+    "posicio": 59,
+    "mitjana": 0.72089,
+    "data": "2026-12-01"
    }
   },
   {
    "id": "chuecos-enriquez-luis",
    "name": "Chuecos Enriquez, Luis",
-   "partides": 6,
-   "G": 2,
+   "partides": 8,
+   "G": 3,
    "E": 2,
-   "P": 2,
-   "caramboles": 172,
-   "entrades": 296,
+   "P": 3,
+   "caramboles": 224,
+   "entrades": 382,
    "serie_major": 7,
    "temporades": [
     "2026-27"
    ],
-   "mitjana": 0.581,
+   "mitjana": 0.586,
    "ranking": {
-    "posicio": 174,
-    "mitjana": 0.53001,
-    "data": "2026-11-02"
+    "posicio": 155,
+    "mitjana": 0.55093,
+    "data": "2026-12-01"
    }
   },
   {
@@ -177,9 +177,9 @@
    ],
    "mitjana": 0.594,
    "ranking": {
-    "posicio": 70,
-    "mitjana": 0.69182,
-    "data": "2026-11-02"
+    "posicio": 65,
+    "mitjana": 0.69891,
+    "data": "2026-12-01"
    }
   },
   {
@@ -197,9 +197,9 @@
    ],
    "mitjana": 0.644,
    "ranking": {
-    "posicio": 82,
-    "mitjana": 0.66124,
-    "data": "2026-11-02"
+    "posicio": 90,
+    "mitjana": 0.64017,
+    "data": "2026-12-01"
    }
   },
   {
@@ -217,9 +217,9 @@
    ],
    "mitjana": 0.446,
    "ranking": {
-    "posicio": 271,
-    "mitjana": 0.43146,
-    "data": "2026-11-02"
+    "posicio": 283,
+    "mitjana": 0.42796,
+    "data": "2026-12-01"
    }
   },
   {
@@ -237,9 +237,9 @@
    ],
    "mitjana": 0.765,
    "ranking": {
-    "posicio": 90,
-    "mitjana": 0.64834,
-    "data": "2026-11-02"
+    "posicio": 85,
+    "mitjana": 0.65557,
+    "data": "2026-12-01"
    }
   },
   {
@@ -257,9 +257,9 @@
    ],
    "mitjana": 0.31,
    "ranking": {
-    "posicio": 340,
-    "mitjana": 0.35526,
-    "data": "2026-11-02"
+    "posicio": 350,
+    "mitjana": 0.35201,
+    "data": "2026-12-01"
    }
   },
   {
@@ -277,9 +277,9 @@
    ],
    "mitjana": 0.626,
    "ranking": {
-    "posicio": 406,
-    "mitjana": 0.71429,
-    "data": "2026-11-02"
+    "posicio": 426,
+    "mitjana": 0.62626,
+    "data": "2026-12-01"
    }
   },
   {
@@ -297,9 +297,9 @@
    ],
    "mitjana": 0.515,
    "ranking": {
-    "posicio": 452,
-    "mitjana": 0.47619,
-    "data": "2026-11-02"
+    "posicio": 455,
+    "mitjana": 0.50186,
+    "data": "2026-12-01"
    }
   },
   {
@@ -317,9 +317,9 @@
    ],
    "mitjana": 0.448,
    "ranking": {
-    "posicio": 220,
-    "mitjana": 0.47738,
-    "data": "2026-11-02"
+    "posicio": 249,
+    "mitjana": 0.45191,
+    "data": "2026-12-01"
    }
   },
   {
@@ -337,9 +337,9 @@
    ],
    "mitjana": 0.439,
    "ranking": {
-    "posicio": 265,
-    "mitjana": 0.43609,
-    "data": "2026-11-02"
+    "posicio": 262,
+    "mitjana": 0.4403,
+    "data": "2026-12-01"
    }
   },
   {
@@ -357,9 +357,9 @@
    ],
    "mitjana": 0.353,
    "ranking": {
-    "posicio": 331,
-    "mitjana": 0.36709,
-    "data": "2026-11-02"
+    "posicio": 343,
+    "mitjana": 0.35865,
+    "data": "2026-12-01"
    }
   },
   {
@@ -377,9 +377,9 @@
    ],
    "mitjana": 0.786,
    "ranking": {
-    "posicio": 64,
-    "mitjana": 0.69829,
-    "data": "2026-11-02"
+    "posicio": 66,
+    "mitjana": 0.69739,
+    "data": "2026-12-01"
    }
   },
   {
@@ -397,9 +397,9 @@
    ],
    "mitjana": 0.493,
    "ranking": {
-    "posicio": 214,
-    "mitjana": 0.48357,
-    "data": "2026-11-02"
+    "posicio": 229,
+    "mitjana": 0.47385,
+    "data": "2026-12-01"
    }
   },
   {
@@ -417,9 +417,9 @@
    ],
    "mitjana": 0.424,
    "ranking": {
-    "posicio": 273,
-    "mitjana": 0.42982,
-    "data": "2026-11-02"
+    "posicio": 261,
+    "mitjana": 0.44152,
+    "data": "2026-12-01"
    }
   },
   {
@@ -437,9 +437,9 @@
    ],
    "mitjana": 0.442,
    "ranking": {
-    "posicio": 225,
-    "mitjana": 0.47453,
-    "data": "2026-11-02"
+    "posicio": 241,
+    "mitjana": 0.46221,
+    "data": "2026-12-01"
    }
   },
   {
@@ -457,9 +457,9 @@
    ],
    "mitjana": 0.556,
    "ranking": {
-    "posicio": 327,
-    "mitjana": 0.37679,
-    "data": "2026-11-02"
+    "posicio": 320,
+    "mitjana": 0.3901,
+    "data": "2026-12-01"
    }
   },
   {
@@ -477,9 +477,9 @@
    ],
    "mitjana": 0.35,
    "ranking": {
-    "posicio": 540,
-    "mitjana": 0.33652,
-    "data": "2026-11-02"
+    "posicio": 546,
+    "mitjana": 0.34685,
+    "data": "2026-12-01"
    }
   },
   {
@@ -497,9 +497,9 @@
    ],
    "mitjana": 0.421,
    "ranking": {
-    "posicio": 358,
-    "mitjana": 0.32558,
-    "data": "2026-11-02"
+    "posicio": 361,
+    "mitjana": 0.33653,
+    "data": "2026-12-01"
    }
   },
   {
@@ -517,9 +517,9 @@
    ],
    "mitjana": 0.52,
    "ranking": {
-    "posicio": 435,
+    "posicio": 445,
     "mitjana": 0.52301,
-    "data": "2026-11-02"
+    "data": "2026-12-01"
    }
   },
   {
@@ -537,9 +537,9 @@
    ],
    "mitjana": 0.483,
    "ranking": {
-    "posicio": 498,
-    "mitjana": 0.40114,
-    "data": "2026-11-02"
+    "posicio": 495,
+    "mitjana": 0.4103,
+    "data": "2026-12-01"
    }
   },
   {
@@ -557,9 +557,9 @@
    ],
    "mitjana": 0.368,
    "ranking": {
-    "posicio": 359,
+    "posicio": 365,
     "mitjana": 0.32482,
-    "data": "2026-11-02"
+    "data": "2026-12-01"
    }
   },
   {
@@ -577,9 +577,9 @@
    ],
    "mitjana": 0.22,
    "ranking": {
-    "posicio": 384,
-    "mitjana": 0.28667,
-    "data": "2026-11-02"
+    "posicio": 399,
+    "mitjana": 0.27467,
+    "data": "2026-12-01"
    }
   },
   {
@@ -597,9 +597,9 @@
    ],
    "mitjana": 0.42,
    "ranking": {
-    "posicio": 258,
+    "posicio": 260,
     "mitjana": 0.44211,
-    "data": "2026-11-02"
+    "data": "2026-12-01"
    }
   },
   {
@@ -617,9 +617,9 @@
    ],
    "mitjana": 0.56,
    "ranking": {
-    "posicio": 78,
+    "posicio": 75,
     "mitjana": 0.67353,
-    "data": "2026-11-02"
+    "data": "2026-12-01"
    }
   },
   {
@@ -636,10 +636,128 @@
     "2026-27"
    ],
    "mitjana": 0.532,
-   "ranking": null
+   "ranking": {
+    "posicio": 439,
+    "mitjana": 0.53191,
+    "data": "2026-12-01"
+   }
   }
  ],
  "partides": [
+  {
+   "data": "2026-12-05",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN TRES BANDES SANT ADRIA",
+   "divisio": "ÚNICA",
+   "fase": "PRÈVIA · Grup F",
+   "jornada": "",
+   "pid": "chuecos-enriquez-luis",
+   "equip": "",
+   "rival": "Corpas Natoli, Fernando",
+   "equip_rival": "",
+   "car": 26,
+   "sm": 3,
+   "ent": 36,
+   "car_rival": 30,
+   "sm_rival": 5,
+   "res": "P"
+  },
+  {
+   "data": "2026-12-05",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN TRES BANDES SANT ADRIA",
+   "divisio": "ÚNICA",
+   "fase": "PRÈVIA · Grup F",
+   "jornada": "",
+   "pid": "chuecos-enriquez-luis",
+   "equip": "",
+   "rival": "León Puig, Esteban",
+   "equip_rival": "",
+   "car": 26,
+   "sm": 3,
+   "ent": 50,
+   "car_rival": 9,
+   "sm_rival": 2,
+   "res": "G"
+  },
+  {
+   "data": "2026-12-05",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN TRES BANDES SANT ADRIA",
+   "divisio": "ÚNICA",
+   "fase": "PRÈVIA · Grup K",
+   "jornada": "",
+   "pid": "zuleta-giraldo-john-jairo",
+   "equip": "",
+   "rival": "Bosqued Tore, David",
+   "equip_rival": "",
+   "car": 30,
+   "sm": 6,
+   "ent": 34,
+   "car_rival": 30,
+   "sm_rival": 5,
+   "res": "E"
+  },
+  {
+   "data": "2026-12-05",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN TRES BANDES SANT ADRIA",
+   "divisio": "ÚNICA",
+   "fase": "PRÈVIA · Grup L",
+   "jornada": "",
+   "pid": "munoz-lopez-javier",
+   "equip": "",
+   "rival": "Arbiol Morera, Ramon",
+   "equip_rival": "",
+   "car": 30,
+   "sm": 5,
+   "ent": 44,
+   "car_rival": 24,
+   "sm_rival": 3,
+   "res": "G"
+  },
+  {
+   "data": "2026-12-05",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN TRES BANDES SANT ADRIA",
+   "divisio": "ÚNICA",
+   "fase": "PRÈVIA · Grup K",
+   "jornada": "",
+   "pid": "zuleta-giraldo-john-jairo",
+   "equip": "",
+   "rival": "Maymó Torné, Marc",
+   "equip_rival": "",
+   "car": 30,
+   "sm": 5,
+   "ent": 19,
+   "car_rival": 8,
+   "sm_rival": 3,
+   "res": "G"
+  },
+  {
+   "data": "2026-12-05",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN TRES BANDES SANT ADRIA",
+   "divisio": "ÚNICA",
+   "fase": "PRÈVIA · Grup L",
+   "jornada": "",
+   "pid": "munoz-lopez-javier",
+   "equip": "",
+   "rival": "López Peñarete, Julian Alberto",
+   "equip_rival": "",
+   "car": 30,
+   "sm": 11,
+   "ent": 31,
+   "car_rival": 15,
+   "sm_rival": 4,
+   "res": "G"
+  },
   {
    "data": "2026-11-28",
    "temporada": "2026-27",

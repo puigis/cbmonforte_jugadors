@@ -1513,8 +1513,8 @@ temporada,lliga_id,competicio,divisio,grup,grup_id,posicio,equip,punts_match,pun
 2026-27,38,Lliga Catalana Tres Bandes,1a DIVISIÓ,GRUP B,346,3,"C.B. SANTS ""A""",9,26,5
 2026-27,38,Lliga Catalana Tres Bandes,1a DIVISIÓ,GRUP B,346,4,"C.B. SANT ADRIÀ ""C""",8,20,5
 2026-27,38,Lliga Catalana Tres Bandes,1a DIVISIÓ,GRUP B,346,5,"S.B. LA GRAN PENYA ""A""",6,22,5
-2026-27,38,Lliga Catalana Tres Bandes,1a DIVISIÓ,GRUP B,346,6,C. B. MOLLET “B”,2,10,5
-2026-27,38,Lliga Catalana Tres Bandes,1a DIVISIÓ,GRUP B,346,7,"C.B. MANRESA ""A""",2,10,5
+2026-27,38,Lliga Catalana Tres Bandes,1a DIVISIÓ,GRUP B,346,6,"C.B. MANRESA ""A""",2,10,5
+2026-27,38,Lliga Catalana Tres Bandes,1a DIVISIÓ,GRUP B,346,7,C. B. MOLLET “B”,2,10,5
 2026-27,38,Lliga Catalana Tres Bandes,1a DIVISIÓ,GRUP B,346,8,"C.B. CANET ""A""",1,11,5
 2026-27,38,Lliga Catalana Tres Bandes,2a DIVISIÓ,GRUP A,347,1,"C.B. BANYOLES ""B""",15,36,5
 2026-27,38,Lliga Catalana Tres Bandes,2a DIVISIÓ,GRUP A,347,2,"C.B. BLANES ""A""",12,25,5
@@ -1565,26 +1565,26 @@ temporada,lliga_id,competicio,divisio,grup,grup_id,posicio,equip,punts_match,pun
 2026-27,38,Lliga Catalana Tres Bandes,4a DIVISIÓ,GRUP B,352,8,"C.B. BANYOLES ""D""",0,4,5
 2026-27,38,Lliga Catalana Tres Bandes,4a DIVISIÓ,GRUP C,353,1,"S. C. CORAL COLÓN ""B""",13,30,5
 2026-27,38,Lliga Catalana Tres Bandes,4a DIVISIÓ,GRUP C,353,2,"C.B. VIC ""B""",7,18,4
-2026-27,38,Lliga Catalana Tres Bandes,4a DIVISIÓ,GRUP C,353,3,"C.B. CANET ""C""",6,16,4
-2026-27,38,Lliga Catalana Tres Bandes,4a DIVISIÓ,GRUP C,353,4,"C.B. CARDONA ""B""",6,16,4
+2026-27,38,Lliga Catalana Tres Bandes,4a DIVISIÓ,GRUP C,353,3,"C.B. CARDONA ""B""",6,16,4
+2026-27,38,Lliga Catalana Tres Bandes,4a DIVISIÓ,GRUP C,353,4,"C.B. CANET ""C""",6,16,4
 2026-27,38,Lliga Catalana Tres Bandes,4a DIVISIÓ,GRUP C,353,5,"C.B. MANRESA ""B""",5,18,5
 2026-27,38,Lliga Catalana Tres Bandes,4a DIVISIÓ,GRUP C,353,6,"S.B.ESPLUGUES L'AVENÇ ""B""",5,16,4
 2026-27,38,Lliga Catalana Tres Bandes,4a DIVISIÓ,GRUP C,353,7,"C.B. MATARÓ ""E""",0,6,4
-2026-27,38,Lliga Catalana Tres Bandes,4a DIVISIÓ,GRUP D,354,1,"C.B. MONT-ROIG ""C""",8,22,5
-2026-27,38,Lliga Catalana Tres Bandes,4a DIVISIÓ,GRUP D,354,2,"S.B. LA GRAN PENYA ""C""",8,22,4
+2026-27,38,Lliga Catalana Tres Bandes,4a DIVISIÓ,GRUP D,354,1,"S.B. LA GRAN PENYA ""C""",11,29,5
+2026-27,38,Lliga Catalana Tres Bandes,4a DIVISIÓ,GRUP D,354,2,"C.B. MONT-ROIG ""C""",8,22,5
 2026-27,38,Lliga Catalana Tres Bandes,4a DIVISIÓ,GRUP D,354,3,"C.B. BANYOLES ""C""",7,22,5
-2026-27,38,Lliga Catalana Tres Bandes,4a DIVISIÓ,GRUP D,354,4,"C.B. BLANES ""B""",7,18,4
+2026-27,38,Lliga Catalana Tres Bandes,4a DIVISIÓ,GRUP D,354,4,"C.B. BLANES ""B""",7,19,5
 2026-27,38,Lliga Catalana Tres Bandes,4a DIVISIÓ,GRUP D,354,5,C.B. 2000 CERDANYOLA “C”,3,14,4
 2026-27,38,Lliga Catalana Tres Bandes,4a DIVISIÓ,GRUP D,354,6,C.B. MATADEPERA,3,14,4
 2026-27,38,Lliga Catalana Tres Bandes,4a DIVISIÓ,GRUP D,354,7,"C.B. LLEIDA ""C""",1,8,4
-2026-27,38,Lliga Catalana Tres Bandes,HONOR,GRUP A,343,1,"C.B. MATARÓ ""A""",13,31,5
+2026-27,38,Lliga Catalana Tres Bandes,HONOR,GRUP A,343,1,"C.B. MATARÓ ""A""",16,39,6
 2026-27,38,Lliga Catalana Tres Bandes,HONOR,GRUP A,343,2,"C.B. MONT-ROIG ""A""",11,28,5
 2026-27,38,Lliga Catalana Tres Bandes,HONOR,GRUP A,343,3,"C.B. SANT ADRIÀ ""A""",10,26,5
 2026-27,38,Lliga Catalana Tres Bandes,HONOR,GRUP A,343,4,"C.B. MONFORTE ""A""",9,25,5
 2026-27,38,Lliga Catalana Tres Bandes,HONOR,GRUP A,343,5,"B.C. GRANOLLERS ""B""",7,22,5
 2026-27,38,Lliga Catalana Tres Bandes,HONOR,GRUP A,343,6,"C.B. LLEIDA ""A""",5,19,5
 2026-27,38,Lliga Catalana Tres Bandes,HONOR,GRUP A,343,7,"C.B. SANT BOI ""A""",1,4,5
-2026-27,38,Lliga Catalana Tres Bandes,HONOR,GRUP A,343,8,B. C. OLESA,0,5,5
+2026-27,38,Lliga Catalana Tres Bandes,HONOR,GRUP A,343,8,B. C. OLESA,0,5,6
 2026-27,38,Lliga Catalana Tres Bandes,HONOR,GRUP B,344,1,"B.C. GRANOLLERS ""A""",14,40,5
 2026-27,38,Lliga Catalana Tres Bandes,HONOR,GRUP B,344,2,C. B. MOLLET “A”,10,25,5
 2026-27,38,Lliga Catalana Tres Bandes,HONOR,GRUP B,344,3,"C.B. BARCELONA ""A""",10,25,5
@@ -1593,11 +1593,11 @@ temporada,lliga_id,competicio,divisio,grup,grup_id,posicio,equip,punts_match,pun
 2026-27,38,Lliga Catalana Tres Bandes,HONOR,GRUP B,344,6,"C.B. SANT ADRIÀ ""B""",4,17,5
 2026-27,38,Lliga Catalana Tres Bandes,HONOR,GRUP B,344,7,"SB FOMENT MOLINS ""A""",1,12,5
 2026-27,38,Lliga Catalana Tres Bandes,HONOR,GRUP B,344,8,S.B. CASAL CERVERA,1,6,5
-2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,1,"C.B. MONT-ROIG ""A""",9,20,3
-2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,2,"C.B. 2000 CERDANYOLA ""A""",7,16,3
-2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,3,C.B PRAT,6,14,3
-2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,4,"C.B. SANT ADRIÀ ""B""",4,15,4
-2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,5,"S.B. FOMENT MOLINS ""B""",4,12,3
+2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,1,"C.B. MONT-ROIG ""A""",9,22,4
+2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,2,"S.B. FOMENT MOLINS ""B""",7,18,4
+2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,3,"C.B. 2000 CERDANYOLA ""A""",7,16,3
+2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,4,C.B PRAT,6,14,3
+2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,5,"C.B. SANT ADRIÀ ""B""",4,15,4
 2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,6,"C.B. SANTS ""B""",3,14,4
 2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,7,C.B PUNT D'ATAC,3,11,4
 2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,8,S.B.P.E. CENTELLES,2,10,4
