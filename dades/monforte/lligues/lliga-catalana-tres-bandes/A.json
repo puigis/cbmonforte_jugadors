@@ -6,7 +6,7 @@
  "competicio": "Lliga Catalana Tres Bandes · Honor · Grup A",
  "modalitat": "Tres bandes",
  "temporada": "2026-27",
- "updated": "2026-12-06T17:54+00:00",
+ "updated": "2026-12-07T22:32+00:00",
  "players": [
   {
    "id": "garcia-alarcon-ricardo",
@@ -330,6 +330,59 @@
      "car_rival": 24
     }
    ]
+  },
+  {
+   "id": "j06",
+   "jornada": "6",
+   "date": "2026-12-19",
+   "rival": "C.B. MONT-ROIG \"A\"",
+   "venue": "F",
+   "punts_match": [
+    0,
+    0
+   ],
+   "results": [
+    {
+     "pid": "garcia-alarcon-ricardo",
+     "car": 40,
+     "ent": 31,
+     "sm": 7,
+     "res": "G",
+     "mod": "Tres bandes",
+     "rival": "Chacón López, Carlos J.",
+     "car_rival": 35
+    },
+    {
+     "pid": "zuleta-giraldo-john-jairo",
+     "car": 40,
+     "ent": 41,
+     "sm": 7,
+     "res": "G",
+     "mod": "Tres bandes",
+     "rival": "Font Giménez, Joan Anton",
+     "car_rival": 39
+    },
+    {
+     "pid": "lozano-herrero-manuel",
+     "car": 38,
+     "ent": 50,
+     "sm": 4,
+     "res": "G",
+     "mod": "Tres bandes",
+     "rival": "Angarita Cristancho, Alexander",
+     "car_rival": 27
+    },
+    {
+     "pid": "juarez-de-alarcon-jorge",
+     "car": 28,
+     "ent": 37,
+     "sm": 3,
+     "res": "P",
+     "mod": "Tres bandes",
+     "rival": "Prats Peri, Iván",
+     "car_rival": 40
+    }
+   ]
   }
  ],
  "calendar": [
@@ -373,7 +426,7 @@
    "date": "2026-12-19",
    "rival": "C.B. MONT-ROIG \"A\"",
    "venue": "F",
-   "played": false
+   "played": true
   },
   {
    "jornada": "7",

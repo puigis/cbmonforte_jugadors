@@ -1,24 +1,64 @@
 {
  "modalitat": "Tres bandes",
- "updated": "2026-12-06T17:54+00:00",
+ "updated": "2026-12-07T22:32+00:00",
  "jugadors": [
   {
    "id": "garcia-alarcon-ricardo",
    "name": "García Alarcón, Ricardo",
-   "partides": 12,
-   "G": 11,
+   "partides": 13,
+   "G": 12,
    "E": 0,
    "P": 1,
-   "caramboles": 465,
-   "entrades": 389,
+   "caramboles": 505,
+   "entrades": 420,
    "serie_major": 9,
    "temporades": [
     "2026-27"
    ],
-   "mitjana": 1.195,
+   "mitjana": 1.202,
    "ranking": {
     "posicio": 6,
     "mitjana": 1.23871,
+    "data": "2026-12-01"
+   }
+  },
+  {
+   "id": "zuleta-giraldo-john-jairo",
+   "name": "Zuleta Giraldo, John Jairo",
+   "partides": 13,
+   "G": 6,
+   "E": 1,
+   "P": 6,
+   "caramboles": 420,
+   "entrades": 507,
+   "serie_major": 9,
+   "temporades": [
+    "2026-27"
+   ],
+   "mitjana": 0.828,
+   "ranking": {
+    "posicio": 35,
+    "mitjana": 0.80583,
+    "data": "2026-12-01"
+   }
+  },
+  {
+   "id": "lozano-herrero-manuel",
+   "name": "Lozano Herrero, Manuel",
+   "partides": 12,
+   "G": 6,
+   "E": 0,
+   "P": 6,
+   "caramboles": 355,
+   "entrades": 471,
+   "serie_major": 6,
+   "temporades": [
+    "2026-27"
+   ],
+   "mitjana": 0.754,
+   "ranking": {
+    "posicio": 48,
+    "mitjana": 0.7534,
     "data": "2026-12-01"
    }
   },
@@ -59,46 +99,6 @@
    "ranking": {
     "posicio": 67,
     "mitjana": 0.69628,
-    "data": "2026-12-01"
-   }
-  },
-  {
-   "id": "zuleta-giraldo-john-jairo",
-   "name": "Zuleta Giraldo, John Jairo",
-   "partides": 12,
-   "G": 5,
-   "E": 1,
-   "P": 6,
-   "caramboles": 380,
-   "entrades": 466,
-   "serie_major": 9,
-   "temporades": [
-    "2026-27"
-   ],
-   "mitjana": 0.815,
-   "ranking": {
-    "posicio": 35,
-    "mitjana": 0.80583,
-    "data": "2026-12-01"
-   }
-  },
-  {
-   "id": "lozano-herrero-manuel",
-   "name": "Lozano Herrero, Manuel",
-   "partides": 11,
-   "G": 5,
-   "E": 0,
-   "P": 6,
-   "caramboles": 317,
-   "entrades": 421,
-   "serie_major": 6,
-   "temporades": [
-    "2026-27"
-   ],
-   "mitjana": 0.753,
-   "ranking": {
-    "posicio": 48,
-    "mitjana": 0.7534,
     "data": "2026-12-01"
    }
   },
@@ -283,6 +283,26 @@
    }
   },
   {
+   "id": "juarez-de-alarcon-jorge",
+   "name": "Juárez De Alarcón, Jorge",
+   "partides": 4,
+   "G": 2,
+   "E": 1,
+   "P": 1,
+   "caramboles": 138,
+   "entrades": 177,
+   "serie_major": 6,
+   "temporades": [
+    "2026-27"
+   ],
+   "mitjana": 0.78,
+   "ranking": {
+    "posicio": 66,
+    "mitjana": 0.69739,
+    "data": "2026-12-01"
+   }
+  },
+  {
    "id": "rocha-vera-jeferson",
    "name": "Rocha Vera, Jeferson",
    "partides": 4,
@@ -359,26 +379,6 @@
    "ranking": {
     "posicio": 343,
     "mitjana": 0.35865,
-    "data": "2026-12-01"
-   }
-  },
-  {
-   "id": "juarez-de-alarcon-jorge",
-   "name": "Juárez De Alarcón, Jorge",
-   "partides": 3,
-   "G": 2,
-   "E": 1,
-   "P": 0,
-   "caramboles": 110,
-   "entrades": 140,
-   "serie_major": 6,
-   "temporades": [
-    "2026-27"
-   ],
-   "mitjana": 0.786,
-   "ranking": {
-    "posicio": 66,
-    "mitjana": 0.69739,
     "data": "2026-12-01"
    }
   },
@@ -644,6 +644,82 @@
   }
  ],
  "partides": [
+  {
+   "data": "2026-12-19",
+   "temporada": "2026-27",
+   "tipus": "lliga",
+   "competicio": "Lliga Catalana Tres Bandes",
+   "divisio": "HONOR",
+   "fase": "GRUP A",
+   "jornada": "6",
+   "pid": "garcia-alarcon-ricardo",
+   "equip": "C.B. MONFORTE \"A\"",
+   "rival": "Chacón López, Carlos J.",
+   "equip_rival": "C.B. MONT-ROIG \"A\"",
+   "car": 40,
+   "sm": 7,
+   "ent": 31,
+   "car_rival": 35,
+   "sm_rival": 11,
+   "res": "G"
+  },
+  {
+   "data": "2026-12-19",
+   "temporada": "2026-27",
+   "tipus": "lliga",
+   "competicio": "Lliga Catalana Tres Bandes",
+   "divisio": "HONOR",
+   "fase": "GRUP A",
+   "jornada": "6",
+   "pid": "zuleta-giraldo-john-jairo",
+   "equip": "C.B. MONFORTE \"A\"",
+   "rival": "Font Giménez, Joan Anton",
+   "equip_rival": "C.B. MONT-ROIG \"A\"",
+   "car": 40,
+   "sm": 7,
+   "ent": 41,
+   "car_rival": 39,
+   "sm_rival": 5,
+   "res": "G"
+  },
+  {
+   "data": "2026-12-19",
+   "temporada": "2026-27",
+   "tipus": "lliga",
+   "competicio": "Lliga Catalana Tres Bandes",
+   "divisio": "HONOR",
+   "fase": "GRUP A",
+   "jornada": "6",
+   "pid": "lozano-herrero-manuel",
+   "equip": "C.B. MONFORTE \"A\"",
+   "rival": "Angarita Cristancho, Alexander",
+   "equip_rival": "C.B. MONT-ROIG \"A\"",
+   "car": 38,
+   "sm": 4,
+   "ent": 50,
+   "car_rival": 27,
+   "sm_rival": 4,
+   "res": "G"
+  },
+  {
+   "data": "2026-12-19",
+   "temporada": "2026-27",
+   "tipus": "lliga",
+   "competicio": "Lliga Catalana Tres Bandes",
+   "divisio": "HONOR",
+   "fase": "GRUP A",
+   "jornada": "6",
+   "pid": "juarez-de-alarcon-jorge",
+   "equip": "C.B. MONFORTE \"A\"",
+   "rival": "Prats Peri, Iván",
+   "equip_rival": "C.B. MONT-ROIG \"A\"",
+   "car": 28,
+   "sm": 3,
+   "ent": 37,
+   "car_rival": 40,
+   "sm_rival": 9,
+   "res": "P"
+  },
   {
    "data": "2026-12-05",
    "temporada": "2026-27",
