@@ -32,6 +32,7 @@ header h1{font-size:24px}header p{margin:4px 0 0}
   <div><h1>Quadrar caixes</h1><p class="mute">CB Monforte · full de caixa contra factures i tiquets</p></div>
   <div class="tabs" role="tablist">
     <button role="tab" id="tabNova" aria-selected="true">Nova setmana</button>
+    <button role="tab" id="tabFact" aria-selected="false">Factures</button>
     <button role="tab" id="tabHist" aria-selected="false">Historial</button>
   </div>
 </header>
@@ -106,6 +107,26 @@ textarea{width:100%;min-height:70px;margin-top:6px}
 </section>
 
 <style>
+.fhead{display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap}.fhead label{display:flex;flex-direction:column;font-size:13px;color:var(--mute);gap:3px}
+select{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:7px 10px}
+.tree{margin-top:16px}.prov{margin-bottom:12px}.prov h3{font-size:15px;margin-bottom:6px}.prov h3::before{content:"📁 "}
+.fitem{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-bottom:6px}
+.fitem img,.fitem .pdf{width:44px;height:44px;object-fit:cover;border-radius:6px;border:1px solid var(--line);flex:none;display:flex;align-items:center;justify-content:center;font-size:11px;background:var(--bg)}
+.fitem .grow{flex:1;min-width:0}.fitem .grow b{display:block;overflow-wrap:anywhere}.del{border:0;background:none;color:var(--bad);font-size:18px;padding:4px 8px}
+</style>
+<section id="viewFact" hidden>
+  <div class="card">
+    <div class="fhead">
+      <label>Mes<select id="fMes"></select></label>
+      <button class="go" id="btnZip" style="margin-left:0">Descarregar carpetes (zip)</button>
+      <span class="mute" id="zipMsg" style="font-size:13px"></span>
+    </div>
+    <p class="mute" style="margin:10px 0 0;font-size:13px">Cada factura o tiquet que llegeix l'app es desa aquí, en aquest mòbil, ordenat per <b>mes de la factura / proveïdor / número</b>. Per defecte surt el mes anterior.</p>
+  </div>
+  <div class="tree" id="fTree"></div>
+</section>
+
+<style>
 .zoom{position:fixed;inset:0;background:rgba(0,0,0,.8);display:flex;align-items:center;justify-content:center;padding:20px;z-index:10}.zoom img{max-width:100%;max-height:100%;border-radius:8px}
 </style>
 <div class="zoom" id="zoom" hidden><img id="zoomImg" alt="Tiquet ampliat"></div>
@@ -124,9 +145,9 @@ const LS="quadrarCaixes.setmanes";const lsGet=k=>{try{return localStorage.getIte
 const f=x=>x.toISOString().slice(0,10);$("wkFrom").value=f(mon);$("wkTo").value=f(sun)})();
 
 /* ---- pestanyes ---- */
-function show(v){$("viewNova").hidden=v!=="nova";$("viewRes").hidden=v!=="res";$("viewHist").hidden=v!=="hist";
-$("tabNova").setAttribute("aria-selected",v!=="hist");$("tabHist").setAttribute("aria-selected",v==="hist");if(v==="hist")loadHist()}
-$("tabNova").onclick=()=>show(state.result?"res":"nova");$("tabHist").onclick=()=>show("hist");
+function show(v){$("viewNova").hidden=v!=="nova";$("viewRes").hidden=v!=="res";$("viewHist").hidden=v!=="hist";$("viewFact").hidden=v!=="fact";
+$("tabNova").setAttribute("aria-selected",v==="nova"||v==="res");$("tabHist").setAttribute("aria-selected",v==="hist");$("tabFact").setAttribute("aria-selected",v==="fact");if(v==="hist")loadHist();if(v==="fact")loadFact()}
+$("tabNova").onclick=()=>show(state.result?"res":"nova");$("tabHist").onclick=()=>show("hist");$("tabFact").onclick=()=>show("fact");
 
 /* ---- pujada de fitxers ---- */
 function setupDrop(dropId,inId,key){const d=$(dropId),inp=$(inId);
@@ -143,9 +164,9 @@ $("btnGo").disabled=!(state.full.length&&state.tiq.length&&sample)}
 
 /* ---- conversió de fitxers ---- */
 function loadScript(src){return new Promise((res,rej)=>{const s=document.createElement("script");s.src=src;s.onload=res;s.onerror=()=>rej(new Error("No s'ha pogut carregar "+src));document.head.append(s)})}
-async function shrink(blob){const url=URL.createObjectURL(blob);try{const im=await new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=rej;i.src=url});
-const max=1600,k=Math.min(1,max/Math.max(im.naturalWidth,im.naturalHeight));const c=document.createElement("canvas");c.width=Math.round(im.naturalWidth*k);c.height=Math.round(im.naturalHeight*k);
-c.getContext("2d").drawImage(im,0,0,c.width,c.height);return await new Promise(r=>c.toBlob(r,"image/jpeg",.85))}finally{URL.revokeObjectURL(url)}}
+async function shrink(blob,max=1600,q=.85){const url=URL.createObjectURL(blob);try{const im=await new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=rej;i.src=url});
+const k=Math.min(1,max/Math.max(im.naturalWidth,im.naturalHeight));const c=document.createElement("canvas");c.width=Math.round(im.naturalWidth*k);c.height=Math.round(im.naturalHeight*k);
+c.getContext("2d").drawImage(im,0,0,c.width,c.height);return await new Promise(r=>c.toBlob(r,"image/jpeg",q))}finally{URL.revokeObjectURL(url)}}
 async function pdfToImages(file){if(!window.pdfjsLib){await loadScript("https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js");await loadScript("https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js")}
 const pdf=await pdfjsLib.getDocument({data:await file.arrayBuffer()}).promise;const out=[];
 for(let p=1;p<=Math.min(pdf.numPages,8);p++){const page=await pdf.getPage(p);const vp=page.getViewport({scale:2});const c=document.createElement("canvas");c.width=vp.width;c.height=vp.height;
@@ -195,6 +216,7 @@ try{
   for(let i=0;i<state.tiq.length;i++){progress(`Llegint tiquet ${i+1} de ${state.tiq.length}…`,done/steps);
     const parts=await toParts(state.tiq[i]);let r;
     try{r=await ask(P_TIQ,parts.images||[])}catch(e){if(e&&e.code==="rate_limited")throw e;r={tiquets:[{proveidor:"(no llegit)",concepte:state.tiq[i].file.name,total:null,llegible:false}]}}
+    try{await arxiva(state.tiq[i].file,r.tiquets||[])}catch(e){console.warn("No s'ha pogut desar",e)}
     for(const t of (r.tiquets||[]))tiq.push({id:"T"+(tiq.length+1),foto:i,fotoNom:state.tiq[i].file.name,proveidor:t.proveidor||"",data:t.data||null,numero:t.numero||null,concepte:t.concepte||"",total:num(t.total),tipus:t.tipus||null,llegible:t.llegible!==false});
     done++}
   progress("Aparellant pagaments i tiquets…",done/steps);
@@ -259,6 +281,54 @@ function loadHist(){const box=$("histList");let all={};try{all=JSON.parse(lsGet(
     const n=(r.items||[]).filter(i=>i.estat!=="ok").length;b.append(l,el("span","tag "+(n?"bad":"ok"),n?n+" incidència"+(n>1?"es":""):"Quadra"));b.onclick=()=>{renderResult(r,false);show("res")};box.append(b)})}
 
 $("zoom").onclick=()=>{$("zoom").hidden=true};
+
+/* ---- arxiu de factures (IndexedDB, en aquest mòbil) ---- */
+const MESOS=["Gener","Febrer","Març","Abril","Maig","Juny","Juliol","Agost","Setembre","Octubre","Novembre","Desembre"];
+const mesNom=k=>{const [y,m]=k.split("-");return MESOS[+m-1]+" "+y};
+const netNom=s=>String(s||"").normalize("NFC").replace(/[\\/:*?"<>|#&%{}$!'@+`=]/g," ").replace(/\s+/g," ").trim().slice(0,60).replace(/[. ]+$/,"");
+let idbP=null;
+function idb(){return idbP||(idbP=new Promise((res,rej)=>{const r=indexedDB.open("caixes-factures",1);r.onupgradeneeded=()=>{const s=r.result.createObjectStore("factures",{keyPath:"id"});s.createIndex("mes","mes")};r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}))}
+async function idbDo(mode,fn){const d=await idb();return new Promise((res,rej)=>{const tx=d.transaction("factures",mode);const st=tx.objectStore("factures");let out;const r=fn(st);if(r)r.onsuccess=()=>{out=r.result};tx.oncomplete=()=>res(out);tx.onerror=()=>rej(tx.error)})}
+async function arxiva(file,tiquets){
+  const isPdf=/\.pdf$/i.test(file.name)||file.type==="application/pdf";
+  const blob=isPdf?file:await shrink(file,2400,.9);const ext=isPdf?"pdf":"jpg";
+  const avui=new Date().toISOString().slice(0,10);
+  const list=tiquets.length?tiquets:[{proveidor:null,numero:null,data:null}];
+  for(const t of list){
+    const data=/^\d{4}-\d{2}-\d{2}$/.test(t.data||"")?t.data:avui;const mes=data.slice(0,7);
+    const prov=netNom(t.proveidor)||"Sense proveidor";const base=netNom(t.numero)||prov;
+    const id=[mes,prov.toLowerCase(),base.toLowerCase(),num(t.total)??"",file.name,file.size].join("|");
+    await idbDo("readwrite",st=>st.put({id,mes,data,proveidor:prov,base,ext,tipus:t.tipus||null,total:num(t.total),blob,desat:new Date().toISOString()}))}}
+function mesAnterior(){const d=new Date();d.setDate(1);d.setMonth(d.getMonth()-1);return d.toISOString().slice(0,7)}
+async function totes(){return (await idbDo("readonly",st=>st.getAll()))||[]}
+let fUrls=[];
+async function loadFact(){const sel=$("fMes"),tree=$("fTree");let all=[];
+  try{all=await totes()}catch(e){tree.replaceChildren(el("p","err","Aquest navegador no deixa desar factures: "+(e&&e.message||e)));return}
+  const ant=mesAnterior();const mesos=[...new Set(all.map(f=>f.mes).concat([ant]))].sort().reverse();const cur=sel.value||ant;
+  sel.replaceChildren(...mesos.map(m=>{const o=el("option",null,mesNom(m)+(m===ant?" (mes anterior)":""));o.value=m;return o}));sel.value=mesos.includes(cur)?cur:ant;
+  fUrls.forEach(u=>URL.revokeObjectURL(u));fUrls=[];
+  const fs=all.filter(f=>f.mes===sel.value);tree.replaceChildren();$("btnZip").disabled=!fs.length;
+  if(!fs.length){tree.append(el("p","mute","No hi ha cap factura desada de "+mesNom(sel.value)+"."));return}
+  const noms=nomsZip(fs);const per={};fs.forEach(f=>(per[f.proveidor]=per[f.proveidor]||[]).push(f));
+  tree.append(el("h2",null,`📁 ${mesNom(sel.value)} · ${fs.length} document${fs.length>1?"s":""}`));
+  Object.keys(per).sort((a,b)=>a.localeCompare(b,"ca")).forEach(p=>{const box=el("div","prov");box.append(el("h3",null,p));
+    per[p].sort((a,b)=>a.data<b.data?-1:1).forEach(f=>{const r=el("div","fitem");
+      if(f.ext==="jpg"){const u=URL.createObjectURL(f.blob);fUrls.push(u);const im=new Image();im.src=u;im.alt=f.base;im.onclick=()=>{$("zoomImg").src=u;$("zoom").hidden=false};r.append(im)}else r.append(el("div","pdf","PDF"));
+      const g=el("div","grow");g.append(el("b",null,noms.get(f.id).split("/").pop()),el("span","mute num",[fmtD(f.data),f.tipus,f.total!=null?eur(f.total):null].filter(Boolean).join(" · ")));r.append(g);
+      const d=el("button","del","🗑");d.title="Treure";d.onclick=async()=>{if(d.dataset.sure){await idbDo("readwrite",st=>st.delete(f.id));loadFact()}else{d.dataset.sure="1";d.textContent="Treure?";d.style.fontSize="13px"}};r.append(d);box.append(r)});
+    tree.append(box)})}
+function nomsZip(fs){const m=new Map,used=new Set;
+  fs.slice().sort((a,b)=>a.desat<b.desat?-1:1).forEach(f=>{const dir=mesNom(f.mes)+"/"+f.proveidor+"/";let n=f.base,k=2;while(used.has((dir+n+"."+f.ext).toLowerCase()))n=f.base+" ("+(k++)+")";used.add((dir+n+"."+f.ext).toLowerCase());m.set(f.id,dir+n+"."+f.ext)});return m}
+$("fMes").onchange=loadFact;
+$("btnZip").onclick=async()=>{const b=$("btnZip"),msg=$("zipMsg");b.disabled=true;msg.textContent="Preparant el zip…";
+  try{if(!window.JSZip)await loadScript("https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js");
+    const mes=$("fMes").value;const fs=(await totes()).filter(f=>f.mes===mes);const noms=nomsZip(fs);const zip=new JSZip();
+    fs.forEach(f=>zip.file(noms.get(f.id),f.blob,{date:new Date(f.desat)}));
+    const out=await zip.generateAsync({type:"blob",compression:"STORE"});const nom="factures "+mesNom(mes)+".zip";
+    const file=new File([out],nom,{type:"application/zip"});
+    if(navigator.canShare&&navigator.canShare({files:[file]})&&/iPhone|iPad/i.test(navigator.userAgent)){try{await navigator.share({files:[file],title:nom});msg.textContent="Fet ✓";return}catch(e){if(e.name==="AbortError"){msg.textContent="";return}}}
+    const a=document.createElement("a");a.href=URL.createObjectURL(out);a.download=nom;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000);msg.textContent="Descarregat ✓"}
+  catch(e){msg.textContent="Error: "+(e&&e.message||e)}finally{b.disabled=false}};
 
 /* ---- contrasenya recordada ---- */
 $("pwd").value=lsGet("quadrarCaixes.pwd")||"";$("pwd").oninput=()=>lsSet("quadrarCaixes.pwd",$("pwd").value);renderFiles();
