@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAIXES</title>
+<meta name="theme-color" content="#0e3b28">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CAIXES">
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--ink:#1d1d1b;--mute:#6b6a64;--line:#e3e1d9;--acc:#1f5f4a;--accS:#e4efe9;--ok:#2e7d4f;--okS:#e3f2e8;--warn:#b26a00;--warnS:#fbf0dc;--bad:#b3261e;--badS:#fbe5e3}
+@media (prefers-color-scheme:dark){:root{--bg:#161614;--card:#21211e;--ink:#ecebe6;--mute:#a09f97;--line:#36352f;--acc:#7cc6a6;--accS:#1f2f28;--ok:#7cc69a;--okS:#1d2e23;--warn:#e6b25a;--warnS:#33291a;--bad:#f08a80;--badS:#3a1f1c}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{margin:0;line-height:1.2}button{font:inherit;cursor:pointer}.wrap{max-width:980px;margin:0 auto;padding:20px 16px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}.mute{color:var(--mute)}.num{font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+header h1{font-size:24px}header p{margin:4px 0 0}
+.tabs{display:flex;gap:6px}.tabs button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:7px 14px;border-radius:999px}
+.tabs button[aria-selected=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+</style>
+<div class="wrap">
+<header>
+  <div><h1>Quadrar caixes</h1><p class="mute">CB Monforte · full de caixa contra factures i tiquets</p></div>
+  <div class="tabs" role="tablist">
+    <button role="tab" id="tabNova" aria-selected="true">Nova setmana</button>
+    <button role="tab" id="tabHist" aria-selected="false">Historial</button>
+  </div>
+</header>
+
+<style>
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:720px){.grid2{grid-template-columns:1fr}}
+.drop{border:2px dashed var(--line);border-radius:12px;padding:18px;text-align:center;transition:border-color .15s,background .15s;min-height:150px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.drop.over{border-color:var(--acc);background:var(--accS)}.drop h3{font-size:16px}
+.pick{display:inline-block;background:var(--accS);color:var(--acc);border:0;border-radius:8px;padding:7px 14px;font-weight:600}
+.files{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;justify-content:center}
+.chip{position:relative;width:64px;height:64px;border-radius:8px;overflow:hidden;border:1px solid var(--line);background:var(--bg);display:flex;align-items:center;justify-content:center;font-size:11px;text-align:center;padding:2px}
+.chip img{width:100%;height:100%;object-fit:cover}.chip .x{position:absolute;top:2px;right:2px;width:20px;height:20px;border-radius:50%;border:0;background:rgba(0,0,0,.6);color:#fff;font-size:12px;line-height:20px;padding:0}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:14px}
+.row label{display:flex;flex-direction:column;font-size:13px;color:var(--mute);gap:3px}
+input[type=text],input[type=date],textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:7px 10px}
+.go{background:var(--acc);color:#fff;border:0;border-radius:10px;padding:11px 22px;font-weight:700;margin-left:auto}.go:disabled{opacity:.45;cursor:not-allowed}
+.status{margin-top:12px;font-size:14px}.status .bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:6px}.status .bar i{display:block;height:100%;width:0;background:var(--acc);transition:width .3s}
+.err{color:var(--bad)}
+</style>
+<section id="viewNova">
+  <div class="grid2">
+    <div class="card drop" id="dropFull">
+      <h3>1 · Full de caixes</h3>
+      <p class="mute" style="margin:0">Foto, captura, PDF, Excel o CSV</p>
+      <div><button class="pick" data-for="inFull">Triar fitxer</button></div>
+      <input type="file" id="inFull" hidden multiple accept="image/*,.pdf,.xlsx,.xls,.csv,.ods">
+      <div class="files" id="filesFull"></div>
+    </div>
+    <div class="card drop" id="dropTiq">
+      <h3>2 · Factures i tiquets</h3>
+      <p class="mute" style="margin:0">Fotos (una o diverses per foto) o PDF</p>
+      <div><button class="pick" data-for="inTiq">Afegir fotos</button></div>
+      <input type="file" id="inTiq" hidden multiple accept="image/*,.pdf">
+      <div class="files" id="filesTiq"></div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <div class="row" style="margin-top:0">
+      <label>Setmana del<input type="date" id="wkFrom"></label>
+      <label>al<input type="date" id="wkTo"></label>
+      <button class="go" id="btnGo" disabled>Comparar</button>
+    </div>
+    <div class="status" id="status" hidden><span id="statusTxt"></span><div class="bar"><i id="statusBar"></i></div></div>
+    <div class="row"><label>Contrasenya de l'app<input type="password" id="pwd" placeholder="La que vas posar a Vercel" autocomplete="current-password"></label><span class="mute" style="font-size:13px">Es recorda en aquest mòbil.</span></div>
+  </div>
+</section>
+
+<style>
+.sum{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0}@media(max-width:720px){.sum{grid-template-columns:repeat(2,1fr)}}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}.kpi b{display:block;font-size:22px}.kpi span{font-size:13px;color:var(--mute)}
+.verdict{border-radius:12px;padding:14px 16px;font-weight:600;margin-top:18px}.verdict.ok{background:var(--okS);color:var(--ok)}.verdict.bad{background:var(--badS);color:var(--bad)}
+.verdict p{font-weight:400;margin:6px 0 0;color:var(--ink)}
+.sec{margin-top:22px}.sec h2{font-size:17px;margin-bottom:8px;display:flex;gap:8px;align-items:center}
+.item{display:grid;grid-template-columns:96px 1fr 1fr;gap:12px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px;align-items:start}
+@media(max-width:720px){.item{grid-template-columns:1fr}}
+.item.ok{border-left-color:var(--ok)}.item.warn{border-left-color:var(--warn)}.item.bad{border-left-color:var(--bad)}
+.tag{display:inline-block;font-size:12px;font-weight:700;border-radius:6px;padding:2px 8px}.tag.ok{background:var(--okS);color:var(--ok)}.tag.warn{background:var(--warnS);color:var(--warn)}.tag.bad{background:var(--badS);color:var(--bad)}
+.side small{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}.side .amt{font-weight:700}
+.note{grid-column:1/-1;font-size:13px;color:var(--mute);margin:0}
+.thumb{width:40px;height:40px;object-fit:cover;border-radius:6px;border:1px solid var(--line);float:right;margin-left:8px;cursor:zoom-in}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.btn2{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:8px 14px}
+textarea{width:100%;min-height:70px;margin-top:6px}
+</style>
+<section id="viewRes" hidden></section>
+
+<style>
+.hist{display:flex;flex-direction:column;gap:8px}.hrow{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;cursor:pointer;text-align:left;color:var(--ink);width:100%}
+.hrow:hover{border-color:var(--acc)}
+</style>
+<section id="viewHist" hidden>
+  <div class="hist" id="histList"><p class="mute">Carregant historial…</p></div>
+</section>
+
+<style>
+.zoom{position:fixed;inset:0;background:rgba(0,0,0,.8);display:flex;align-items:center;justify-content:center;padding:20px;z-index:10}.zoom img{max-width:100%;max-height:100%;border-radius:8px}
+</style>
+<div class="zoom" id="zoom" hidden><img id="zoomImg" alt="Tiquet ampliat"></div>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const eur=n=>(typeof n==="number"&&isFinite(n))?n.toLocaleString("ca-ES",{style:"currency",currency:"EUR"}):"—";
+const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
+const state={full:[],tiq:[],result:null};
+let sample=true,db=true;
+const LS="quadrarCaixes.setmanes";const lsGet=k=>{try{return localStorage.getItem(k)}catch{return null}};const lsSet=(k,v)=>{try{localStorage.setItem(k,v);return true}catch{return false}};
+
+/* ---- dates per defecte: setmana anterior (dl-dg) ---- */
+(function(){const d=new Date();const dow=(d.getDay()+6)%7;const mon=new Date(d);mon.setDate(d.getDate()-dow-7);const sun=new Date(mon);sun.setDate(mon.getDate()+6);
+const f=x=>x.toISOString().slice(0,10);$("wkFrom").value=f(mon);$("wkTo").value=f(sun)})();
+
+/* ---- pestanyes ---- */
+function show(v){$("viewNova").hidden=v!=="nova";$("viewRes").hidden=v!=="res";$("viewHist").hidden=v!=="hist";
+$("tabNova").setAttribute("aria-selected",v!=="hist");$("tabHist").setAttribute("aria-selected",v==="hist");if(v==="hist")loadHist()}
+$("tabNova").onclick=()=>show(state.result?"res":"nova");$("tabHist").onclick=()=>show("hist");
+
+/* ---- pujada de fitxers ---- */
+function setupDrop(dropId,inId,key){const d=$(dropId),inp=$(inId);
+d.querySelector(".pick").onclick=()=>inp.click();inp.onchange=()=>{addFiles(key,inp.files);inp.value=""};
+["dragenter","dragover"].forEach(ev=>d.addEventListener(ev,e=>{e.preventDefault();d.classList.add("over")}));
+["dragleave","drop"].forEach(ev=>d.addEventListener(ev,e=>{e.preventDefault();d.classList.remove("over")}));
+d.addEventListener("drop",e=>addFiles(key,e.dataTransfer.files))}
+setupDrop("dropFull","inFull","full");setupDrop("dropTiq","inTiq","tiq");
+function addFiles(key,list){for(const f of list){state[key].push({file:f,url:f.type.startsWith("image/")?URL.createObjectURL(f):null})}renderFiles()}
+function renderFiles(){for(const key of ["full","tiq"]){const box=$(key==="full"?"filesFull":"filesTiq");box.replaceChildren();
+state[key].forEach((it,i)=>{const c=el("div","chip");if(it.url){const im=new Image();im.src=it.url;im.alt=it.file.name;c.append(im)}else c.append(el("span",null,it.file.name));
+const x=el("button","x","✕");x.title="Treure";x.onclick=()=>{state[key].splice(i,1);renderFiles()};c.append(x);box.append(c)})}
+$("btnGo").disabled=!(state.full.length&&state.tiq.length&&sample)}
+
+/* ---- conversió de fitxers ---- */
+function loadScript(src){return new Promise((res,rej)=>{const s=document.createElement("script");s.src=src;s.onload=res;s.onerror=()=>rej(new Error("No s'ha pogut carregar "+src));document.head.append(s)})}
+async function shrink(blob){const url=URL.createObjectURL(blob);try{const im=await new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=rej;i.src=url});
+const max=1600,k=Math.min(1,max/Math.max(im.naturalWidth,im.naturalHeight));const c=document.createElement("canvas");c.width=Math.round(im.naturalWidth*k);c.height=Math.round(im.naturalHeight*k);
+c.getContext("2d").drawImage(im,0,0,c.width,c.height);return await new Promise(r=>c.toBlob(r,"image/jpeg",.85))}finally{URL.revokeObjectURL(url)}}
+async function pdfToImages(file){if(!window.pdfjsLib){await loadScript("https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js");await loadScript("https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js")}
+const pdf=await pdfjsLib.getDocument({data:await file.arrayBuffer()}).promise;const out=[];
+for(let p=1;p<=Math.min(pdf.numPages,8);p++){const page=await pdf.getPage(p);const vp=page.getViewport({scale:2});const c=document.createElement("canvas");c.width=vp.width;c.height=vp.height;
+await page.render({canvasContext:c.getContext("2d"),viewport:vp}).promise;out.push(await shrink(await new Promise(r=>c.toBlob(r,"image/png"))))}return out}
+async function sheetToText(file){if(/\.csv$/i.test(file.name))return await file.text();
+if(!window.XLSX)await loadScript("https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js");
+const wb=XLSX.read(await file.arrayBuffer());return wb.SheetNames.map(n=>"### Full: "+n+"\n"+XLSX.utils.sheet_to_csv(wb.Sheets[n])).join("\n\n")}
+async function toParts(it){const f=it.file;if(f.type.startsWith("image/"))return{images:[await shrink(f)]};
+if(/\.pdf$/i.test(f.name)||f.type==="application/pdf")return{images:await pdfToImages(f)};return{text:await sheetToText(f)}}
+
+/* ---- crides a Claude ---- */
+const b64=blob=>new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(String(r.result).split(",")[1]);r.onerror=rej;r.readAsDataURL(blob)});
+async function ask(prompt,images){const imgs=[];for(const b of (images||[]))imgs.push(await b64(b));
+  const r=await fetch("/api/claude",{method:"POST",headers:{"content-type":"application/json","x-app-password":$("pwd").value},body:JSON.stringify({prompt,images:imgs})});
+  let data=null;try{data=await r.json()}catch{}
+  if(r.status===401)throw{code:"pwd",message:"Contrasenya incorrecta"};
+  if(r.status===429)throw{code:"rate_limited",message:"Massa peticions"};
+  if(r.status===413)throw{code:"big",message:"Les fotos pesen massa. Prova amb menys pàgines o fotos més petites."};
+  if(!r.ok)throw{code:"api",message:(data&&data.error)||("Error "+r.status)};return data}
+const P_FULL=`Ets el tresorer d'un club de billar (CB Monforte). Tens el FULL DE CAIXES de la setmana del {FROM} al {TO}.
+Extreu TOTS els PAGAMENTS (sortides de diners, despeses, compres, pagaments a proveïdors). No incloguis ingressos, quotes cobrades, vendes de bar ni saldos.
+Respon NOMÉS amb JSON: {"pagaments":[{"data":"YYYY-MM-DD o null","concepte":"text","proveidor":"text o null","import":numero_positiu,"forma":"efectiu/targeta/transferència o null"}],"total_full":numero_o_null,"avisos":"text curt sobre res il·legible o dubtós, o null"}
+"total_full" és el total de pagaments si el full l'indica explícitament. Fes servir punt decimal. Si una xifra no es llegeix bé, posa la teva millor lectura i explica-ho a "avisos".`;
+const P_TIQ=`Aquesta foto és d'una o més factures, tiquets o albarans d'un club de billar. Per a cada document que hi surti, extreu-ne les dades.
+Respon NOMÉS amb JSON: {"tiquets":[{"proveidor":"text","data":"YYYY-MM-DD o null","numero":"núm. factura/tiquet o null","concepte":"resum curt","total":numero_total_a_pagar_IVA_inclòs,"tipus":"factura/tiquet/albarà","llegible":true_o_false}]}
+Si no hi ha cap document, retorna {"tiquets":[]}. Fes servir punt decimal.`;
+const P_MATCH=`Ets el tresorer d'un club. Has de quadrar els PAGAMENTS del full de caixes amb les FACTURES/TIQUETS.
+PAGAMENTS: {PAG}
+TIQUETS: {TIQ}
+Aparella cada pagament amb el tiquet o tiquets que el justifiquen (per import, proveïdor/concepte i data). Un pagament pot correspondre a diversos tiquets, però cada tiquet només a un pagament. Els albarans sense import poden servir de suport però no compten per a l'import.
+Respon NOMÉS amb JSON: {"parelles":[{"pagament":"P1","tiquets":["T1"],"nota":"per què els aparelles o què no quadra"}],"pagaments_sense_tiquet":[{"id":"P2","nota":"..."}],"tiquets_sense_pagament":[{"id":"T3","nota":"..."}],"resum":"2-3 frases en català"}
+Totes les id han d'aparèixer exactament una vegada. Aparella també quan l'import no coincideix però és clarament el mateix proveïdor/compra; ja ho marcarem com a diferència.`;
+
+function progress(txt,frac){$("status").hidden=false;$("statusTxt").textContent=txt;$("statusBar").style.width=Math.round(frac*100)+"%"}
+const num=v=>{if(typeof v==="number")return v;if(typeof v==="string"){const n=parseFloat(v.replace(/[^\d,.-]/g,"").replace(/\.(?=\d{3}\b)/g,"").replace(",","."));return isFinite(n)?n:null}return null};
+
+$("btnGo").onclick=async()=>{const btn=$("btnGo");btn.disabled=true;$("statusTxt").classList.remove("err");
+const from=$("wkFrom").value,to=$("wkTo").value;
+try{
+  const steps=1+state.tiq.length+1;let done=0;
+  progress("Llegint el full de caixes…",0);
+  let txt="",imgs=[];for(const it of state.full){const p=await toParts(it);if(p.text)txt+=p.text+"\n\n";if(p.images)imgs.push(...p.images)}
+  let pf=P_FULL.replace("{FROM}",from).replace("{TO}",to);if(txt)pf+="\n\nCONTINGUT DEL FULL (CSV):\n"+txt.slice(0,60000);
+  const full=await ask(pf,imgs);done++;
+  const pag=(full.pagaments||[]).map((p,i)=>({id:"P"+(i+1),data:p.data||null,concepte:p.concepte||"",proveidor:p.proveidor||null,import:num(p.import),forma:p.forma||null}));
+  const tiq=[];
+  for(let i=0;i<state.tiq.length;i++){progress(`Llegint tiquet ${i+1} de ${state.tiq.length}…`,done/steps);
+    const parts=await toParts(state.tiq[i]);let r;
+    try{r=await ask(P_TIQ,parts.images||[])}catch(e){if(e&&e.code==="rate_limited")throw e;r={tiquets:[{proveidor:"(no llegit)",concepte:state.tiq[i].file.name,total:null,llegible:false}]}}
+    for(const t of (r.tiquets||[]))tiq.push({id:"T"+(tiq.length+1),foto:i,fotoNom:state.tiq[i].file.name,proveidor:t.proveidor||"",data:t.data||null,numero:t.numero||null,concepte:t.concepte||"",total:num(t.total),tipus:t.tipus||null,llegible:t.llegible!==false});
+    done++}
+  progress("Aparellant pagaments i tiquets…",done/steps);
+  const m=await ask(P_MATCH.replace("{PAG}",JSON.stringify(pag)).replace("{TIQ}",JSON.stringify(tiq)));
+  progress("Fet",1);
+  state.result=build({from,to,pag,tiq,m,totalFull:num(full.total_full),avisos:full.avisos||null});
+  renderResult(state.result,true);show("res");
+}catch(e){$("statusTxt").textContent=e&&e.code==="rate_limited"?"Massa peticions seguides. Espera un minut i torna-ho a provar.":e&&e.code==="pwd"?"La contrasenya de l'app no és correcta.":"Error: "+(e&&e.message||e);$("statusTxt").classList.add("err")}
+finally{btn.disabled=false}};
+
+/* ---- resultat: comprovació d'imports feta aquí, no per Claude ---- */
+function build({from,to,pag,tiq,m,totalFull,avisos}){
+  const P=Object.fromEntries(pag.map(p=>[p.id,p])),T=Object.fromEntries(tiq.map(t=>[t.id,t]));const usedP=new Set,usedT=new Set;const items=[];
+  for(const pr of (m.parelles||[])){const p=P[pr.pagament];if(!p||usedP.has(p.id))continue;const ts=(pr.tiquets||[]).map(id=>T[id]).filter(t=>t&&!usedT.has(t.id));if(!ts.length)continue;
+    usedP.add(p.id);ts.forEach(t=>usedT.add(t.id));const sum=ts.reduce((a,t)=>a+(t.total||0),0);const unread=ts.some(t=>t.total==null||!t.llegible);
+    const diff=p.import==null?null:Math.round((p.import-sum)*100)/100;
+    const est=unread?"warn":(diff!=null&&Math.abs(diff)<0.01?"ok":"bad");items.push({tipus:"parella",estat:est,p,ts,diff,nota:pr.nota||""})}
+  for(const x of (m.pagaments_sense_tiquet||[])){const p=P[x.id];if(p&&!usedP.has(p.id)){usedP.add(p.id);items.push({tipus:"senseTiquet",estat:"bad",p,ts:[],nota:x.nota||""})}}
+  for(const p of pag)if(!usedP.has(p.id))items.push({tipus:"senseTiquet",estat:"bad",p,ts:[],nota:""});
+  for(const x of (m.tiquets_sense_pagament||[])){const t=T[x.id];if(t&&!usedT.has(t.id)){usedT.add(t.id);items.push({tipus:"sensePagament",estat:"bad",p:null,ts:[t],nota:x.nota||""})}}
+  for(const t of tiq)if(!usedT.has(t.id))items.push({tipus:"sensePagament",estat:"bad",p:null,ts:[t],nota:""});
+  const totP=pag.reduce((a,p)=>a+(p.import||0),0),totT=tiq.reduce((a,t)=>a+(t.total||0),0);
+  return{id:from+"_"+to,from,to,creat:new Date().toISOString(),items,totP:Math.round(totP*100)/100,totT:Math.round(totT*100)/100,totalFull,avisos,resum:m.resum||"",notes:"",nPag:pag.length,nTiq:tiq.length}}
+
+function side(label,lines,amt,thumbIdx){const d=el("div","side");d.append(el("small",null,label));
+  if(thumbIdx!=null&&state.tiq[thumbIdx]&&state.tiq[thumbIdx].url){const im=new Image();im.className="thumb";im.src=state.tiq[thumbIdx].url;im.alt="Foto del tiquet";im.onclick=()=>{$("zoomImg").src=im.src;$("zoom").hidden=false};d.append(im)}
+  lines.filter(Boolean).forEach((l,i)=>d.append(el("div",i?"mute":null,l)));if(amt!==undefined)d.append(el("div","amt num",eur(amt)));return d}
+const fmtD=s=>s?new Date(s+"T00:00").toLocaleDateString("ca-ES",{day:"numeric",month:"short"}):null;
+function itemEl(it,live){const d=el("div","item "+it.estat);
+  const lbl={ok:"Quadra",warn:"Revisar",bad:it.tipus==="senseTiquet"?"Sense tiquet":it.tipus==="sensePagament"?"Sense pagament":"Diferència"}[it.estat];
+  const c0=el("div");c0.append(el("span","tag "+it.estat,lbl));if(it.diff!=null&&Math.abs(it.diff)>=0.01){const df=el("div","num",(it.diff>0?"+":"")+eur(it.diff));df.style.cssText="font-size:13px;margin-top:6px;color:var(--bad);font-weight:700";c0.append(df)}d.append(c0);
+  d.append(it.p?side("Full de caixes · "+it.p.id,[it.p.concepte,[it.p.proveidor,fmtD(it.p.data),it.p.forma].filter(Boolean).join(" · ")],it.p.import):side("Full de caixes",["No hi surt cap pagament"]));
+  if(it.ts.length){const w=el("div");it.ts.forEach(t=>w.append(side((t.tipus||"Tiquet")+" · "+t.id,[t.proveidor,[t.numero&&("núm. "+t.numero),fmtD(t.data),t.concepte].filter(Boolean).join(" · "),t.llegible?null:"⚠ poc llegible"],t.total,live?t.foto:null)));d.append(w)}
+  else d.append(side("Factura / tiquet",["No n'hi ha cap"]));
+  if(it.nota)d.append(el("p","note",it.nota));return d}
+
+function renderResult(r,live){const v=$("viewRes");v.replaceChildren();
+  const top=el("div");top.style.cssText="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap";
+  top.append(el("h2",null,"Setmana del "+fmtD(r.from)+" al "+fmtD(r.to)));const back=el("button","btn2",live?"← Nova comparació":"← Historial");back.onclick=()=>{if(live){state.result=null;show("nova")}else show("hist")};top.append(back);v.append(top);
+  const bad=r.items.filter(i=>i.estat!=="ok");const vd=el("div","verdict "+(bad.length?"bad":"ok"),bad.length?`⚠ Hi ha ${bad.length} ${bad.length===1?"cosa que no quadra":"coses que no quadren"}`:"✓ Tot quadra");
+  if(r.resum)vd.append(el("p",null,r.resum));v.append(vd);
+  const s=el("div","sum");const k=(n,l)=>{const x=el("div","kpi");x.append(el("b","num",n),el("span",null,l));return x};
+  const dif=Math.round((r.totP-r.totT)*100)/100;
+  s.append(k(eur(r.totP),`Pagaments al full (${r.nPag})`),k(eur(r.totT),`Factures i tiquets (${r.nTiq})`),k(eur(dif),"Diferència"),k(String(r.items.filter(i=>i.estat==="ok").length)+" / "+r.items.length,"Partides que quadren"));v.append(s);
+  if(r.totalFull!=null&&Math.abs(r.totalFull-r.totP)>=0.01)v.append(el("p","err",`El full indica un total de ${eur(r.totalFull)}, però la suma dels pagaments llegits és ${eur(r.totP)}. Revisa que no falti cap línia.`));
+  if(r.avisos)v.append(el("p","mute","Avís en llegir el full: "+r.avisos));
+  const groups=[["Coses que no quadren",i=>i.estat==="bad"],["Per revisar (tiquet poc llegible)",i=>i.estat==="warn"],["Quadren",i=>i.estat==="ok"]];
+  for(const [t,f] of groups){const l=r.items.filter(f);if(!l.length)continue;const sec=el("div","sec");sec.append(el("h2",null,t+" ("+l.length+")"));l.forEach(i=>sec.append(itemEl(i,live)));v.append(sec)}
+  const ns=el("div","sec");ns.append(el("h2",null,"Notes"));const ta=el("textarea");ta.value=r.notes||"";ta.placeholder="Ex.: el pagament de dimarts era una bestreta, el tiquet el porta en Joan…";ns.append(ta);v.append(ns);
+  const act=el("div","actions");const sv=el("button","go",db?"Desar a l'historial":"Historial no disponible");sv.style.marginLeft="0";sv.disabled=!db;const msg=el("span","mute");
+  sv.onclick=()=>{r.notes=ta.value;let all={};try{all=JSON.parse(lsGet(LS)||"{}")}catch{}all[r.id]=JSON.parse(JSON.stringify(r));msg.textContent=lsSet(LS,JSON.stringify(all))?"Desat en aquest mòbil ✓":"No s'ha pogut desar"};
+  const cp=el("button","btn2","Copiar resum");cp.onclick=async()=>{const lines=[`Caixa setmana ${r.from} – ${r.to}`,`Pagaments: ${eur(r.totP)} · Tiquets: ${eur(r.totT)} · Diferència: ${eur(dif)}`,""];
+    r.items.filter(i=>i.estat!=="ok").forEach(i=>lines.push(`- ${i.p?i.p.concepte+" "+eur(i.p.import):"(sense pagament)"} ↔ ${i.ts.map(t=>t.proveidor+" "+eur(t.total)).join(", ")||"(sense tiquet)"}${i.nota?" — "+i.nota:""}`));
+    try{await navigator.clipboard.writeText(lines.join("\n"));msg.textContent="Copiat ✓"}catch{msg.textContent="No s'ha pogut copiar"}};
+  act.append(sv,cp,msg);v.append(act)}
+
+/* ---- historial ---- */
+function loadHist(){const box=$("histList");let all={};try{all=JSON.parse(lsGet(LS)||"{}")}catch{}
+  const rows=Object.values(all).sort((a,b)=>b.from<a.from?-1:1);box.replaceChildren();
+  if(!rows.length){box.append(el("p","mute","Encara no hi ha cap setmana desada en aquest mòbil."));return}
+  rows.forEach(r=>{const b=el("button","hrow");const l=el("div");l.append(el("b",null,"Setmana del "+fmtD(r.from)+" al "+fmtD(r.to)));l.append(el("div","mute num",`Pagaments ${eur(r.totP)} · Tiquets ${eur(r.totT)}`));
+    const n=(r.items||[]).filter(i=>i.estat!=="ok").length;b.append(l,el("span","tag "+(n?"bad":"ok"),n?n+" incidència"+(n>1?"es":""):"Quadra"));b.onclick=()=>{renderResult(r,false);show("res")};box.append(b)})}
+
+$("zoom").onclick=()=>{$("zoom").hidden=true};
+
+/* ---- contrasenya recordada ---- */
+$("pwd").value=lsGet("quadrarCaixes.pwd")||"";$("pwd").oninput=()=>lsSet("quadrarCaixes.pwd",$("pwd").value);renderFiles();
+</script>
+</body>
+</html>
