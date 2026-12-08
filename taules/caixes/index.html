@@ -134,6 +134,7 @@ select{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(-
 
 <script>
 const $=id=>document.getElementById(id);
+const ymd=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
 const eur=n=>(typeof n==="number"&&isFinite(n))?n.toLocaleString("ca-ES",{style:"currency",currency:"EUR"}):"—";
 const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
 const state={full:[],tiq:[],result:null};
@@ -142,7 +143,7 @@ const LS="quadrarCaixes.setmanes";const lsGet=k=>{try{return localStorage.getIte
 
 /* ---- dates per defecte: setmana anterior (dl-dg) ---- */
 (function(){const d=new Date();const dow=(d.getDay()+6)%7;const mon=new Date(d);mon.setDate(d.getDate()-dow-7);const sun=new Date(mon);sun.setDate(mon.getDate()+6);
-const f=x=>x.toISOString().slice(0,10);$("wkFrom").value=f(mon);$("wkTo").value=f(sun)})();
+const f=ymd;$("wkFrom").value=f(mon);$("wkTo").value=f(sun)})();
 
 /* ---- pestanyes ---- */
 function show(v){$("viewNova").hidden=v!=="nova";$("viewRes").hidden=v!=="res";$("viewHist").hidden=v!=="hist";$("viewFact").hidden=v!=="fact";
@@ -215,7 +216,7 @@ try{
   const tiq=[];
   for(let i=0;i<state.tiq.length;i++){progress(`Llegint tiquet ${i+1} de ${state.tiq.length}…`,done/steps);
     const parts=await toParts(state.tiq[i]);let r;
-    try{r=await ask(P_TIQ,parts.images||[])}catch(e){if(e&&e.code==="rate_limited")throw e;r={tiquets:[{proveidor:"(no llegit)",concepte:state.tiq[i].file.name,total:null,llegible:false}]}}
+    try{r=await ask(P_TIQ+`\nAvui és ${ymd(new Date())}. Si l'any surt abreujat (p. ex. 02/01/27) o no hi és, dedueix-lo a partir d'aquesta data: un tiquet mai és posterior a avui.`,parts.images||[])}catch(e){if(e&&e.code==="rate_limited")throw e;r={tiquets:[{proveidor:"(no llegit)",concepte:state.tiq[i].file.name,total:null,llegible:false}]}}
     try{await arxiva(state.tiq[i].file,r.tiquets||[])}catch(e){console.warn("No s'ha pogut desar",e)}
     for(const t of (r.tiquets||[]))tiq.push({id:"T"+(tiq.length+1),foto:i,fotoNom:state.tiq[i].file.name,proveidor:t.proveidor||"",data:t.data||null,numero:t.numero||null,concepte:t.concepte||"",total:num(t.total),tipus:t.tipus||null,llegible:t.llegible!==false});
     done++}
@@ -292,14 +293,14 @@ async function idbDo(mode,fn){const d=await idb();return new Promise((res,rej)=>
 async function arxiva(file,tiquets){
   const isPdf=/\.pdf$/i.test(file.name)||file.type==="application/pdf";
   const blob=isPdf?file:await shrink(file,2400,.9);const ext=isPdf?"pdf":"jpg";
-  const avui=new Date().toISOString().slice(0,10);
+  const avui=ymd(new Date());const maxD=ymd(new Date(Date.now()+15*864e5));
   const list=tiquets.length?tiquets:[{proveidor:null,numero:null,data:null}];
   for(const t of list){
-    const data=/^\d{4}-\d{2}-\d{2}$/.test(t.data||"")?t.data:avui;const mes=data.slice(0,7);
+    const data=(/^\d{4}-\d{2}-\d{2}$/.test(t.data||"")&&t.data<=maxD&&t.data>="2020-01-01")?t.data:avui;const mes=data.slice(0,7);
     const prov=netNom(t.proveidor)||"Sense proveidor";const base=netNom(t.numero)||prov;
     const id=[mes,prov.toLowerCase(),base.toLowerCase(),num(t.total)??"",file.name,file.size].join("|");
     await idbDo("readwrite",st=>st.put({id,mes,data,proveidor:prov,base,ext,tipus:t.tipus||null,total:num(t.total),blob,desat:new Date().toISOString()}))}}
-function mesAnterior(){const d=new Date();d.setDate(1);d.setMonth(d.getMonth()-1);return d.toISOString().slice(0,7)}
+function mesAnterior(){const d=new Date();const y=d.getMonth()===0?d.getFullYear()-1:d.getFullYear();const m=d.getMonth()===0?12:d.getMonth();return y+"-"+String(m).padStart(2,"0")}
 async function totes(){return (await idbDo("readonly",st=>st.getAll()))||[]}
 let fUrls=[];
 async function loadFact(){const sel=$("fMes"),tree=$("fTree");let all=[];
@@ -314,7 +315,9 @@ async function loadFact(){const sel=$("fMes"),tree=$("fTree");let all=[];
   Object.keys(per).sort((a,b)=>a.localeCompare(b,"ca")).forEach(p=>{const box=el("div","prov");box.append(el("h3",null,p));
     per[p].sort((a,b)=>a.data<b.data?-1:1).forEach(f=>{const r=el("div","fitem");
       if(f.ext==="jpg"){const u=URL.createObjectURL(f.blob);fUrls.push(u);const im=new Image();im.src=u;im.alt=f.base;im.onclick=()=>{$("zoomImg").src=u;$("zoom").hidden=false};r.append(im)}else r.append(el("div","pdf","PDF"));
-      const g=el("div","grow");g.append(el("b",null,noms.get(f.id).split("/").pop()),el("span","mute num",[fmtD(f.data),f.tipus,f.total!=null?eur(f.total):null].filter(Boolean).join(" · ")));r.append(g);
+      const g=el("div","grow");g.append(el("b",null,noms.get(f.id).split("/").pop()),el("span","mute num",[f.tipus,f.total!=null?eur(f.total):null].filter(Boolean).join(" · ")));
+      const di=el("input");di.type="date";di.value=f.data;di.title="Data de la factura (decideix el mes)";di.style.cssText="display:block;margin-top:4px;padding:3px 6px;font-size:13px";
+      di.onchange=async()=>{if(!/^\d{4}-\d{2}-\d{2}$/.test(di.value))return;const nf={...f,data:di.value,mes:di.value.slice(0,7)};await idbDo("readwrite",st=>st.put(nf));loadFact()};g.append(di);r.append(g);
       const d=el("button","del","🗑");d.title="Treure";d.onclick=async()=>{if(d.dataset.sure){await idbDo("readwrite",st=>st.delete(f.id));loadFact()}else{d.dataset.sure="1";d.textContent="Treure?";d.style.fontSize="13px"}};r.append(d);box.append(r)});
     tree.append(box)})}
 function nomsZip(fs){const m=new Map,used=new Set;
