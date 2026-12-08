@@ -76,7 +76,7 @@ input[type=text],input[type=date],textarea{font:inherit;color:var(--ink);backgro
       <button class="go" id="btnGo" disabled>Comparar</button>
     </div>
     <div class="status" id="status" hidden><span id="statusTxt"></span><div class="bar"><i id="statusBar"></i></div></div>
-    <div class="row"><label>Contrasenya de l'app<input type="password" id="pwd" placeholder="La que vas posar a Vercel" autocomplete="current-password"></label><span class="mute" style="font-size:13px">Es recorda en aquest mòbil.</span></div>
+    
   </div>
 </section>
 
@@ -181,7 +181,7 @@ if(/\.pdf$/i.test(f.name)||f.type==="application/pdf")return{images:await pdfToI
 /* ---- crides a Claude ---- */
 const b64=blob=>new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(String(r.result).split(",")[1]);r.onerror=rej;r.readAsDataURL(blob)});
 async function ask(prompt,images){const imgs=[];for(const b of (images||[]))imgs.push(await b64(b));
-  const r=await fetch("/api/claude",{method:"POST",headers:{"content-type":"application/json","x-app-password":$("pwd").value},body:JSON.stringify({prompt,images:imgs})});
+  const r=await fetch("/api/claude",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({prompt,images:imgs})});
   let data=null;try{data=await r.json()}catch{}
   if(r.status===401)throw{code:"pwd",message:"Contrasenya incorrecta"};
   if(r.status===429)throw{code:"rate_limited",message:"Massa peticions"};
@@ -225,7 +225,7 @@ try{
   progress("Fet",1);
   state.result=build({from,to,pag,tiq,m,totalFull:num(full.total_full),avisos:full.avisos||null});
   renderResult(state.result,true);show("res");
-}catch(e){$("statusTxt").textContent=e&&e.code==="rate_limited"?"Massa peticions seguides. Espera un minut i torna-ho a provar.":e&&e.code==="pwd"?"La contrasenya de l'app no és correcta.":"Error: "+(e&&e.message||e);$("statusTxt").classList.add("err")}
+}catch(e){$("statusTxt").textContent=e&&e.code==="rate_limited"?"Massa peticions seguides. Espera un minut i torna-ho a provar.":e&&e.code==="pwd"?"Vercel demana contrasenya: treu la variable APP_PASSWORD del projecte.":"Error: "+(e&&e.message||e);$("statusTxt").classList.add("err")}
 finally{btn.disabled=false}};
 
 /* ---- resultat: comprovació d'imports feta aquí, no per Claude ---- */
@@ -334,7 +334,7 @@ $("btnZip").onclick=async()=>{const b=$("btnZip"),msg=$("zipMsg");b.disabled=tru
   catch(e){msg.textContent="Error: "+(e&&e.message||e)}finally{b.disabled=false}};
 
 /* ---- contrasenya recordada ---- */
-$("pwd").value=lsGet("quadrarCaixes.pwd")||"";$("pwd").oninput=()=>lsSet("quadrarCaixes.pwd",$("pwd").value);renderFiles();
+renderFiles();
 </script>
 </body>
 </html>
