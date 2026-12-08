@@ -86,6 +86,7 @@ input[type=text],input[type=date],textarea{font:inherit;color:var(--ink);backgro
 .resum{margin-top:16px}.resum h3{font-size:16px;margin-bottom:8px}
 .rt{width:100%;border-collapse:collapse;font-size:14px}.rt td{padding:7px 6px;border-bottom:1px solid var(--line);vertical-align:top}
 .rt td.d{color:var(--mute);white-space:nowrap;width:1%}.rt td.a{text-align:right;white-space:nowrap;font-weight:600;width:1%}.rt td.s{width:1%;font-size:13px;min-width:70px}.rt td{word-break:break-word}
+.ctag{display:inline-block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;background:var(--accS);color:var(--acc);border-radius:5px;padding:1px 6px;vertical-align:1px}
 .rt tr.tot td{border-bottom:0;border-top:2px solid var(--ink);font-weight:700;font-size:15px}.rt .s.ok{color:var(--ok)}.rt .s.warn{color:var(--warn)}.rt .s.bad{color:var(--bad)}
 .verdict{border-radius:12px;padding:14px 16px;font-weight:600;margin-top:18px}.verdict.ok{background:var(--okS);color:var(--ok)}.verdict.bad{background:var(--badS);color:var(--bad)}
 .verdict p{font-weight:400;margin:6px 0 0;color:var(--ink)}
@@ -138,6 +139,8 @@ select{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(-
 
 <script>
 const $=id=>document.getElementById(id);
+const CATS={factura:"Factures",dieta:"Dietes",km:"Km",arbitre:"Àrbitres",altre:"Altres"};const CAT1={factura:"factura",dieta:"dieta",km:"km",arbitre:"àrbitre",altre:"altres"};
+const catOk=c=>{c=String(c||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");return CATS[c]?c:"factura"};
 const ymd=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
 const eur=n=>(typeof n==="number"&&isFinite(n))?n.toLocaleString("ca-ES",{style:"currency",currency:"EUR"}):"—";
 const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
@@ -193,15 +196,17 @@ async function ask(prompt,images){const imgs=[];for(const b of (images||[]))imgs
   if(!r.ok)throw{code:"api",message:(data&&data.error)||("Error "+r.status)};return data}
 const P_FULL=`Ets el tresorer d'un club de billar (CB Monforte). Tens el FULL DE CAIXES de la setmana del {FROM} al {TO}.
 Extreu TOTS els PAGAMENTS (sortides de diners, despeses, compres, pagaments a proveïdors). No incloguis ingressos, quotes cobrades, vendes de bar ni saldos.
-Respon NOMÉS amb JSON: {"pagaments":[{"data":"YYYY-MM-DD o null","concepte":"text","proveidor":"text o null","import":numero_positiu,"forma":"efectiu/targeta/transferència o null"}],"total_full":numero_o_null,"avisos":"text curt sobre res il·legible o dubtós, o null"}
-"total_full" és el total de pagaments si el full l'indica explícitament. Fes servir punt decimal. Si una xifra no es llegeix bé, posa la teva millor lectura i explica-ho a "avisos".`;
-const P_TIQ=`Aquesta foto és d'una o més factures, tiquets o albarans d'un club de billar. Per a cada document que hi surti, extreu-ne les dades.
-Respon NOMÉS amb JSON: {"tiquets":[{"proveidor":"text","data":"YYYY-MM-DD o null","numero":"núm. factura/tiquet o null","concepte":"resum curt","total":numero_total_a_pagar_IVA_inclòs,"tipus":"factura/tiquet/albarà","llegible":true_o_false}]}
-Si no hi ha cap document, retorna {"tiquets":[]}. Fes servir punt decimal.`;
+Respon NOMÉS amb JSON: {"pagaments":[{"data":"YYYY-MM-DD o null","concepte":"text","proveidor":"text o null","import":numero_positiu,"forma":"efectiu/targeta/transferència o null","categoria":"factura|dieta|km|arbitre|altre"}],"total_full":numero_o_null,"avisos":"text curt sobre res il·legible o dubtós, o null"}
+"total_full" és el total de pagaments si el full l'indica explícitament. Fes servir punt decimal. Si una xifra no es llegeix bé, posa la teva millor lectura i explica-ho a "avisos".
+Categories: "factura" = compra o servei d'un proveïdor o comerç (factura, tiquet de compra, albarà); "dieta" = dietes, àpats o manutenció pagats a una persona; "km" = quilometratge o desplaçament pagat a una persona; "arbitre" = pagament a àrbitres; "altre" = qualsevol altre pagament o justificant intern (rebut signat, bestreta, propina, etc.).`;
+const P_TIQ=`Aquesta foto és d'una o més factures, tiquets, albarans o justificants (dietes, quilometratge, àrbitres, rebuts) d'un club de billar. Per a cada document que hi surti, extreu-ne les dades.
+Respon NOMÉS amb JSON: {"tiquets":[{"proveidor":"text","data":"YYYY-MM-DD o null","numero":"núm. factura/tiquet o null","concepte":"resum curt","total":numero_total_a_pagar_IVA_inclòs,"tipus":"factura/tiquet/albarà/rebut/justificant","categoria":"factura|dieta|km|arbitre|altre","llegible":true_o_false}]}
+Si no hi ha cap document, retorna {"tiquets":[]}. Fes servir punt decimal. Per a dietes, km i àrbitres, "proveidor" és el nom de la persona que cobra.
+Categories: "factura" = compra o servei d'un proveïdor o comerç (factura, tiquet de compra, albarà); "dieta" = dietes, àpats o manutenció pagats a una persona; "km" = quilometratge o desplaçament pagat a una persona; "arbitre" = pagament a àrbitres; "altre" = qualsevol altre pagament o justificant intern (rebut signat, bestreta, propina, etc.).`;
 const P_MATCH=`Ets el tresorer d'un club. Has de quadrar els PAGAMENTS del full de caixes amb les FACTURES/TIQUETS.
 PAGAMENTS: {PAG}
 TIQUETS: {TIQ}
-Aparella cada pagament amb el tiquet o tiquets que el justifiquen (per import, proveïdor/concepte i data). Un pagament pot correspondre a diversos tiquets, però cada tiquet només a un pagament. Els albarans sense import poden servir de suport però no compten per a l'import.
+Aparella cada pagament amb el tiquet o tiquets que el justifiquen (per import, proveïdor/concepte i data). Un pagament pot correspondre a diversos tiquets, però cada tiquet només a un pagament. Els albarans sense import poden servir de suport però no compten per a l'import. Els justificants de dietes, km, àrbitres i altres també serveixen per justificar pagaments de la mateixa categoria (sovint el "proveidor" és el nom d'una persona).
 Respon NOMÉS amb JSON: {"parelles":[{"pagament":"P1","tiquets":["T1"],"nota":"per què els aparelles o què no quadra"}],"pagaments_sense_tiquet":[{"id":"P2","nota":"..."}],"tiquets_sense_pagament":[{"id":"T3","nota":"..."}],"resum":"2-3 frases en català"}
 Totes les id han d'aparèixer exactament una vegada. Aparella també quan l'import no coincideix però és clarament el mateix proveïdor/compra; ja ho marcarem com a diferència.`;
 
@@ -216,13 +221,13 @@ try{
   let txt="",imgs=[];for(const it of state.full){const p=await toParts(it);if(p.text)txt+=p.text+"\n\n";if(p.images)imgs.push(...p.images)}
   let pf=P_FULL.replace("{FROM}",from).replace("{TO}",to);if(txt)pf+="\n\nCONTINGUT DEL FULL (CSV):\n"+txt.slice(0,60000);
   const full=await ask(pf,imgs);done++;
-  const pag=(full.pagaments||[]).map((p,i)=>({id:"P"+(i+1),data:p.data||null,concepte:p.concepte||"",proveidor:p.proveidor||null,import:num(p.import),forma:p.forma||null}));
+  const pag=(full.pagaments||[]).map((p,i)=>({id:"P"+(i+1),data:p.data||null,concepte:p.concepte||"",proveidor:p.proveidor||null,import:num(p.import),forma:p.forma||null,cat:catOk(p.categoria)}));
   const tiq=[];
   for(let i=0;i<state.tiq.length;i++){progress(`Llegint tiquet ${i+1} de ${state.tiq.length}…`,done/steps);
     const parts=await toParts(state.tiq[i]);let r;
     try{r=await ask(P_TIQ+`\nAvui és ${ymd(new Date())}. Si l'any surt abreujat (p. ex. 02/01/27) o no hi és, dedueix-lo a partir d'aquesta data: un tiquet mai és posterior a avui.`,parts.images||[])}catch(e){if(e&&e.code==="rate_limited")throw e;r={tiquets:[{proveidor:"(no llegit)",concepte:state.tiq[i].file.name,total:null,llegible:false}]}}
     try{await arxiva(state.tiq[i].file,r.tiquets||[])}catch(e){console.warn("No s'ha pogut desar",e)}
-    for(const t of (r.tiquets||[]))tiq.push({id:"T"+(tiq.length+1),foto:i,fotoNom:state.tiq[i].file.name,proveidor:t.proveidor||"",data:t.data||null,numero:t.numero||null,concepte:t.concepte||"",total:num(t.total),tipus:t.tipus||null,llegible:t.llegible!==false});
+    for(const t of (r.tiquets||[]))tiq.push({id:"T"+(tiq.length+1),foto:i,fotoNom:state.tiq[i].file.name,proveidor:t.proveidor||"",data:t.data||null,numero:t.numero||null,concepte:t.concepte||"",total:num(t.total),tipus:t.tipus||null,cat:catOk(t.categoria),llegible:t.llegible!==false});
     done++}
   progress("Aparellant pagaments i tiquets…",done/steps);
   const m=await ask(P_MATCH.replace("{PAG}",JSON.stringify(pag)).replace("{TIQ}",JSON.stringify(tiq)));
@@ -254,7 +259,7 @@ function itemEl(it,live){const d=el("div","item "+it.estat);
   const lbl={ok:"Quadra",warn:"Revisar",bad:it.tipus==="senseTiquet"?"Sense tiquet":it.tipus==="sensePagament"?"Sense pagament":"Diferència"}[it.estat];
   const c0=el("div");c0.append(el("span","tag "+it.estat,lbl));if(it.diff!=null&&Math.abs(it.diff)>=0.01){const df=el("div","num",(it.diff>0?"+":"")+eur(it.diff));df.style.cssText="font-size:13px;margin-top:6px;color:var(--bad);font-weight:700";c0.append(df)}d.append(c0);
   d.append(it.p?side("Full de caixes · "+it.p.id,[it.p.concepte,[it.p.proveidor,fmtD(it.p.data),it.p.forma].filter(Boolean).join(" · ")],it.p.import):side("Full de caixes",["No hi surt cap pagament"]));
-  if(it.ts.length){const w=el("div");it.ts.forEach(t=>w.append(side((t.tipus||"Tiquet")+" · "+t.id,[t.proveidor,[t.numero&&("núm. "+t.numero),fmtD(t.data),t.concepte].filter(Boolean).join(" · "),t.llegible?null:"⚠ poc llegible"],t.total,live?t.foto:null)));d.append(w)}
+  if(it.ts.length){const w=el("div");it.ts.forEach(t=>w.append(side((t.tipus||"Tiquet")+(t.cat&&t.cat!=="factura"?" · "+CAT1[t.cat]:"")+" · "+t.id,[t.proveidor,[t.numero&&("núm. "+t.numero),fmtD(t.data),t.concepte].filter(Boolean).join(" · "),t.llegible?null:"⚠ poc llegible"],t.total,live?t.foto:null)));d.append(w)}
   else d.append(side("Factura / tiquet",["No n'hi ha cap"]));
   if(it.nota)d.append(el("p","note",it.nota));return d}
 
@@ -264,9 +269,11 @@ function renderResult(r,live){const v=$("viewRes");v.replaceChildren();
   const pays=r.items.filter(i=>i.p).sort((a,b)=>((a.p.data||"9")<(b.p.data||"9")?-1:(a.p.data||"9")>(b.p.data||"9")?1:a.p.id.localeCompare(b.p.id,"ca",{numeric:true})));
   const stTxt=i=>i.estat==="ok"?"✓ quadra":i.estat==="warn"?"? revisar":i.tipus==="senseTiquet"?"✗ sense tiquet":"✗ dif. "+(i.diff>0?"+":"")+eur(i.diff);
   const rs=el("div","card resum");rs.append(el("h3",null,"Resum: el que s'ha pagat"));const tb=el("table","rt");
-  pays.forEach(i=>{const tr=el("tr");tr.append(el("td","d",i.p.data?i.p.data.slice(8,10)+"/"+i.p.data.slice(5,7):""),el("td",null,[i.p.concepte,i.p.proveidor].filter(Boolean).filter((x,k,a)=>a.indexOf(x)===k).join(" · ")||"—"),el("td","a num",eur(i.p.import)),el("td","s "+i.estat,stTxt(i)));tb.append(tr)});
+  pays.forEach(i=>{const tr=el("tr");tr.append(el("td","d",i.p.data?i.p.data.slice(8,10)+"/"+i.p.data.slice(5,7):""),(()=>{const c=el("td",null,[i.p.concepte,i.p.proveidor].filter(Boolean).filter((x,k,a)=>a.indexOf(x)===k).join(" · ")||"—");if(i.p.cat&&i.p.cat!=="factura"){const t=el("span","ctag",CAT1[i.p.cat]);c.prepend(t," ")}return c})(),el("td","a num",eur(i.p.import)),el("td","s "+i.estat,stTxt(i)));tb.append(tr)});
   if(!pays.length){const tr=el("tr");tr.append(el("td",null,"No s'ha trobat cap pagament al full."));tb.append(tr)}
   const tt=el("tr","tot");tt.append(el("td"),el("td",null,"TOTAL PAGAT ("+pays.length+")"),el("td","a num",eur(r.totP)),el("td"));tb.append(tt);rs.append(tb);
+  const sub={};pays.forEach(i=>{const c=i.p.cat||"factura";sub[c]=(sub[c]||0)+(i.p.import||0)});
+  if(Object.keys(sub).length>1)rs.append(el("p","mute num",Object.keys(CATS).filter(c=>sub[c]!=null).map(c=>CATS[c]+" "+eur(Math.round(sub[c]*100)/100)).join(" · ")));
   const orf=r.items.filter(i=>i.tipus==="sensePagament");if(orf.length)rs.append(el("p","mute",`A més, hi ha ${orf.length} factura${orf.length>1?"es":""}/tiquet${orf.length>1?"s":""} que no surt${orf.length>1?"en":""} al full: `+orf.map(i=>i.ts[0].proveidor+" "+eur(i.ts[0].total)).join(", ")+"."));
   v.append(rs);
   const bad=r.items.filter(i=>i.estat!=="ok");const vd=el("div","verdict "+(bad.length?"bad":"ok"),bad.length?`✗ NO QUADRA · hi ha ${bad.length} ${bad.length===1?"cosa que no quadra":"coses que no quadren"}`:"✓ TOT QUADRA");
@@ -284,7 +291,7 @@ function renderResult(r,live){const v=$("viewRes");v.replaceChildren();
   sv.onclick=()=>{r.notes=ta.value;let all={};try{all=JSON.parse(lsGet(LS)||"{}")}catch{}all[r.id]=JSON.parse(JSON.stringify(r));msg.textContent=lsSet(LS,JSON.stringify(all))?"Desat en aquest mòbil ✓":"No s'ha pogut desar"};
   const cp=el("button","btn2","Copiar resum");cp.onclick=async()=>{const lines=[`Caixa setmana ${r.from} – ${r.to}`,`Pagaments: ${eur(r.totP)} · Tiquets: ${eur(r.totT)} · Diferència: ${eur(dif)}`,""];
     lines.length=0;lines.push(`CAIXA setmana ${fmtD(r.from)} – ${fmtD(r.to)}`,"","PAGAMENTS:");
-    pays.forEach(i=>lines.push(`- ${fmtD(i.p.data)?fmtD(i.p.data)+" ":""}${i.p.concepte||i.p.proveidor||"—"}: ${eur(i.p.import)} ${i.estat==="ok"?"✓":i.estat==="warn"?"(revisar)":"✗"}`));
+    pays.forEach(i=>lines.push(`- ${fmtD(i.p.data)?fmtD(i.p.data)+" ":""}${i.p.cat&&i.p.cat!=="factura"?"["+CAT1[i.p.cat]+"] ":""}${i.p.concepte||i.p.proveidor||"—"}: ${eur(i.p.import)} ${i.estat==="ok"?"✓":i.estat==="warn"?"(revisar)":"✗"}`));
     lines.push(`TOTAL PAGAT: ${eur(r.totP)}`,`Total factures/tiquets: ${eur(r.totT)}`,"",bad.length?`✗ NO QUADRA (${bad.length})`:"✓ TOT QUADRA");if(bad.length)lines.push("");
     r.items.filter(i=>i.estat!=="ok").forEach(i=>lines.push(`- ${i.p?i.p.concepte+" "+eur(i.p.import):"(sense pagament)"} ↔ ${i.ts.map(t=>t.proveidor+" "+eur(t.total)).join(", ")||"(sense tiquet)"}${i.nota?" — "+i.nota:""}`));
     try{await navigator.clipboard.writeText(lines.join("\n"));msg.textContent="Copiat ✓"}catch{msg.textContent="No s'ha pogut copiar"}};
@@ -310,7 +317,8 @@ async function arxiva(file,tiquets){
   const isPdf=/\.pdf$/i.test(file.name)||file.type==="application/pdf";
   const blob=isPdf?file:await shrink(file,2400,.9);const ext=isPdf?"pdf":"jpg";
   const avui=ymd(new Date());const maxD=ymd(new Date(Date.now()+15*864e5));
-  const list=tiquets.length?tiquets:[{proveidor:null,numero:null,data:null}];
+  const fac=tiquets.filter(t=>catOk(t.categoria)==="factura");if(tiquets.length&&!fac.length)return;
+  const list=fac.length?fac:[{proveidor:null,numero:null,data:null}];
   for(const t of list){
     const data=(/^\d{4}-\d{2}-\d{2}$/.test(t.data||"")&&t.data<=maxD&&t.data>="2020-01-01")?t.data:avui;const mes=data.slice(0,7);
     const prov=netNom(t.proveidor)||"Sense proveidor";const base=netNom(t.numero)||prov;
