@@ -23,13 +23,13 @@ h1,h2,h3{margin:0;line-height:1.2}button{font:inherit;cursor:pointer}.wrap{max-w
 <body>
 <style>
 header{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
-header h1{font-size:24px}header p{margin:4px 0 0}
+header h1{font-size:28px;letter-spacing:.04em;color:var(--acc)}.brand{display:flex;align-items:center;gap:12px}.brand img{height:64px;width:auto;flex:none}header p{margin:4px 0 0}
 .tabs{display:flex;gap:6px}.tabs button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:7px 14px;border-radius:999px}
 .tabs button[aria-selected=true]{background:var(--acc);border-color:var(--acc);color:#fff}
 </style>
 <div class="wrap">
 <header>
-  <div><h1>Quadrar caixes</h1><p class="mute">CB Monforte · full de caixa contra factures i tiquets</p></div>
+  <div class="brand"><img src="escut.png" alt="Escut del CB Monforte"><div><h1>CAIXES</h1><p class="mute">CB Monforte · full de caixa contra factures i tiquets</p></div></div>
   <div class="tabs" role="tablist">
     <button role="tab" id="tabNova" aria-selected="true">Nova setmana</button>
     <button role="tab" id="tabFact" aria-selected="false">Factures</button>
