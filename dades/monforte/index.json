@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:32+00:00",
+ "updated": "2026-12-13T19:28+00:00",
  "temporada": "2026-27",
  "equips": [
   {
@@ -53,7 +53,7 @@
   {
    "modalitat": "Tres bandes",
    "jugadors": 32,
-   "partides": 158,
+   "partides": 163,
    "fitxer": "monforte/modalitats/tres-bandes.json"
   }
  ],

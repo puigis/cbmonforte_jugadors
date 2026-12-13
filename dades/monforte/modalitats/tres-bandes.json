@@ -1,21 +1,21 @@
 {
  "modalitat": "Tres bandes",
- "updated": "2026-12-07T22:32+00:00",
+ "updated": "2026-12-13T19:28+00:00",
  "jugadors": [
   {
    "id": "garcia-alarcon-ricardo",
    "name": "García Alarcón, Ricardo",
-   "partides": 13,
-   "G": 12,
-   "E": 0,
+   "partides": 16,
+   "G": 14,
+   "E": 1,
    "P": 1,
-   "caramboles": 505,
-   "entrades": 420,
-   "serie_major": 9,
+   "caramboles": 625,
+   "entrades": 524,
+   "serie_major": 11,
    "temporades": [
     "2026-27"
    ],
-   "mitjana": 1.202,
+   "mitjana": 1.193,
    "ranking": {
     "posicio": 6,
     "mitjana": 1.23871,
@@ -25,20 +25,40 @@
   {
    "id": "zuleta-giraldo-john-jairo",
    "name": "Zuleta Giraldo, John Jairo",
-   "partides": 13,
+   "partides": 14,
    "G": 6,
    "E": 1,
-   "P": 6,
-   "caramboles": 420,
-   "entrades": 507,
+   "P": 7,
+   "caramboles": 452,
+   "entrades": 537,
    "serie_major": 9,
    "temporades": [
     "2026-27"
    ],
-   "mitjana": 0.828,
+   "mitjana": 0.842,
    "ranking": {
     "posicio": 35,
     "mitjana": 0.80583,
+    "data": "2026-12-01"
+   }
+  },
+  {
+   "id": "munoz-lopez-javier",
+   "name": "Muñoz López, Javier",
+   "partides": 13,
+   "G": 10,
+   "E": 0,
+   "P": 3,
+   "caramboles": 365,
+   "entrades": 514,
+   "serie_major": 11,
+   "temporades": [
+    "2026-27"
+   ],
+   "mitjana": 0.71,
+   "ranking": {
+    "posicio": 67,
+    "mitjana": 0.69628,
     "data": "2026-12-01"
    }
   },
@@ -79,26 +99,6 @@
    "ranking": {
     "posicio": 40,
     "mitjana": 0.78205,
-    "data": "2026-12-01"
-   }
-  },
-  {
-   "id": "munoz-lopez-javier",
-   "name": "Muñoz López, Javier",
-   "partides": 12,
-   "G": 10,
-   "E": 0,
-   "P": 2,
-   "caramboles": 336,
-   "entrades": 480,
-   "serie_major": 11,
-   "temporades": [
-    "2026-27"
-   ],
-   "mitjana": 0.7,
-   "ranking": {
-    "posicio": 67,
-    "mitjana": 0.69628,
     "data": "2026-12-01"
    }
   },
@@ -718,6 +718,101 @@
    "ent": 37,
    "car_rival": 40,
    "sm_rival": 9,
+   "res": "P"
+  },
+  {
+   "data": "2026-12-12",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN TRES BANDES SANT ADRIA",
+   "divisio": "ÚNICA",
+   "fase": "QUARTS",
+   "jornada": "",
+   "pid": "garcia-alarcon-ricardo",
+   "equip": "",
+   "rival": "Garriga Comas, Jordi",
+   "equip_rival": "",
+   "car": 40,
+   "sm": 6,
+   "ent": 35,
+   "car_rival": 40,
+   "sm_rival": 5,
+   "res": "E"
+  },
+  {
+   "data": "2026-12-12",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN TRES BANDES SANT ADRIA",
+   "divisio": "ÚNICA",
+   "fase": "VUITENS",
+   "jornada": "",
+   "pid": "garcia-alarcon-ricardo",
+   "equip": "",
+   "rival": "Minguell Rosselló, Xavier",
+   "equip_rival": "",
+   "car": 40,
+   "sm": 6,
+   "ent": 43,
+   "car_rival": 39,
+   "sm_rival": 4,
+   "res": "G"
+  },
+  {
+   "data": "2026-12-08",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN TRES BANDES SANT ADRIA",
+   "divisio": "ÚNICA",
+   "fase": "SETZENS",
+   "jornada": "",
+   "pid": "garcia-alarcon-ricardo",
+   "equip": "",
+   "rival": "Martínez Alberto, Xavier",
+   "equip_rival": "",
+   "car": 40,
+   "sm": 11,
+   "ent": 26,
+   "car_rival": 17,
+   "sm_rival": 5,
+   "res": "G"
+  },
+  {
+   "data": "2026-12-08",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN TRES BANDES SANT ADRIA",
+   "divisio": "ÚNICA",
+   "fase": "SETZENS",
+   "jornada": "",
+   "pid": "munoz-lopez-javier",
+   "equip": "",
+   "rival": "Martínez Avilés, Sergio",
+   "equip_rival": "",
+   "car": 29,
+   "sm": 4,
+   "ent": 34,
+   "car_rival": 40,
+   "sm_rival": 4,
+   "res": "P"
+  },
+  {
+   "data": "2026-12-08",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN TRES BANDES SANT ADRIA",
+   "divisio": "ÚNICA",
+   "fase": "SETZENS",
+   "jornada": "",
+   "pid": "zuleta-giraldo-john-jairo",
+   "equip": "",
+   "rival": "Pareras Méndez, Joan Carles",
+   "equip_rival": "",
+   "car": 32,
+   "sm": 5,
+   "ent": 30,
+   "car_rival": 40,
+   "sm_rival": 5,
    "res": "P"
   },
   {
