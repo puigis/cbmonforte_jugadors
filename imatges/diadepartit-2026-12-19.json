@@ -1,0 +1,35 @@
+{
+  "sub": "Lliga 3 Bandes · <b>Avui</b> · Dissabte 19 de desembre",
+  "dia": "Dissabte 19 de desembre",
+  "partits": [
+    {
+      "equip": "B",
+      "divisio": "Equip <b>B</b> · Divisió d'Honor · Grup B<br>Jornada 6",
+      "jornada": "6",
+      "rival": "CB LLINARS \"A\"",
+      "hora": "",
+      "jugadors": []
+    },
+    {
+      "equip": "C",
+      "divisio": "Equip <b>C</b> · Primera Divisió · Grup A<br>Jornada 6",
+      "jornada": "6",
+      "rival": "SB LA UNIÓ CORAL \"A\"",
+      "hora": "",
+      "jugadors": [
+        "Fabian Hernandez",
+        "Duvan Mejia",
+        "Luis Chuecos",
+        "Isaac Puig"
+      ]
+    },
+    {
+      "equip": "D",
+      "divisio": "Equip <b>D</b> · Tercera Divisió · Grup A<br>Jornada 6",
+      "jornada": "6",
+      "rival": "CB LLIÇÀ \"B\"",
+      "hora": "",
+      "jugadors": []
+    }
+  ]
+}
