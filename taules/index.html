@@ -449,9 +449,16 @@ function marcadorNou(alf, club, actual){
 // Jugador que ja és al wifibillar: club del seu nom de marcador actual (o de la Federació)
 function marcadorEstandard(j){
   if (j.tipus==="nou") return j.marc;
-  let club = j.marc.includes("(") ? j.marc.slice(0, j.marc.indexOf("(")).trim() : "";
-  if (!club){ const f=FCB.find(f=>mateixJugador(f.alf,j.alf)); if(f) club=f.club; }
-  if (!club && j.marc && !/[a-z]/.test(j.marc)) club=j.marc;    // el marcador només porta el club
+  // 1r: el club de la Federació (és el bo, encara que el marcador del wifibillar estigui mal escrit)
+  const f=FCB.find(f=>mateixJugador(f.alf,j.alf));
+  let club = f ? f.club : "";
+  // 2n: el club que porta el marcador actual, corregit amb la llista de clubs ("B MONFORTE" -> "CB MONFORTE")
+  if (!club){
+    club = j.marc.includes("(") ? j.marc.slice(0, j.marc.indexOf("(")).trim() : (!/[a-z]/.test(j.marc) ? j.marc : "");
+    const c=clubMarcador(club), net=s=>s.replace(/[^A-ZÀ-Ü0-9]/g,"");
+    const k = c && [...new Set(FCB.map(f=>clubMarcador(f.club)))].find(k=>k!==c && net(k).endsWith(net(c)) && net(c).length>=5);
+    if (k) club=k;
+  }
   return club ? marcadorNou(j.alf, club, j.marc) : j.marc;
 }
 // ---- Evitar duplicats: un jugador de la Federació NO surt com a "nou"
