@@ -6,7 +6,7 @@
  "competicio": "Lliga Catalana Tres Bandes · Honor · Grup B",
  "modalitat": "Tres bandes",
  "temporada": "2026-27",
- "updated": "2026-12-15T06:11+00:00",
+ "updated": "2026-12-20T10:39+00:00",
  "players": [
   {
    "id": "cardona-gallego-julian-alberto",
@@ -346,6 +346,59 @@
      "car_rival": 36
     }
    ]
+  },
+  {
+   "id": "j06",
+   "jornada": "6",
+   "date": "2026-12-19",
+   "rival": "C.B. LLINARS \"A\"",
+   "venue": "L",
+   "punts_match": [
+    0,
+    3
+   ],
+   "results": [
+    {
+     "pid": "cardona-gallego-julian-alberto",
+     "car": 30,
+     "ent": 48,
+     "sm": 5,
+     "res": "P",
+     "mod": "Tres bandes",
+     "rival": "Alves Da Cunha, David M.",
+     "car_rival": 40
+    },
+    {
+     "pid": "farina-villanueva-francisco",
+     "car": 27,
+     "ent": 34,
+     "sm": 6,
+     "res": "P",
+     "mod": "Tres bandes",
+     "rival": "Corpas Natoli, Fernando",
+     "car_rival": 40
+    },
+    {
+     "pid": "munoz-lopez-javier",
+     "car": 26,
+     "ent": 50,
+     "sm": 3,
+     "res": "P",
+     "mod": "Tres bandes",
+     "rival": "Martínez Carrillo, Antoni",
+     "car_rival": 40
+    },
+    {
+     "pid": "oliver-sinca-jordi",
+     "car": 35,
+     "ent": 50,
+     "sm": 3,
+     "res": "G",
+     "mod": "Tres bandes",
+     "rival": "Pérez Viña, Manuel",
+     "car_rival": 14
+    }
+   ]
   }
  ],
  "calendar": [
@@ -389,7 +442,7 @@
    "date": "2026-12-19",
    "rival": "C.B. LLINARS \"A\"",
    "venue": "L",
-   "played": false
+   "played": true
   },
   {
    "jornada": "7",

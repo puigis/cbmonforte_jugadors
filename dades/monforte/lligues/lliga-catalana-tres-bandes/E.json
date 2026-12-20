@@ -6,7 +6,7 @@
  "competicio": "Lliga Catalana Tres Bandes · 4a Divisió · Grup B",
  "modalitat": "Tres bandes",
  "temporada": "2026-27",
- "updated": "2026-12-15T06:11+00:00",
+ "updated": "2026-12-20T10:39+00:00",
  "players": [
   {
    "id": "cervera-sans-gabriel",
@@ -338,6 +338,59 @@
      "car_rival": 16
     }
    ]
+  },
+  {
+   "id": "j06",
+   "jornada": "6",
+   "date": "2026-12-19",
+   "rival": "C.B.BORGES",
+   "venue": "F",
+   "punts_match": [
+    2,
+    6
+   ],
+   "results": [
+    {
+     "pid": "obando-quintero-carlos-ariel",
+     "car": 15,
+     "ent": 42,
+     "sm": 3,
+     "res": "P",
+     "mod": "Tres bandes",
+     "rival": "Gorgues Sendra, Antonio",
+     "car_rival": 20
+    },
+    {
+     "pid": "tormo-calatayud-jorge",
+     "car": 8,
+     "ent": 33,
+     "sm": 1,
+     "res": "P",
+     "mod": "Tres bandes",
+     "rival": "Polo Camarasa, Josep Mª",
+     "car_rival": 20
+    },
+    {
+     "pid": "gili-bertral-joan",
+     "car": 14,
+     "ent": 49,
+     "sm": 2,
+     "res": "P",
+     "mod": "Tres bandes",
+     "rival": "González Martín, Joan",
+     "car_rival": 20
+    },
+    {
+     "pid": "rodriguez-sanchez-cesar",
+     "car": 14,
+     "ent": 50,
+     "sm": 2,
+     "res": "G",
+     "mod": "Tres bandes",
+     "rival": "Minguella Princep, Jordi",
+     "car_rival": 11
+    }
+   ]
   }
  ],
  "calendar": [
@@ -381,7 +434,7 @@
    "date": "2026-12-19",
    "rival": "C.B.BORGES",
    "venue": "F",
-   "played": false
+   "played": true
   },
   {
    "jornada": "7",
