@@ -1593,31 +1593,31 @@ temporada,lliga_id,competicio,divisio,grup,grup_id,posicio,equip,punts_match,pun
 2026-27,38,Lliga Catalana Tres Bandes,HONOR,GRUP B,344,6,"SB FOMENT MOLINS ""A""",4,18,6
 2026-27,38,Lliga Catalana Tres Bandes,HONOR,GRUP B,344,7,"C.B. SANT ADRIÀ ""B""",4,17,6
 2026-27,38,Lliga Catalana Tres Bandes,HONOR,GRUP B,344,8,S.B. CASAL CERVERA,1,8,6
-2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,1,"C.B. MONT-ROIG ""A""",9,22,4
-2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,2,"C.B. 2000 CERDANYOLA ""A""",8,20,4
-2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,3,"S.B. FOMENT MOLINS ""B""",7,18,4
-2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,4,C.B PRAT,7,18,4
-2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,5,"C.B. SANT ADRIÀ ""B""",4,15,4
-2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,6,"C.B. SANTS ""B""",3,14,4
-2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,7,C.B PUNT D'ATAC,3,11,4
-2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,8,S.B.P.E. CENTELLES,2,10,4
+2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,1,"C.B. MONT-ROIG ""A""",10,26,5
+2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,2,C.B PRAT,10,24,5
+2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,3,"C.B. 2000 CERDANYOLA ""A""",9,24,5
+2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,4,"S.B. FOMENT MOLINS ""B""",7,18,4
+2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,5,"C.B. SANTS ""B""",4,18,5
+2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,6,C.B PUNT D'ATAC,4,15,5
+2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,7,"C.B. SANT ADRIÀ ""B""",4,15,4
+2026-27,39,Lliga Catalana 4 Modalitats,1a Divisió,Únic,342,8,S.B.P.E. CENTELLES,2,14,5
 2026-27,39,Lliga Catalana 4 Modalitats,2a Divisió,GRUP A,356,1,S. C. CORAL COLÓN,13,31,5
-2026-27,39,Lliga Catalana 4 Modalitats,2a Divisió,GRUP A,356,2,C.B. CANET,10,27,5
-2026-27,39,Lliga Catalana 4 Modalitats,2a Divisió,GRUP A,356,3,B.C. GRANOLLERS,9,24,4
-2026-27,39,Lliga Catalana 4 Modalitats,2a Divisió,GRUP A,356,4,C.B. SANT FELIU,4,14,4
+2026-27,39,Lliga Catalana 4 Modalitats,2a Divisió,GRUP A,356,2,B.C. GRANOLLERS,12,32,5
+2026-27,39,Lliga Catalana 4 Modalitats,2a Divisió,GRUP A,356,3,C.B. CANET,10,27,5
+2026-27,39,Lliga Catalana 4 Modalitats,2a Divisió,GRUP A,356,4,C.B. SANT FELIU,4,14,5
 2026-27,39,Lliga Catalana 4 Modalitats,2a Divisió,GRUP A,356,5,C.B. 2000 CERDANYOLA “B”,1,8,4
 2026-27,39,Lliga Catalana 4 Modalitats,2a Divisió,GRUP A,356,6,"C.B. VIC ""B""",0,0,4
-2026-27,39,Lliga Catalana 4 Modalitats,2a Divisió,GRUP B,357,1,C.B. 2000 CERDANYOLA “C”,11,26,5
-2026-27,39,Lliga Catalana 4 Modalitats,2a Divisió,GRUP B,357,2,"C.B. VIC ""A""",10,26,4
-2026-27,39,Lliga Catalana 4 Modalitats,2a Divisió,GRUP B,357,3,C.B. LLIÇÀ,7,18,4
+2026-27,39,Lliga Catalana 4 Modalitats,2a Divisió,GRUP B,357,1,"C.B. VIC ""A""",13,32,5
+2026-27,39,Lliga Catalana 4 Modalitats,2a Divisió,GRUP B,357,2,C.B. 2000 CERDANYOLA “C”,11,26,5
+2026-27,39,Lliga Catalana 4 Modalitats,2a Divisió,GRUP B,357,3,C.B. LLIÇÀ,7,20,5
 2026-27,39,Lliga Catalana 4 Modalitats,2a Divisió,GRUP B,357,4,C.B. VILANOVA,5,18,5
 2026-27,39,Lliga Catalana 4 Modalitats,2a Divisió,GRUP B,357,5,"C.B. MONT-ROIG ""B""",3,14,5
 2026-27,39,Lliga Catalana 4 Modalitats,2a Divisió,GRUP B,357,6,"S.B. CASAL CERVERA ""C""",1,10,5
 2026-27,39,Lliga Catalana 4 Modalitats,Honor,UNIC,355,1,"C.B. SANT ADRIÀ ""A""",10,24,4
 2026-27,39,Lliga Catalana 4 Modalitats,Honor,UNIC,355,2,C.B. LLEIDA,10,21,4
-2026-27,39,Lliga Catalana 4 Modalitats,Honor,UNIC,355,3,"S.B. FOMENT MOLINS ""A""",6,16,4
-2026-27,39,Lliga Catalana 4 Modalitats,Honor,UNIC,355,4,"S.B. CASAL CERVERA ""A""",6,14,4
-2026-27,39,Lliga Catalana 4 Modalitats,Honor,UNIC,355,5,C.B. TARRAGONA,4,16,4
-2026-27,39,Lliga Catalana 4 Modalitats,Honor,UNIC,355,6,"C.B. SANTS ""A""",4,15,4
-2026-27,39,Lliga Catalana 4 Modalitats,Honor,UNIC,355,7,C.B. LLINARS,3,10,4
+2026-27,39,Lliga Catalana 4 Modalitats,Honor,UNIC,355,3,"C.B. SANTS ""A""",7,21,5
+2026-27,39,Lliga Catalana 4 Modalitats,Honor,UNIC,355,4,"S.B. FOMENT MOLINS ""A""",7,20,5
+2026-27,39,Lliga Catalana 4 Modalitats,Honor,UNIC,355,5,"S.B. CASAL CERVERA ""A""",7,18,5
+2026-27,39,Lliga Catalana 4 Modalitats,Honor,UNIC,355,6,C.B. TARRAGONA,4,16,4
+2026-27,39,Lliga Catalana 4 Modalitats,Honor,UNIC,355,7,C.B. LLINARS,3,12,5
 2026-27,39,Lliga Catalana 4 Modalitats,Honor,UNIC,355,8,"S.B. CASAL CERVERA ""B""",2,12,4

@@ -1,0 +1,51 @@
+{
+  "jornada": "Jornada 6",
+  "data": "19 de desembre de 2026",
+  "partits": [
+    {
+      "equip": "A",
+      "divisio": "Divisió d'Honor · Grup A",
+      "jornada": "6",
+      "casa": false,
+      "rival": "CB MONT-ROIG \"A\"",
+      "monforte": 6,
+      "contrari": 2
+    },
+    {
+      "equip": "B",
+      "divisio": "Divisió d'Honor · Grup B",
+      "jornada": "6",
+      "casa": true,
+      "rival": "CB LLINARS \"A\"",
+      "monforte": 2,
+      "contrari": 6
+    },
+    {
+      "equip": "C",
+      "divisio": "Primera Divisió · Grup A",
+      "jornada": "6",
+      "casa": true,
+      "rival": "SB LA UNIÓ CORAL \"A\"",
+      "monforte": 4,
+      "contrari": 4
+    },
+    {
+      "equip": "D",
+      "divisio": "Tercera Divisió · Grup A",
+      "jornada": "6",
+      "casa": true,
+      "rival": "CB LLIÇÀ \"B\"",
+      "monforte": 8,
+      "contrari": 0
+    },
+    {
+      "equip": "E",
+      "divisio": "Quarta Divisió · Grup B",
+      "jornada": "6",
+      "casa": false,
+      "rival": "CB BORGES",
+      "monforte": 2,
+      "contrari": 6
+    }
+  ]
+}
