@@ -8924,7 +8924,7 @@ encontre_id,lliga_id,competicio,temporada,divisio,grup,grup_id,jornada,data,equi
 11678,38,Lliga Catalana Tres Bandes,2026-27,HONOR,GRUP A,343,6,2026-12-19,"C.B. LLEIDA ""A""","B.C. GRANOLLERS ""B""",3,5,0,3,Finalitzada
 11787,38,Lliga Catalana Tres Bandes,2026-27,1a DIVISIÓ,GRUP A,345,6,2026-12-19,"SBPE. CENTELLES ""A""",C.B. ALBA,5,3,3,0,Finalitzada
 11788,38,Lliga Catalana Tres Bandes,2026-27,1a DIVISIÓ,GRUP A,345,6,2026-12-19,"C.B. MONT-ROIG ""B""",C.B. 2000 CERDANYOLA “A”,2,6,0,3,Finalitzada
-11789,38,Lliga Catalana Tres Bandes,2026-27,1a DIVISIÓ,GRUP A,345,6,2026-12-19,"C.B. PRAT ""A""","C.B. SANTS ""B""",4,4,1,1,Finalitzada
+11789,38,Lliga Catalana Tres Bandes,2026-27,1a DIVISIÓ,GRUP A,345,6,2026-12-19,"C.B. PRAT ""A""","C.B. SANTS ""B""",2,6,0,3,Finalitzada
 11790,38,Lliga Catalana Tres Bandes,2026-27,1a DIVISIÓ,GRUP A,345,6,2026-12-19,"C.B. MONFORTE ""C""","S.B. LA UNIÓ CORAL ""A""",4,4,1,1,Finalitzada
 11899,38,Lliga Catalana Tres Bandes,2026-27,2a DIVISIÓ,GRUP A,347,6,2026-12-19,"C.B. LLIÇÀ ""A""","C.B. LLEIDA ""B""",6,2,3,0,Finalitzada
 11900,38,Lliga Catalana Tres Bandes,2026-27,2a DIVISIÓ,GRUP A,347,6,2026-12-19,C.B. 2000 CERDANYOLA “B”,"SB FOMENT MOLINS ""B""",4,4,1,1,Finalitzada
@@ -8954,7 +8954,7 @@ encontre_id,lliga_id,competicio,temporada,divisio,grup,grup_id,jornada,data,equi
 12068,38,Lliga Catalana Tres Bandes,2026-27,3a DIVISIÓ,GRUP B,350,6,2026-12-19,"C.B. SANT ADRIÀ ""D""","B.C. GRANOLLERS ""D""",4,4,1,1,Finalitzada
 12069,38,Lliga Catalana Tres Bandes,2026-27,3a DIVISIÓ,GRUP B,350,6,2026-12-19,"C.B. MATARÓ ""C""","SBPE. CENTELLES ""B""",6,2,3,0,Finalitzada
 12070,38,Lliga Catalana Tres Bandes,2026-27,3a DIVISIÓ,GRUP B,350,6,2026-12-19,"S.B.ESPLUGUES L'AVENÇ ""A""",B. EL MASNOU,6,2,3,0,Finalitzada
-12179,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP B,352,6,2026-12-19,C.B.BORGES,"C.B. MONFORTE ""E""",3,0,6,2,Finalitzada
+12179,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP B,352,6,2026-12-19,C.B.BORGES,"C.B. MONFORTE ""E""",6,2,3,0,Finalitzada
 12180,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP B,352,6,2026-12-19,"C.B. SANT FELIU ""B""","C.B. MATARÓ ""D""",4,4,1,1,Finalitzada
 12181,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP B,352,6,2026-12-19,"C.B. BANYOLES ""D""","C.B. MONT-ROIG ""D""",3,5,0,3,Finalitzada
 12182,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP B,352,6,2026-12-19,"S.B. LA UNIÓ CORAL ""C""","C.B. LLINARS ""D""",4,4,1,1,Finalitzada
@@ -8966,18 +8966,18 @@ encontre_id,lliga_id,competicio,temporada,divisio,grup,grup_id,jornada,data,equi
 12292,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP D,354,6,2026-12-19,"S.B. LA GRAN PENYA ""C""","C.B. BANYOLES ""C""",6,2,3,0,Finalitzada
 ,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP D,354,6,2026-12-19,"C.B. MONT-ROIG ""C""",Descans,0,0,0,0,Finalitzada
 12294,38,Lliga Catalana Tres Bandes,2026-27,4a DIVISIÓ,GRUP D,354,6,2026-12-19,"C.B. LLEIDA ""C""",C.B. MATADEPERA,6,2,3,0,Finalitzada
-12451,39,Lliga Catalana 4 Modalitats,2026-27,2a Divisió,GRUP A,356,5,2026-12-20,"C.B. VIC ""B""",C.B. 2000 CERDANYOLA “B”,0,0,0,0,Oberta
+12451,39,Lliga Catalana 4 Modalitats,2026-27,2a Divisió,GRUP A,356,5,2026-12-20,"C.B. VIC ""B""",C.B. 2000 CERDANYOLA “B”,6,2,3,0,Finalitzada
 12452,39,Lliga Catalana 4 Modalitats,2026-27,2a Divisió,GRUP A,356,5,2026-12-20,B.C. GRANOLLERS,C.B. SANT FELIU,8,0,3,0,Finalitzada
 12453,39,Lliga Catalana 4 Modalitats,2026-27,2a Divisió,GRUP A,356,5,2026-12-20,S. C. CORAL COLÓN,C.B. CANET,4,4,1,1,Finalitzada
 12481,39,Lliga Catalana 4 Modalitats,2026-27,2a Divisió,GRUP B,357,5,2026-12-20,"C.B. MONT-ROIG ""B""","S.B. CASAL CERVERA ""C""",8,0,3,0,Finalitzada
 12482,39,Lliga Catalana 4 Modalitats,2026-27,2a Divisió,GRUP B,357,5,2026-12-20,C.B. 2000 CERDANYOLA “C”,C.B. VILANOVA,6,2,3,0,Finalitzada
 12483,39,Lliga Catalana 4 Modalitats,2026-27,2a Divisió,GRUP B,357,5,2026-12-20,C.B. LLIÇÀ,"C.B. VIC ""A""",2,6,0,3,Finalitzada
-12343,39,Lliga Catalana 4 Modalitats,2026-27,Honor,UNIC,355,5,2026-12-20,"C.B. SANT ADRIÀ ""A""","S.B. CASAL CERVERA ""B""",0,0,0,0,Oberta
-12344,39,Lliga Catalana 4 Modalitats,2026-27,Honor,UNIC,355,5,2026-12-20,C.B. LLEIDA,C.B. TARRAGONA,0,0,0,0,Oberta
+12343,39,Lliga Catalana 4 Modalitats,2026-27,Honor,UNIC,355,5,2026-12-20,"C.B. SANT ADRIÀ ""A""","S.B. CASAL CERVERA ""B""",8,0,3,0,Finalitzada
+12344,39,Lliga Catalana 4 Modalitats,2026-27,Honor,UNIC,355,5,2026-12-20,C.B. LLEIDA,C.B. TARRAGONA,8,0,3,0,Finalitzada
 12345,39,Lliga Catalana 4 Modalitats,2026-27,Honor,UNIC,355,5,2026-12-20,"C.B. SANTS ""A""",C.B. LLINARS,6,2,3,0,Finalitzada
 12346,39,Lliga Catalana 4 Modalitats,2026-27,Honor,UNIC,355,5,2026-12-20,"S.B. FOMENT MOLINS ""A""","S.B. CASAL CERVERA ""A""",4,4,1,1,Finalitzada
 12399,39,Lliga Catalana 4 Modalitats,2026-27,1a Divisió,Únic,342,5,2026-12-20,C.B PUNT D'ATAC,"C.B. SANTS ""B""",4,4,1,1,Finalitzada
-12400,39,Lliga Catalana 4 Modalitats,2026-27,1a Divisió,Únic,342,5,2026-12-20,"C.B. SANT ADRIÀ ""B""","S.B. FOMENT MOLINS ""B""",0,0,0,0,Oberta
+12400,39,Lliga Catalana 4 Modalitats,2026-27,1a Divisió,Únic,342,5,2026-12-20,"C.B. SANT ADRIÀ ""B""","S.B. FOMENT MOLINS ""B""",1,7,0,3,Finalitzada
 12401,39,Lliga Catalana 4 Modalitats,2026-27,1a Divisió,Únic,342,5,2026-12-20,"C.B. MONT-ROIG ""A""","C.B. 2000 CERDANYOLA ""A""",4,4,1,1,Finalitzada
 12402,39,Lliga Catalana 4 Modalitats,2026-27,1a Divisió,Únic,342,5,2026-12-20,C.B PRAT,S.B.P.E. CENTELLES,6,4,3,0,Finalitzada
 11679,38,Lliga Catalana Tres Bandes,2026-27,HONOR,GRUP A,343,7,2027-01-02,"C.B. SANT BOI ""A""",B. C. OLESA,0,0,0,0,Oberta
