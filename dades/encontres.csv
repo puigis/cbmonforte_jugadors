@@ -8919,7 +8919,7 @@ encontre_id,lliga_id,competicio,temporada,divisio,grup,grup_id,jornada,data,equi
 12397,39,Lliga Catalana 4 Modalitats,2026-27,1a Divisió,Únic,342,4,2026-11-29,"C.B. MONT-ROIG ""A""","S.B. FOMENT MOLINS ""B""",2,6,0,3,Finalitzada
 12398,39,Lliga Catalana 4 Modalitats,2026-27,1a Divisió,Únic,342,4,2026-11-29,"C.B. SANT ADRIÀ ""B""",C.B PUNT D'ATAC,3,5,0,3,Finalitzada
 11675,38,Lliga Catalana Tres Bandes,2026-27,HONOR,GRUP A,343,6,2026-12-19,B. C. OLESA,"C.B. MATARÓ ""A""",0,8,0,3,Finalitzada
-11676,38,Lliga Catalana Tres Bandes,2026-27,HONOR,GRUP A,343,6,2026-12-19,"C.B. SANT BOI ""A""","C.B. SANT ADRIÀ ""A""",0,0,0,0,Oberta
+11676,38,Lliga Catalana Tres Bandes,2026-27,HONOR,GRUP A,343,6,2026-12-19,"C.B. SANT BOI ""A""","C.B. SANT ADRIÀ ""A""",2,6,0,3,Finalitzada
 11677,38,Lliga Catalana Tres Bandes,2026-27,HONOR,GRUP A,343,6,2026-12-19,"C.B. MONT-ROIG ""A""","C.B. MONFORTE ""A""",2,6,0,3,Finalitzada
 11678,38,Lliga Catalana Tres Bandes,2026-27,HONOR,GRUP A,343,6,2026-12-19,"C.B. LLEIDA ""A""","B.C. GRANOLLERS ""B""",3,5,0,3,Finalitzada
 11787,38,Lliga Catalana Tres Bandes,2026-27,1a DIVISIÓ,GRUP A,345,6,2026-12-19,"SBPE. CENTELLES ""A""",C.B. ALBA,5,3,3,0,Finalitzada
@@ -8979,7 +8979,7 @@ encontre_id,lliga_id,competicio,temporada,divisio,grup,grup_id,jornada,data,equi
 12399,39,Lliga Catalana 4 Modalitats,2026-27,1a Divisió,Únic,342,5,2026-12-20,C.B PUNT D'ATAC,"C.B. SANTS ""B""",4,4,1,1,Finalitzada
 12400,39,Lliga Catalana 4 Modalitats,2026-27,1a Divisió,Únic,342,5,2026-12-20,"C.B. SANT ADRIÀ ""B""","S.B. FOMENT MOLINS ""B""",1,7,0,3,Finalitzada
 12401,39,Lliga Catalana 4 Modalitats,2026-27,1a Divisió,Únic,342,5,2026-12-20,"C.B. MONT-ROIG ""A""","C.B. 2000 CERDANYOLA ""A""",4,4,1,1,Finalitzada
-12402,39,Lliga Catalana 4 Modalitats,2026-27,1a Divisió,Únic,342,5,2026-12-20,C.B PRAT,S.B.P.E. CENTELLES,6,4,3,0,Finalitzada
+12402,39,Lliga Catalana 4 Modalitats,2026-27,1a Divisió,Únic,342,5,2026-12-20,C.B PRAT,S.B.P.E. CENTELLES,6,2,3,0,Finalitzada
 11679,38,Lliga Catalana Tres Bandes,2026-27,HONOR,GRUP A,343,7,2027-01-02,"C.B. SANT BOI ""A""",B. C. OLESA,0,0,0,0,Oberta
 11680,38,Lliga Catalana Tres Bandes,2026-27,HONOR,GRUP A,343,7,2027-01-02,"C.B. MONT-ROIG ""A""","C.B. MATARÓ ""A""",0,0,0,0,Oberta
 11681,38,Lliga Catalana Tres Bandes,2026-27,HONOR,GRUP A,343,7,2027-01-02,"B.C. GRANOLLERS ""B""","C.B. SANT ADRIÀ ""A""",0,0,0,0,Oberta
