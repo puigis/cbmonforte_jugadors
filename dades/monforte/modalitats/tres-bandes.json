@@ -1,6 +1,6 @@
 {
  "modalitat": "Tres bandes",
- "updated": "2026-12-27T16:10+00:00",
+ "updated": "2026-12-28T19:50+00:00",
  "jugadors": [
   {
    "id": "garcia-alarcon-ricardo",
@@ -103,6 +103,26 @@
    }
   },
   {
+   "id": "chuecos-enriquez-luis",
+   "name": "Chuecos Enriquez, Luis",
+   "partides": 11,
+   "G": 5,
+   "E": 2,
+   "P": 4,
+   "caramboles": 294,
+   "entrades": 527,
+   "serie_major": 7,
+   "temporades": [
+    "2026-27"
+   ],
+   "mitjana": 0.558,
+   "ranking": {
+    "posicio": 155,
+    "mitjana": 0.55093,
+    "data": "2026-12-01"
+   }
+  },
+  {
    "id": "cardona-gallego-julian-alberto",
    "name": "Cardona Gallego, Julián Alberto",
    "partides": 9,
@@ -123,26 +143,6 @@
    }
   },
   {
-   "id": "chuecos-enriquez-luis",
-   "name": "Chuecos Enriquez, Luis",
-   "partides": 9,
-   "G": 4,
-   "E": 2,
-   "P": 3,
-   "caramboles": 249,
-   "entrades": 432,
-   "serie_major": 7,
-   "temporades": [
-    "2026-27"
-   ],
-   "mitjana": 0.576,
-   "ranking": {
-    "posicio": 155,
-    "mitjana": 0.55093,
-    "data": "2026-12-01"
-   }
-  },
-  {
    "id": "lozano-villegas-mauricio",
    "name": "Lozano Villegas, Mauricio",
    "partides": 9,
@@ -159,6 +159,46 @@
    "ranking": {
     "posicio": 109,
     "mitjana": 0.60837,
+    "data": "2026-12-01"
+   }
+  },
+  {
+   "id": "rocha-vera-jeferson",
+   "name": "Rocha Vera, Jeferson",
+   "partides": 7,
+   "G": 4,
+   "E": 0,
+   "P": 3,
+   "caramboles": 153,
+   "entrades": 294,
+   "serie_major": 5,
+   "temporades": [
+    "2026-27"
+   ],
+   "mitjana": 0.52,
+   "ranking": {
+    "posicio": 455,
+    "mitjana": 0.50186,
+    "data": "2026-12-01"
+   }
+  },
+  {
+   "id": "adell-casarramona-pere",
+   "name": "Adell Casarramona, Pere",
+   "partides": 6,
+   "G": 4,
+   "E": 0,
+   "P": 2,
+   "caramboles": 134,
+   "entrades": 269,
+   "serie_major": 6,
+   "temporades": [
+    "2026-27"
+   ],
+   "mitjana": 0.498,
+   "ranking": {
+    "posicio": 249,
+    "mitjana": 0.45191,
     "data": "2026-12-01"
    }
   },
@@ -203,6 +243,46 @@
    }
   },
   {
+   "id": "puig-latre-isaac",
+   "name": "Puig Latre, Isaac",
+   "partides": 6,
+   "G": 2,
+   "E": 0,
+   "P": 4,
+   "caramboles": 134,
+   "entrades": 275,
+   "serie_major": 5,
+   "temporades": [
+    "2026-27"
+   ],
+   "mitjana": 0.487,
+   "ranking": {
+    "posicio": 229,
+    "mitjana": 0.47385,
+    "data": "2026-12-01"
+   }
+  },
+  {
+   "id": "gili-bertral-joan",
+   "name": "Gili Bertral, Joan",
+   "partides": 5,
+   "G": 2,
+   "E": 0,
+   "P": 3,
+   "caramboles": 86,
+   "entrades": 244,
+   "serie_major": 4,
+   "temporades": [
+    "2026-27"
+   ],
+   "mitjana": 0.352,
+   "ranking": {
+    "posicio": 361,
+    "mitjana": 0.33653,
+    "data": "2026-12-01"
+   }
+  },
+  {
    "id": "hernandez-giraldo-fabian-alberto",
    "name": "Hernandez Giraldo, Fabian Alberto",
    "partides": 5,
@@ -219,46 +299,6 @@
    "ranking": {
     "posicio": 426,
     "mitjana": 0.62626,
-    "data": "2026-12-01"
-   }
-  },
-  {
-   "id": "rocha-vera-jeferson",
-   "name": "Rocha Vera, Jeferson",
-   "partides": 5,
-   "G": 3,
-   "E": 0,
-   "P": 2,
-   "caramboles": 113,
-   "entrades": 209,
-   "serie_major": 5,
-   "temporades": [
-    "2026-27"
-   ],
-   "mitjana": 0.541,
-   "ranking": {
-    "posicio": 455,
-    "mitjana": 0.50186,
-    "data": "2026-12-01"
-   }
-  },
-  {
-   "id": "adell-casarramona-pere",
-   "name": "Adell Casarramona, Pere",
-   "partides": 4,
-   "G": 3,
-   "E": 0,
-   "P": 1,
-   "caramboles": 87,
-   "entrades": 195,
-   "serie_major": 6,
-   "temporades": [
-    "2026-27"
-   ],
-   "mitjana": 0.446,
-   "ranking": {
-    "posicio": 249,
-    "mitjana": 0.45191,
     "data": "2026-12-01"
    }
   },
@@ -343,26 +383,6 @@
    }
   },
   {
-   "id": "puig-latre-isaac",
-   "name": "Puig Latre, Isaac",
-   "partides": 4,
-   "G": 2,
-   "E": 0,
-   "P": 2,
-   "caramboles": 98,
-   "entrades": 190,
-   "serie_major": 3,
-   "temporades": [
-    "2026-27"
-   ],
-   "mitjana": 0.516,
-   "ranking": {
-    "posicio": 229,
-    "mitjana": 0.47385,
-    "data": "2026-12-01"
-   }
-  },
-  {
    "id": "segura-mondria-francesc-xavier",
    "name": "Segura Mondriá, Francesc Xavier",
    "partides": 4,
@@ -439,26 +459,6 @@
    "ranking": {
     "posicio": 343,
     "mitjana": 0.35865,
-    "data": "2026-12-01"
-   }
-  },
-  {
-   "id": "gili-bertral-joan",
-   "name": "Gili Bertral, Joan",
-   "partides": 3,
-   "G": 2,
-   "E": 0,
-   "P": 1,
-   "caramboles": 54,
-   "entrades": 144,
-   "serie_major": 4,
-   "temporades": [
-    "2026-27"
-   ],
-   "mitjana": 0.375,
-   "ranking": {
-    "posicio": 361,
-    "mitjana": 0.33653,
     "data": "2026-12-01"
    }
   },
@@ -644,6 +644,196 @@
   }
  ],
  "partides": [
+  {
+   "data": "2026-12-23",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN 600 LLINARS",
+   "divisio": "ÚNICA",
+   "fase": "PRÈVIA · Grup Q",
+   "jornada": "",
+   "pid": "gili-bertral-joan",
+   "equip": "",
+   "rival": "Calvache Banús, Jordi",
+   "equip_rival": "",
+   "car": 12,
+   "sm": 1,
+   "ent": 50,
+   "car_rival": 18,
+   "sm_rival": 3,
+   "res": "P"
+  },
+  {
+   "data": "2026-12-23",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN 600 LLINARS",
+   "divisio": "ÚNICA",
+   "fase": "PRÈVIA · Grup R",
+   "jornada": "",
+   "pid": "adell-casarramona-pere",
+   "equip": "",
+   "rival": "Pelegrín Martínez, Jorge",
+   "equip_rival": "",
+   "car": 25,
+   "sm": 4,
+   "ent": 35,
+   "car_rival": 12,
+   "sm_rival": 3,
+   "res": "G"
+  },
+  {
+   "data": "2026-12-23",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN 600 LLINARS",
+   "divisio": "ÚNICA",
+   "fase": "PRÈVIA · Grup S",
+   "jornada": "",
+   "pid": "rocha-vera-jeferson",
+   "equip": "",
+   "rival": "Bargallo Jaume, Josep",
+   "equip_rival": "",
+   "car": 25,
+   "sm": 2,
+   "ent": 46,
+   "car_rival": 19,
+   "sm_rival": 2,
+   "res": "G"
+  },
+  {
+   "data": "2026-12-23",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN 600 LLINARS",
+   "divisio": "ÚNICA",
+   "fase": "PRÈVIA · Grup AD",
+   "jornada": "",
+   "pid": "chuecos-enriquez-luis",
+   "equip": "",
+   "rival": "Saurí Rabat, Joan",
+   "equip_rival": "",
+   "car": 25,
+   "sm": 5,
+   "ent": 45,
+   "car_rival": 17,
+   "sm_rival": 4,
+   "res": "G"
+  },
+  {
+   "data": "2026-12-23",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN 600 LLINARS",
+   "divisio": "ÚNICA",
+   "fase": "PRÈVIA · Grup R",
+   "jornada": "",
+   "pid": "adell-casarramona-pere",
+   "equip": "",
+   "rival": "Pérez Donaire, Javier",
+   "equip_rival": "",
+   "car": 22,
+   "sm": 4,
+   "ent": 39,
+   "car_rival": 25,
+   "sm_rival": 4,
+   "res": "P"
+  },
+  {
+   "data": "2026-12-23",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN 600 LLINARS",
+   "divisio": "ÚNICA",
+   "fase": "PRÈVIA · Grup T",
+   "jornada": "",
+   "pid": "puig-latre-isaac",
+   "equip": "",
+   "rival": "Cordón Sosa, Juan",
+   "equip_rival": "",
+   "car": 19,
+   "sm": 2,
+   "ent": 47,
+   "car_rival": 25,
+   "sm_rival": 3,
+   "res": "P"
+  },
+  {
+   "data": "2026-12-23",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN 600 LLINARS",
+   "divisio": "ÚNICA",
+   "fase": "PRÈVIA · Grup Q",
+   "jornada": "",
+   "pid": "gili-bertral-joan",
+   "equip": "",
+   "rival": "González Sánchez, Josep Ll.",
+   "equip_rival": "",
+   "car": 20,
+   "sm": 3,
+   "ent": 50,
+   "car_rival": 21,
+   "sm_rival": 3,
+   "res": "P"
+  },
+  {
+   "data": "2026-12-23",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN 600 LLINARS",
+   "divisio": "ÚNICA",
+   "fase": "PRÈVIA · Grup S",
+   "jornada": "",
+   "pid": "rocha-vera-jeferson",
+   "equip": "",
+   "rival": "Rodriguez Diaz, Joan Manel",
+   "equip_rival": "",
+   "car": 15,
+   "sm": 3,
+   "ent": 39,
+   "car_rival": 25,
+   "sm_rival": 3,
+   "res": "P"
+  },
+  {
+   "data": "2026-12-23",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN 600 LLINARS",
+   "divisio": "ÚNICA",
+   "fase": "PRÈVIA · Grup T",
+   "jornada": "",
+   "pid": "puig-latre-isaac",
+   "equip": "",
+   "rival": "López Peñarete, Julian Alberto",
+   "equip_rival": "",
+   "car": 17,
+   "sm": 5,
+   "ent": 38,
+   "car_rival": 25,
+   "sm_rival": 7,
+   "res": "P"
+  },
+  {
+   "data": "2026-12-23",
+   "temporada": "2026-27",
+   "tipus": "individual",
+   "competicio": "OPEN 600 LLINARS",
+   "divisio": "ÚNICA",
+   "fase": "PRÈVIA · Grup AD",
+   "jornada": "",
+   "pid": "chuecos-enriquez-luis",
+   "equip": "",
+   "rival": "Saurí Rabat, Joan",
+   "equip_rival": "",
+   "car": 20,
+   "sm": 3,
+   "ent": 50,
+   "car_rival": 21,
+   "sm_rival": 3,
+   "res": "P"
+  },
   {
    "data": "2026-12-19",
    "temporada": "2026-27",
